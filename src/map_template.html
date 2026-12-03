@@ -199,7 +199,7 @@ footer.note{grid-column:1/-1;color:var(--muted);font-size:.76rem;margin:0}
     </div>
   </aside>
 
-  <footer class="note">Flächen = Netzgebiete der Mittelspannung, genähert auf Gemeindeebene: Stichproben-Abfrage bei VNBdigital (ca. 9.400 Punkte), Zuordnung jeder Gemeinde zum häufigsten Netzbetreiber; Geometrie © GeoBasis-DE / BKG 2026 (VG250-EW, dl-de/by-2-0). Gemeinden mit mehreren Netzbetreibern erscheinen nur beim überwiegenden. Mausrad/Pinch zum Zoomen. NAP-Kennwerte: geschätzte Kosten ÷ Menge laut Netzausbauplan 2026 (2025–2035, netzdimensionierender Ausbau; vereinzelt NAP 2024 als Fallback). BKZ: veröffentlicht oder Proxy = Leistungspreis ≥2.500 h 2026. Netzentgelte ohne Umlagen, Konzessionsabgabe und USt. Daten: Preisblätter der VNB, VNBdigital (Stand 9. Nov. 2026) – <a href="#quellen">alle Quellen unten</a>.</footer>
+  <footer class="note">Flächen = Netzgebiete der Mittelspannung, genähert auf Gemeindeebene: Abfrage bei VNBdigital für jede Gemeinde (rund 24.000 Punkte), Zuordnung zum häufigsten Netzbetreiber; Geometrie © GeoBasis-DE / BKG 2026 (VG250-EW, dl-de/by-2-0). Gemeinden mit mehreren Netzbetreibern erscheinen nur beim überwiegenden. Mausrad/Pinch zum Zoomen. NAP-Kennwerte: geschätzte Kosten ÷ Menge laut Netzausbauplan 2026 (2025–2035, netzdimensionierender Ausbau; vereinzelt NAP 2024 als Fallback). BKZ: nur veröffentlichte, am Original belegte Werte, überwiegend aus dem BKZ-Datensatz von P. Schneider-Strittmatter (CC BY 4.0). Netzentgelte ohne Umlagen, Konzessionsabgabe und USt. Daten: Preisblätter der VNB, VNBdigital (Stand 9. Nov. 2026) – <a href="#quellen">alle Quellen unten</a>.</footer>
 </div>
 
 <section class="dev" aria-labelledby="devh">
@@ -265,6 +265,7 @@ footer.note{grid-column:1/-1;color:var(--muted);font-size:.76rem;margin:0}
     <ul class="qgen">
       <li><a href="https://www.vnbdigital.de/" target="_blank" rel="noopener">VNBdigital</a> – Netzausbaupläne nach § 14d EnWG (NAP 2026, NAP 2024) und Zuordnung der Netzbetreiber zu Orten (Stichproben, Nov. 2026)</li>
       <li>Gemeinde- und Ländergrenzen: © GeoBasis-DE / BKG 2026, <a href="https://gdz.bkg.bund.de/index.php/default/verwaltungsgebiete-1-250-000-mit-einwohnerzahlen-stand-31-12-vg250-ew-31-12.html" target="_blank" rel="noopener">VG250-EW</a>, Lizenz dl-de/by-2-0, aufbereitet über <a href="https://github.com/dimfalk/vg250" target="_blank" rel="noopener">dimfalk/vg250</a></li>
+      <li>BKZ-Werte: Schneider-Strittmatter, P. (2026): Baukostenzuschüsse der Stromverteilnetzbetreiber oberhalb der Niederspannung in Deutschland, Stichtag 24.11.2026, Version 1.0.0, <a href="https://github.com/pstrittmatter13/bkz-karte">github.com/pstrittmatter13/bkz-karte</a>, CC BY 4.0; ergänzt um zwei eigene Funde (GGEW, Gelsenwasser Energienetze)</li>
       <li>BKZ-Methodik: Bundesnetzagentur, Positionspapier zur Erhebung von Baukostenzuschüssen (BK8, November 2024); BGH-Beschluss „Batteriespeicher II“ (Juli 2025)</li>
       <li>Netzentgeltsystematik: StromNEV Anlage 4 (Gleichzeitigkeitsfunktion, 2.500-h-Grenze); Bundeszuschuss zu den Übertragungsnetzkosten 2026 (6,5 Mrd. €) bzw. 2027 (rund 5,5 Mrd. €, geplant)</li>
       <li>Daten, Skripte und Methodik: <a href="https://github.com/Signenum/netzkosten-atlas" target="_blank" rel="noopener">github.com/Signenum/netzkosten-atlas</a> (CC BY-NC 4.0)</li>
@@ -293,7 +294,7 @@ const M = [
   {k:"hs",   l:"HS-Leitung (Netzausbauplan)", u:"€/m", f:0, d:"Geschätzte Kosten je Meter 110-kV-Leitung (Kabel/Freileitung, Trassen- oder Stromkreis-km je nach NAP)."},
   {k:"ons",  l:"Ortsnetzstation (Netzausbauplan)", u:"T€", f:0, d:"Geschätzte Kosten je Ortsnetzstation MS/NS (Neubau, Verstärkung, Ersatz)."},
   {k:"uw",   l:"Umspannwerk (Netzausbauplan)", u:"Mio. €", f:1, d:"Geschätzte Kosten je Umspannwerks-Standortmaßnahme (HS/MS bzw. HöS/HS)."},
-  {k:"bkz",  l:"Baukostenzuschuss MS 2026", u:"€/kW", f:0, d:"BKZ für Anschluss in der Mittelspannung. Wo nicht veröffentlicht: Proxy = Leistungspreis ≥2.500 h 2026 (Grundlage des BNetzA-BKZ-Modells; wo beides vorliegt, weicht der veröffentlichte BKZ um Faktor 0,5–1,4 ab, Median ≈ 1)."},
+  {k:"bkz",  l:"Baukostenzuschuss MS 2026", u:"€/kW", f:0, d:"BKZ für Anschluss in der Mittelspannung, wie im Preisblatt veröffentlicht (netto, €/kW; €/kVA umgerechnet). Grau = kein belegter Wert. Werte überwiegend aus dem BKZ-Datensatz von P. Schneider-Strittmatter, Stichtag 24.11.2026, CC BY 4.0."},
   {k:"nne",  l:"Netzentgelt MS-Kunde 1 MW / 4.000 h", u:"ct/kWh", f:2, d:"Leistungs- plus Arbeitspreis 2026 für einen Referenzkunden in der Mittelspannung."},
   {k:"nnens",l:"Netzentgelt NS-RLM 100 kW / 1.600 h", u:"ct/kWh", f:2, d:"Leistungs- plus Arbeitspreis 2026 für einen Referenzkunden mit Leistungsmessung in der Niederspannung."}
 ];
@@ -462,7 +463,7 @@ function renderCard(){
   const katCol = {"günstig": css("--cheap"), "mittel": css("--mid"), "teuer": css("--dear")}[d.kat];
   const rows = ALLM.map(m => {
     const p = pct[m.k](d[m.k]);
-    const extra = m.k === "bkz" && d.bb ? ` <small style="color:var(--muted)">(${d.bb === "veröffentlicht" ? "veröff." : "Proxy"})</small>` : "";
+    const extra = "";
     return `<span class="k">${m.l.replace(/ \(Netzausbauplan\)| 2026/,"")}${extra}</span><span class="v">${fmt(d[m.k], m.f)} ${d[m.k]==null ? "" : m.u}</span>
       <span class="pr" title="${p==null ? "keine Angabe" : "Perzentil " + Math.round(p*100)}">${p==null ? "" : `<span style="width:${Math.max(6, p*100)}%;background:${colorFor(p)}"></span>`}</span>`;
   }).join("");
@@ -642,7 +643,7 @@ function renderSources(){
       d.nap ? (d.napurl ? L(d.napurl, d.naped) : d.naped) + ` <span class="na">(${new Date(d.nap).toLocaleDateString("de-DE")})</span>` : "",
       L(src["2026"] || d.srcne, "Netzentgelte 2026") + (d.stne ? ` <span class="na">Stand ${d.stne}</span>` : ""),
       L(src["2025"], "Netzentgelte 2025"), L(src["2027"], "Netzentgelte 2027 (vorl.)"),
-      d.srcb ? L(d.srcb, "Baukostenzuschuss") : (d.bkz != null ? `<span class="na">BKZ: Proxy aus Leistungspreis</span>` : "")
+      d.srcb ? L(d.srcb, "Baukostenzuschuss") : ""
     ].filter(Boolean);
     return `<div class="qr" role="row"><span class="qn" role="cell" data-n="${d.n}">${d.n}</span><span class="ql" role="cell">${links.length ? links.join("") : '<span class="na">keine Quelle erfasst</span>'}</span></div>`;
   });

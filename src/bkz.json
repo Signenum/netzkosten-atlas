@@ -1,225 +1,1175 @@
 {
- "Netze BW GmbH": {
-  "src": "https://assets.cdn.netze-bw.de/xytfb1vrn7of/3WkwLb2wCAE2YcQuG0YU4m/cff72cf6af73c9b225d0268390f45ebf/preisuebersicht-baukostenzuschuss-bkz-strom.pdf",
-  "HS": 162.97,
-  "HS/MS": 164.94,
-  "MS": 172.74,
+ "Avacon Netz GmbH": {
+  "src": "https://www.avacon-netz.de/content/dam/revu-global/avacon-netz/documents/Energie_anschliessen/Stromnetz/bkz/Kalkulationsvorlage%202026%20f%C3%BCr%20Baukostenzusch%C3%BCsse%20im%20Netzgebiet%20der%20Avacon%20Netz%20GmbH.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ059",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 128.15,
+  "HS/MS": 142.52,
+  "MS": 155.11,
+  "MS/NS": 161.31,
   "NS": 30.0
  },
+ "EWE NETZ GmbH": {
+  "src": "https://www.ewe-netz.de/kommunen/dienstleistungen/netzanschluss",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ028",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 71.71,
+  "MS": 71.27
+ },
+ "Hamburger Energienetze GmbH": {
+  "src": "https://filehub.admiralcloud.com/v5/deliverFile/1145e240-f7ce-4cba-a28c-2f868f16698f?download=true",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ034",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 70.35,
+  "HS/MS": 49.15,
+  "MS": 61.95
+ },
+ "Harz Energie Netz GmbH": {
+  "src": "https://www.harzenergie-netz.de/de/Ueber-uns/Veroeffentlichungen-EnWG-Veroeffentlichungen-/Stromnetz/Netzanschluss/Uebersicht-Baukostenzuschuesse-ab-01.09.2026.pdf",
+  "stand": "2026-09-01",
+  "beleg": "Paul BKZ069",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 208.23,
+  "HS/MS": 172.37,
+  "MS": 154.03,
+  "MS/NS": 264.0,
+  "NS": 28.4
+ },
+ "Neubrandenburger Stadtwerke GmbH": {
+  "src": "https://www.neu-sw.de/downloads/netze/hausanschluss/preisblatt_bkz.pdf",
+  "stand": "2025-09-01",
+  "beleg": "Paul BKZ057",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "NS": 15.54
+ },
+ "Schleswig-Holstein Netz GmbH": {
+  "src": "https://www.sh-netz.com/content/dam/revu-global/sh-netz/Documents/Energie_anschliessen/Stromnetz/ergaenzendeBedingungen/sh-netz_anschliessen_stromnetz_baukostenzuschuss_008p_0724_0925_web.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ022",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 51.79,
+  "HS/MS": 52.36,
+  "MS": 62.58,
+  "MS/NS": 29.0,
+  "NS": 29.0
+ },
+ "Stadtwerke Elmshorn": {
+  "src": "https://www.stadtwerke-elmshorn.de/de/Privatkunden/Netze/Hausanschluss-/Hausanschluss-/SWE-Geschaeftsbedingungen-Netzanschluesse-bf.pdf",
+  "stand": "2026",
+  "beleg": "Paul BKZ225",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 59.0,
+  "NS": 120.66
+ },
+ "Stadtwerke Flensburg GmbH": {
+  "src": "https://www.stadtwerke-flensburg.de/fileadmin/user_upload/PDFs/1.2_Service/1.2.7_Downloads/Netze/preisblatt_baukostenzuschuesse.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ070",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 125.5,
+  "MS/NS": 162.69,
+  "NS": 28.44
+ },
+ "Stadtwerke Lingen GmbH": {
+  "src": "https://www.stadtwerke-lingen.de/fileadmin/user_upload/preisblatt_bkz.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ219",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 50.0,
+  "NS": 75.0
+ },
+ "Versorgungsbetriebe Hann. Münden GmbH": {
+  "src": "https://www.versorgungsbetriebe.de/de/Kopfnavigation/Netze/Netzanschluesse/Hausanschluesse/Bauherreninfos/Bauherreninformationen/260101-BKZ-2026-vorlaeufig.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ024",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 143.4,
+  "MS/NS": 164.21,
+  "NS": 172.46
+ },
+ "WEMAG Netz GmbH": {
+  "src": "https://www.wemag-netz.de/sites/default/files/2026-04/preisblatt-baukostenzuschuss-ab-01.01.2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ039",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 107.1,
+  "HS/MS": 106.5,
+  "MS": 108.7,
+  "NS": 141.1
+ },
+ "enercity Netz GmbH": {
+  "src": "https://www.enercity-netz.de/assets/cms/eng/marktpartner/pdfs/netzentgelte-strom/Preisblatt-Baukostenzuschuss-Strom-ab-01-01-2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ042",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Abschlag Faktor 0,3 eingerechnet",
+  "HS": 34.44,
+  "HS/MS": 36.97,
+  "MS": 40.45,
+  "MS/NS": 41.26,
+  "NS": 17.0
+ },
+ "wesernetz Bremen GmbH": {
+  "src": "https://www.wesernetz.de/-/media/wesernetz/downloads-aktuell/fuer-bauende/downloads/strom/dokumente-fuer-mehrere-akkordeons/netze_hb-bhv_125_preisblatt-baukostenzuschuss-gesamt_web.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ089",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 107.88,
+  "HS/MS": 126.55,
+  "MS": 126.09,
+  "MS/NS": 122.02,
+  "NS": 36.9
+ },
+ "wesernetz Bremerhaven GmbH": {
+  "src": "https://www.wesernetz.de/-/media/wesernetz/downloads-aktuell/fuer-bauende/downloads/strom/dokumente-fuer-mehrere-akkordeons/netze_hb-bhv_125_preisblatt-baukostenzuschuss-gesamt_web.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ165",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 108.48,
+  "MS": 153.48,
+  "MS/NS": 139.47,
+  "NS": 53.86
+ },
+ "Überlandwerk Leinetal GmbH": {
+  "src": "https://www.uewl.de/fileadmin/user_upload/web1/pdf_uewl/NETZ/netzzugang/Baukostenzuschuss__BKZ__Mittel-_und_Niederspannung_2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ175",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 149.26,
+  "MS/NS": 208.5
+ },
+ "E.DIS Netz GmbH": {
+  "src": "https://www.e-dis-netz.de/content/dam/revu-global/e-dis-netz/dokumente/BKZ-Strom.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ017",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 73.88,
+  "HS/MS": 110.3,
+  "MS": 80.68
+ },
+ "Energieversorgung Halle Netz GmbH": {
+  "src": "https://netzhalle.de/sixcms/media.php/233/Preisblatt%20Baukostenzuschuss%20Mittelspannung.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ049",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 109.53,
+  "MS": 123.45
+ },
+ "Mitteldeutsche Netzgesellschaft Strom mbH": {
+  "src": "https://www.mitnetz-strom.de/Media/docs/default-source/datei-ablage/preisblatt_bkz_ons-mitnetz-strom_g%C3%BCltig_ab_01_04_2026_final.pdf?sfvrsn=591d4bf8_6",
+  "stand": "2026-04-01",
+  "beleg": "Paul BKZ152",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 118.0,
+  "HS/MS": 118.0,
+  "MS": 106.42,
+  "MS/NS": 112.23
+ },
+ "Netz Leipzig GmbH": {
+  "src": "https://files.l.de/lde-typo3/Netz/Downloads/Netzanschluss/Strom/NL_Preisblatt_NAV_NS_MS_12_25_RZ.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ041",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 106.65,
+  "MS": 96.05,
+  "MS/NS": 94.97,
+  "NS": 77.14
+ },
+ "Netze Magdeburg GmbH": {
+  "src": "https://www.netze-magdeburg.de/wp-content/uploads/pdf/2026_preisblatt_strom.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ051",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Abschlag Faktor 0,5 eingerechnet",
+  "HS": 82.4,
+  "HS/MS": 91.7,
+  "MS": 83.86,
+  "MS/NS": 83.19
+ },
+ "SachsenNetze GmbH": {
+  "src": "https://www.sachsen-netze.de/dam/jcr:272e0fcb-1bd9-44f5-ad1b-e31df06a122a/Preisblatt-Baukostenzuschuss-Strom-SachsenNetze-2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ032",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Speicher: netzdienliche Batteriespeicher (Fahrplanbetrieb) 0,4 × 5-J-Mittel",
+  "HS/MS": 116.61,
+  "MS": 95.44,
+  "MS/NS": 50.87,
+  "NS": 70.07
+ },
+ "SachsenNetze HS.HD GmbH": {
+  "src": "https://www.sachsen-netze.de/dam/jcr:e7aca7b2-4387-46c9-be30-3e2a051c50b7/Preisblatt-Baukostenzuschuss-Strom-SachsenNetze-HS-HD-2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ085",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Speicher: netzdienliche Batteriespeicher (Fahrplanbetrieb) 0,4 × 5-J-Mittel",
+  "HS": 121.44,
+  "HS/MS": 124.68,
+  "MS": 168.17,
+  "MS/NS": 100.24,
+  "NS": 93.95
+ },
+ "StWB Stadtwerke Brandenburg an der Havel GmbH &": {
+  "src": "https://www.stwb.de/wp-content/uploads/Preisblatt_Informationsblatt_Baukostenzuschuss_StWB_2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ234",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 138.99,
+  "MS/NS": 142.87,
+  "NS": 22.36
+ },
+ "Stadtwerke Elbtal": {
+  "src": "https://www.stadtwerke-elbtal.de/fileadmin/user_upload/pdf/netz-strom/preisblaetter-strom/Preisblatt-Baukostenzuschuss-Strom-2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ009",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Speicher: volldyn./netzdienliche Speicher: ×0,4; NS-Anschluss ×0,5",
+  "MS": 137.04,
+  "MS/NS": 75.51,
+  "NS": 66.14
+ },
+ "Stadtwerke Jena Netze GmbH": {
+  "src": "https://www.stadtwerke-jena-netze.de/dam/jcr:c1dbe03a-31ba-4874-a751-ce587b83ddbc/Preisblatt_Mittelspannung_2024.pdf",
+  "stand": "2024-01-01",
+  "beleg": "Paul BKZ119",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 107.99
+ },
+ "Stadtwerke Lutherstadt Wittenberg GmbH": {
+  "src": "https://www.stadtwerke-wittenberg.de/fileadmin/mediamanager/Stadtwerke_Wittenberg/Netze/Stromnetz/1._Netznutzung_und_allgemeine_Bedingungen/Stadtwerke-Wittenberg-Preisblatt-BKZ-oberhalb-der-Niederspannung.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ189",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 151.46,
+  "MS/NS": 158.78
+ },
+ "Stromnetz Berlin GmbH": {
+  "src": "https://www.stromnetz.berlin/files/globalassets/dokumente/entgelte/anschluss/preisblatt-baukostenzuschuss-01-2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ029",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 51.46,
+  "HS/MS": 60.28,
+  "MS": 66.04,
+  "MS/NS": 93.96,
+  "NS": 0.0
+ },
+ "TEN Thüringer Energienetze GmbH & Co. KG": {
+  "src": "https://www.thueringer-energienetze.com/Content/Documents/Anschluss/TEN_BKZ-Merkblatt_Anschlusskosten_NAV.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ023",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 10.26,
+  "HS/MS": 11.63,
+  "MS": 11.94
+ },
+ "Zwickauer Energieversorgung GmbH": {
+  "src": "https://www.zev-energie.de/download.php?download=Preisblatt+Baukostenzuschuss+oberhalb+Niederspannung.pdf",
+  "stand": "2026-08-01",
+  "beleg": "Paul BKZ174",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 113.63,
+  "MS/NS": 118.6
+ },
+ "inetz GmbH": {
+  "src": "https://www.inetz.de/fileadmin/user_upload/Preisblatt_BKZ_Strom_2026_01_01.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ108",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 132.22,
+  "HS/MS": 132.22,
+  "MS": 121.11,
+  "MS/NS": 110.0
+ },
+ "Albstadtwerke GmbH": {
+  "src": "https://www.albstadtwerke.de/fileadmin/media/_downloads/asw/service/installateure_bauherren/ASW_Netz_Allgem.Preise_u._Bed_2025.pdf",
+  "stand": "2019-01-01",
+  "beleg": "Paul BKZ209",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 65.0,
+  "MS/NS": 65.0
+ },
+ "AllgäuNetz GmbH & Co. KG": {
+  "src": "https://www.allgaeunetz.com/download/2025_12_22_preisblatt_nne_2026_endg.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ094",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Speicher: NE 6/7: gilt für alle Verbrauchsanlagen sowie Stromspeicher mit Netzbezugsleistu",
+  "HS": 203.8,
+  "HS/MS": 223.15,
+  "MS": 214.52
+ },
  "Bayernwerk Netz GmbH": {
-  "src": "https://www.bayernwerk-netz.de/content/dam/revu-global/bayernwerk-netz/files/energie-anschliessen/anschluss-mittel-und-hochspannung/bayernwerk_netz_baukostenzuschuss_2026.pdf",
+  "src": "https://www.bayernwerk-netz.de/content/dam/revu-global/bayernwerk-netz/files/energie-anschliessen/anschluss-mittel-und-hochspannung/261001-preisblatt-bkz-bage-ab102026.pdf",
+  "stand": "2026-10-01",
+  "beleg": "Paul BKZ002",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Speicher: kein Abschlag (ab 01.10.2026)",
   "HS": 109.78,
   "HS/MS": 111.07,
   "MS": 125.86,
   "MS/NS": 50.0,
-  "NS": 50.0,
-  "note": "Speicher flexibel -70%"
+  "NS": 50.0
  },
- "Stuttgart Netze GmbH": {
-  "src": "https://www.stuttgart-netze.de/filer/sharing/1768313449/3518/",
-  "HS": 87.85,
-  "HS/MS": 85.17,
-  "MS": 88.21,
-  "MS/NS": 90.14,
-  "NS": 64.81
+ "E-Werk Netze GmbH & Co. KG": {
+  "src": "https://www.ew-netze.de/sites/default/files/media_document/2026-02/Preisblatt_Netzanschluss_2026_E-Werk-Netze.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ090",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 137.45,
+  "MS": 136.1
  },
- "NGN NETZGESELLSCHAFT NIEDERRHEIN MBH": {
-  "src": "https://cdn.swk.de/assets/download/Preisblatt Baukostenzuschuss, gültig ab 01.01.2026.pdf",
-  "HS": 92.64,
-  "HS/MS": 91.33,
-  "MS": 132.42,
-  "MS/NS": 133.82,
-  "NS": 31.56
+ "EGT Energie GmbH": {
+  "src": "https://www.egt-energie.de/fileadmin/egt/EGT_Energie/Fuer_Bauherren/Strom/2026-05-01_EGT_Preisuebersicht_BKZ.pdf",
+  "stand": "2026-05-01",
+  "beleg": "Paul BKZ052",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 202.8,
+  "MS/NS": 230.31
  },
- "Netze Duisburg GmbH": {
-  "src": "https://www.netze-duisburg.de/fileadmin/user_upload/Netz_nutzen/Netzzugang/Strom/251212_Netze_Duisburg_-_Preisblatt_Baukostenzuschuss_2026.pdf",
-  "HS": 126.53,
-  "HS/MS": 122.89,
-  "MS": 141.85,
-  "MS/NS": 152.89,
-  "NS": 68.98
+ "Energienetze Bayern GmbH": {
+  "src": "https://www.energienetze-bayern.com/content/dam/revu-global/energienetze-bayern/Files/Strom/Netzanschluss/energienetze-bayern-preisblatt-baukostenzuschuss.pdf",
+  "stand": "2026-10-01",
+  "beleg": "Paul BKZ012",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 120.11,
+  "MS/NS": 50.0,
+  "NS": 50.0
  },
- "Netze ODR GmbH": {
-  "src": "https://www.netze-odr.de/fileadmin/Netze-ODR/Dokumente/Unternehmen/Veroeffentlichungen/Netzanschluss/Preisblatt_BKZ.pdf",
-  "HS/MS": 152.69,
-  "MS": 155.88,
-  "MS/NS": 151.52,
-  "NS": 47.28,
-  "note": "gültig ab 07.07.2026"
+ "Energieversorgung Filstal GmbH & Co. KG": {
+  "src": "https://evf.de/dateien/downloads/evf-extern-strom-preisblatt-baukostenzuschuss-ab-01.02.2023.pdf",
+  "stand": "2023-02-01",
+  "beleg": "Paul BKZ206",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 85.0,
+  "MS": 80.0
  },
- "Regionetz GmbH": {
-  "src": "https://www.regionetz.de/de/Service/Downloads/Downloads/2026-Preisblatt-Baukostenzuschuss-oberhalb-der-Niederspannung.pdf",
-  "HS": 46.49,
-  "HS/MS": 74.0
+ "ENRW Energieversorgung Rottweil GmbH & Co. KG": {
+  "src": "https://www.enrw.de/ceasy/resource/?id=1473",
+  "stand": "2026",
+  "beleg": "Paul BKZ188",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 177.75,
+  "NS": 108.67
  },
- "EWE NETZ GmbH": {
-  "src": "https://www.ewe-netz.de/-/media/ewe-netz/downloads/2026_02_24_ewe_netz_nne_strom_2026.pdf",
-  "note": "BKZ 71,71 / 71,27 / 31,03 €/kW, Zuordnung unklar"
+ "FairNetz GmbH": {
+  "src": "https://www.fairnetzgmbh.de/Downloads/PDF/Strom/Preise-Preisbl%C3%A4tter/2026/Preisblatt%20Baukostenzusch%C3%BCsse%20%28BKZ%29_01.2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ105",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 160.0,
+  "HS/MS": 161.0,
+  "MS": 168.0,
+  "MS/NS": 177.0
  },
- "EAM Netz GmbH": {
-  "src": "https://www.eam-netz.de/fileadmin/user_upload/Hausanschluss/Netzanschlusskosten/Preisblatt_fuer_Baukostenzuschuesse_ab_01.01.2026.pdf",
-  "HS/MS": 156.79,
-  "MS": 164.66,
-  "MS/NS": 141.98
- },
- "Pfalzwerke Netz AG": {
-  "src": "https://www.pfalzwerke-netz.de/pfalzwerke-netz/downloads/netz-anschliessen/preisblatt_pfalzwerke_netz_ag_bkz_2026.pdf",
-  "note": "Werte 58,47/109,82/111,76/109,27/102,06 ohne eindeutige Ebenenzuordnung"
- },
- "RheinNetz GmbH (RNG)": {
-  "src": "https://www.rheinnetz.de/netzentgelte-strom-ab-dem-01.01.2026.pdfx",
-  "HS": 52.23,
-  "HS/MS": 59.72,
-  "MS": 59.0,
-  "MS/NS": 81.72,
-  "NS": 88.39
- },
- "NEW Netz GmbH": {
-  "src": "https://www.new-netz.de/mediathek/2026-01-01%20Preisblatt%20Netzanschl%C3%BCsse%20Strom-Wasser-Gas%20inkl.%20BKZ.pdf",
-  "HS/MS": 50.15,
-  "MS": 56.33,
-  "MS/NS": 61.48
- },
- "naturenergie netze GmbH": {
-  "src": "https://www.naturenergie-netze.de/fileadmin/ednetze/PDF/Geschaeftspartner/Lieferanten/Netzentgelte/2026/Preisblaetter_Gesamt_2026.pdf",
-  "HS": 127.45,
-  "HS/MS": 135.5,
-  "MS": 119.28,
-  "MS/NS": 119.33,
-  "NS": 31.5,
-  "note": "Spaltenzuordnung netto/brutto im PDF unklar"
- },
- "ovag Netz GmbH": {
-  "src": "https://www.ovag-netz.de/files/on/downloads/preisblaetter/netznutzung/ovagNetzGmbH_Preisblatt_Netznutzung_20251223.pdf",
-  "HS/MS": 49.96,
-  "MS": 78.83,
-  "MS/NS": 81.24
- },
- "swa Netze GmbH": {
-  "src": "https://www.swa-netze.de/fileadmin/content/17_swa_Netze/Downloads/Strom/02_Netzzugang_und_Entgelte/04_Preisblaetter/Preisblatt_2026.pdf",
-  "HS": 136.68,
-  "HS/MS": 146.97,
-  "MS": 154.16,
-  "MS/NS": 155.48
- },
- "Städtische Werke Netz+Service (Kassel)": {
-  "src": "https://netzplusservice.de/fileadmin/dokumente/Preisblatt_BKZ_2026.pdf",
-  "stand": "01.01.2026",
-  "HS": 144.4,
-  "HS/MS": 149.9,
-  "MS": 162.55,
-  "MS/NS": 169.61
+ "Hellenstein-Energie-Logistik GmbH": {
+  "src": "https://www.stadtwerke-heidenheim.de/preise-stromanschlusskosten.html",
+  "stand": "2026",
+  "beleg": "Paul BKZ233",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 180.06
  },
  "LEW Verteilnetz": {
-  "src": "https://www.lew-verteilnetz.de/media/4apj0vzh/preisblatt_bkz_2026_20251222.pdf",
-  "stand": "01.01.2026",
+  "src": "https://lew-verteilnetz.euwest01.umbraco.io/media/xaiblfra/preisblatt_bkz_2026_20251222.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ031",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
   "HS": 128.26,
   "HS/MS": 126.43,
   "MS": 127.84,
   "MS/NS": 185.57,
   "NS": 49.0
  },
- "Energienetze Mittelrhein": {
-  "src": "https://www.energienetze-mittelrhein.de/mediendateien/downloads/stromnetz/netzanschluss/2026-01-01-preisblatt-bkz.pdf",
-  "stand": "01.01.2026",
-  "note": "in €/kVA",
-  "HS/MS": 114.8,
-  "MS": 125.5,
-  "MS/NS": 116.1,
+ "Mainfranken Netze GmbH": {
+  "src": "https://www.mainfrankennetze.de/downloadcenter/01-netzkunden/strom/hausanschluss/preisblatt-ha-strom-01.01.25-19-ust.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ045",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 95.0,
+  "MS/NS": 120.0,
+  "NS": 140.0
+ },
+ "N-ERGIE Netz GmbH": {
+  "src": "https://www.n-ergie-netz.de/de/Versorgung/Hausanschluss/Produkte-Preise",
+  "stand": "2026",
+  "beleg": "Paul BKZ046",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 75.81,
+  "MS": 89.75,
+  "MS/NS": 86.05,
+  "NS": 73.9
+ },
+ "Netze BW GmbH": {
+  "src": "https://assets.cdn.netze-bw.de/xytfb1vrn7of/3WkwLb2wCAE2YcQuG0YU4m/b7c6b45dca004c75039d1f258978e25b/preisuebersicht-baukostenzuschuss-bkz-strom.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ011",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 162.97,
+  "HS/MS": 164.94,
+  "MS": 172.74,
+  "MS/NS": 167.67,
+  "NS": 30.0
+ },
+ "Netze ODR GmbH": {
+  "src": "https://www.netze-odr.de/fileadmin/Netze-ODR/Dokumente/Unternehmen/Veroeffentlichungen/Netzanschluss/Preisblatt_BKZ.pdf",
+  "stand": "2026-07-07",
+  "beleg": "Paul BKZ018",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 152.69,
+  "MS": 155.88,
+  "MS/NS": 151.52,
+  "NS": 47.28
+ },
+ "Regensburg Netz GmbH": {
+  "src": "https://www.regensburg-netz.de/fileadmin/Downloads/Fuer_Bauherren/Hausanschluss/Bedingungen/Anlage_1_Preisblatt_Niederspannung_ab_06_2026_signed.pdf",
+  "stand": "2026-06-01",
+  "beleg": "Paul BKZ062",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS/NS": 111.99,
+  "NS": 62.7
+ },
+ "SVI - Stromversorgung Ismaning GmbH": {
+  "src": "https://www.gwi-info.de/pdf/Netze/Strom/Preisblatt_Baukostenzuschuss_SVI.pdf",
+  "stand": "2026-10-01",
+  "beleg": "Paul BKZ066",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 77.56,
+  "MS/NS": 50.0,
   "NS": 50.0
+ },
+ "Stadtwerk am See": {
+  "src": "https://www.stadtwerk-am-see.de/de/Netz1/Stromnetz/Netzanschluss/202-SWSee-Preisblatt-Baukostenzuschuss-Stromnetz-fuer-das-Jahr-2026-07.03.2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ131",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Speicher: netzneutrale/netzdienliche Speicher: −70 % (> NS), −50 % (NS), befristet",
+  "HS": 178.0,
+  "MS": 173.0,
+  "NS": 71.0
+ },
+ "Stadtwerke Aalen GmbH": {
+  "src": "https://www.sw-aalen.de/uploads/attachment/download/347/Preisblatt_f%C3%BCr_Kostenpauschalen_06_25.pdf",
+  "stand": "2025-06-01",
+  "beleg": "Paul BKZ176",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 113.25,
+  "MS/NS": 109.33,
+  "NS": 58.05
+ },
+ "Stadtwerke Ansbach GmbH": {
+  "src": "https://www.stwan.de/Kopfnavigation/Netze/Veroeffentlichungspflichten/Stromnetz/Netzanschluss/Preisblatt-Baukostenzuschuss-Strom-ab-01.01.2025.pdf",
+  "stand": "2025-01-01",
+  "beleg": "Paul BKZ230",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 90.88,
+  "MS/NS": 98.79,
+  "NS": 74.14
+ },
+ "Stadtwerke Bietigheim-Bissingen GmbH": {
+  "src": "https://www.sw-bb.de/_Resources/Persistent/6/4/a/d/64ad46aeb423e2179d0f9f02419a5d9790ea50f4/Preisblatt_Netzanschluss_Strom_Bi-Bi_Version.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ056",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS/NS": 157.49,
+  "NS": 160.13
+ },
+ "Stadtwerke Böblingen GmbH & Co. KG": {
+  "src": "https://www.stadtwerke-boeblingen.de/files/public/133_Netze/427_Stromnetz/Downloads/swbb-preisuebersicht-bkz-strom.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ239",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 160.25,
+  "MS/NS": 154.85,
+  "NS": 45.13
+ },
+ "Stadtwerke Crailsheim GmbH": {
+  "src": "https://www.stw-crailsheim.de/bauen/hausanschluss-beantragen/",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ243",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 134.63
+ },
+ "Stadtwerke Forchheim GmbH": {
+  "src": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Pflichtveroeffentlichungen/Stromnetz/Strom_Netzanschluss/Preisblatt_BKZ_Positionspapier_2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ082",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 147.91,
+  "MS/NS": 195.64
+ },
+ "Stadtwerke Heidelberg Netze GmbH": {
+  "src": "https://www.netze-heidelberg.de/de/hausanschluss/So-kommen-Sie-zu-Ihrem-Hausanschluss/Baukostenzuschuss-Stromnetz.pdf",
+  "stand": "2025-08-01",
+  "beleg": "Paul BKZ111",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 112.65,
+  "MS": 118.23,
+  "NS": 68.73
+ },
+ "Stadtwerke Ingolstadt Netze GmbH": {
+  "src": "https://sw-i.de/fileadmin/media/02_PK/C_PK_Downloads/05_Services/Bauen_Modernisieren/Hausanschluss/Strom_Downloadueberbegriff/Baukostenzuschuss_Preisuebersicht.pdf",
+  "stand": "2020-07-01",
+  "beleg": "Paul BKZ124",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 121.34
+ },
+ "Stadtwerke Karlsruhe Netzservice GmbH": {
+  "src": "https://www.netzservice-swka.de/netze-wAssets/docs/downloads/preisblatt-netzanschluss-strom.pdf",
+  "stand": "2026-02-01",
+  "beleg": "Paul BKZ063",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Speicher: Reservierungsgebühr Netzanschlusskapazität BESS 1.260,50 €/MW netto (rückerstatt",
+  "HS": 71.0,
+  "HS/MS": 83.0,
+  "MS": 93.0,
+  "MS/NS": 75.0,
+  "NS": 72.0
+ },
+ "Stadtwerke Landshut": {
+  "src": "https://www.stadtwerke-landshut.de/wp-content/uploads/Preise-Netzanschluss-Strom.pdf",
+  "stand": "2026-05-01",
+  "beleg": "Paul BKZ080",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 83.11,
+  "MS/NS": 89.05,
+  "NS": 75.0
+ },
+ "Stadtwerke Ludwigsburg-Kornwestheim GmbH": {
+  "src": "https://www.swlb.de/de/Downloadordner/Hausanschluss/BKZ-Strom.pdf",
+  "stand": "2021-04-01",
+  "beleg": "Paul BKZ118",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 78.58,
+  "MS": 91.95,
+  "MS/NS": 35.0,
+  "NS": 35.0
+ },
+ "Stadtwerke Schweinfurt GmbH": {
+  "src": "https://www.stadtwerke-sw.de/netze/stromnetz",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ136",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 144.63,
+  "MS": 135.79,
+  "MS/NS": 79.83
+ },
+ "Stadtwerke Tuttlingen GmbH": {
+  "src": "https://www.swtenergie.de/de/Netze/Strom/Strom-Baukostenzuschuss-2026-04-Stadtwerke-Tuttlingen-Stand-2026-04.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ216",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 181.73,
+  "MS/NS": 181.86,
+  "NS": 92.64
+ },
+ "Stadtwerke Tübingen GmbH": {
+  "src": "https://www.swtue.de/fileadmin/user_upload/5Netze/Netzanschluss/Preisblatt_Baukostenzuschuss_Strom_RLM_2024.pdf",
+  "stand": "2024-01-01",
+  "beleg": "Paul BKZ128",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 80.0,
+  "HS/MS": 99.0,
+  "MS": 95.0,
+  "MS/NS": 85.0,
+  "NS": 66.0
+ },
+ "Stadtwerke Villingen-Schwenningen GmbH": {
+  "src": "https://www.svs-energie.de/fileadmin/user_upload/Netze/Installateure/Strom/2022_Baukostenzuschuss_Strom.pdf",
+  "stand": "2014-01-01",
+  "beleg": "Paul BKZ150",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 73.87,
+  "MS/NS": 99.34,
+  "NS": 74.4
+ },
+ "Stadtwerke Wertheim GmbH": {
+  "src": "https://www.stadtwerke-wertheim.de/de/Bauen-Modernisieren/Hausanschluss/Ihr-Hausanschluss-fuer-Ihr-Zuhause/Preisblatt-Baukostenzuschuss-Strom.pdf",
+  "stand": "2024-04-01",
+  "beleg": "Paul BKZ221",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 125.0,
+  "NS": 100.0
+ },
+ "Stuttgart Netze GmbH": {
+  "src": "https://www.stuttgart-netze.de/filer/sharing/1768313449/3518/",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ003",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 87.85,
+  "HS/MS": 85.17,
+  "MS": 88.21,
+  "MS/NS": 90.14,
+  "NS": 64.81
+ },
+ "Badenova Netze GmbH": {
+  "src": "https://a.storyblok.com/f/307935/x/784d6af53f/preisblaetter-bkz-oberhalb-niederspannung.pdf",
+  "stand": "2018-01-01",
+  "beleg": "Paul BKZ092",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 65.0,
+  "HS/MS": 60.0,
+  "MS": 45.0,
+  "MS/NS": 50.0
+ },
+ "naturenergie netze GmbH": {
+  "src": "https://www.naturenergie-netze.de/fileadmin/ednetze/PDF/Geschaeftspartner/Lieferanten/Netzentgelte/2026/Preisblaetter_Gesamt_2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ047",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 141.61,
+  "HS/MS": 150.56,
+  "MS": 132.53,
+  "MS/NS": 132.59,
+  "NS": 35.0
+ },
+ "swa Netze GmbH": {
+  "src": "https://www.swa-netze.de/fileadmin/content/17_swa_Netze/Downloads/Strom/02_Netzzugang_und_Entgelte/04_Preisblaetter/Preisblatt_2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ061",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 136.68,
+  "HS/MS": 146.97,
+  "MS": 154.16,
+  "MS/NS": 155.48
+ },
+ "ÜZ Mainfranken eG": {
+  "src": "https://www.uez.de/_Resources/Persistent/f/1/e/c/f1ec89f77ff107c37972e2e389869b5fc813afcc/2026_Pb_BKZ.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ044",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Abschlag Faktor 0,8 eingerechnet; Speicher: unterbrechbare VE −20 %",
+  "HS/MS": 132.03,
+  "MS": 143.13,
+  "MS/NS": 162.47,
+  "NS": 121.0
+ },
+ "Überlandwerk Rhön GmbH": {
+  "src": "https://www.uew-rhoen.de/de/Netz/Veroeffentlichungen/Veroeffentlichungen/2026-Preisblatt-Baukostenzuschuss-V4.pdf",
+  "stand": "2026",
+  "beleg": "Paul BKZ143",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 157.24,
+  "MS/NS": 169.02
+ },
+ "AVU Netz GmbH": {
+  "src": "https://avu-netz.de/baukostenzuschuss/",
+  "stand": "2026",
+  "beleg": "Paul BKZ102",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 83.0
+ },
+ "BEW Netze GmbH": {
+  "src": "https://www.bew-netze.de/anschlussbedingungen-und-baukostenzuschuss/",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ172",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Abschlag Faktor 0,6 eingerechnet",
+  "MS": 88.94
+ },
+ "Bielefelder Netz GmbH": {
+  "src": "https://www.bielefelder-netz.de/fileadmin/user_upload/Preisblatt_Strom_2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ078",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 131.86,
+  "HS/MS": 134.99,
+  "MS": 133.26,
+  "MS/NS": 138.05
+ },
+ "Bocholter Energie- und Wasserversorgung GmbH": {
+  "src": "https://www.bew-bocholt.de/netze/stromnetz/netzzugang",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ156",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 183.93
+ },
+ "Bonn-Netz GmbH": {
+  "src": "https://www.bonn-netz.de/fileadmin/dokumente/Unser_Netz/Preisblatt_Strom_2026_final.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ100",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 136.11,
+  "MS": 116.74
+ },
+ "Creos Deutschland GmbH": {
+  "src": "https://www.creos-net.de/strom/netzanschluss/baukostenzuschuss",
+  "stand": "2026",
+  "beleg": "Paul BKZ169",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Abschlag Faktor 0,5 eingerechnet",
+  "HS": 57.88,
+  "HS/MS": 93.76,
+  "MS": 114.36,
+  "MS/NS": 131.69,
+  "NS": 179.66
+ },
+ "Dortmunder Netz GmbH": {
+  "src": "https://do-netz.de/netzanschluss/strom/anschlussbedingungen",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ067",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 141.51,
+  "MS": 133.12
+ },
+ "EAM Netz GmbH": {
+  "src": "https://www.eam-netz.de/fileadmin/user_upload/Hausanschluss/Netzanschlusskosten/Preisblatt_fuer_Baukostenzuschuesse_ab_01.01.2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ004",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 156.79,
+  "MS": 164.66,
+  "MS/NS": 141.98,
+  "NS": 69.36
+ },
+ "ELE Verteilnetz GmbH": {
+  "src": "https://www.evng.de/content/dam/revu-global/evng/documents/energie_beziehen/strom/bkz_pb.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ026",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 153.22,
+  "MS": 144.27,
+  "MS/NS": 151.51
+ },
+ "ENERVIE Vernetzt GmbH": {
+  "src": "https://www.enervie-vernetzt.de/Portaldata/1/Resources/_02_downloads/strom/netzentgelte_/Preisblatt_Strom_2026_der_ENERVIE_Vernetzt_GmbH.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ068",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 119.85,
+  "HS/MS": 132.62,
+  "MS": 130.49,
+  "MS/NS": 133.23
+ },
+ "EWR Netz GmbH": {
+  "src": "https://www.ewr-netz.de/fileadmin/data/downloads/Kunden/Dienstleistungen/Netzanschluss/Strom/NG_S_003_0725_Preisblatt_BKZ_NE4-7.pdf",
+  "stand": "2025-08-01",
+  "beleg": "Paul BKZ076",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 54.9,
+  "MS": 59.9,
+  "MS/NS": 114.9,
+  "NS": 60.0
  },
  "Energie Waldeck-Frankenberg (EWF)": {
   "src": "https://www.ewf.de/fileadmin/user_upload/netz/strom/Baukostenzuschuss/PREISBLATT_STROM_BKZ_EWF_ab_01.01.2026.pdf",
-  "stand": "01.01.2026",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ005",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
   "HS/MS": 111.67,
   "MS": 132.23,
   "MS/NS": 169.01,
   "NS": 70.69
  },
- "Stadtwerke Elbtal": {
-  "src": "https://www.stadtwerke-elbtal.de/fileadmin/user_upload/pdf/netz-strom/preisblaetter-strom/Preisblatt-Baukostenzuschuss-Strom-2026.pdf",
-  "stand": "01.01.2026",
-  "MS": 137.04,
-  "MS/NS": 75.51,
-  "NS": 66.14
+ "Energienetze Mittelrhein": {
+  "src": "https://www.energienetze-mittelrhein.de/mediendateien/downloads/stromnetz/netzanschluss/2026-01-01-preisblatt-bkz.pdf?cid=2uf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ019",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 114.8,
+  "MS": 125.5,
+  "MS/NS": 116.1,
+  "NS": 50.0
  },
- "energis-Netzgesellschaft": {
-  "src": "https://www.energis-netzgesellschaft.de/fileadmin/dokumente/Downloads/Preise/pdf/SG_energis_Preisblatt_Verteilnetz_2026_1.pdf",
-  "stand": "01.01.2026",
-  "note": "MS-Anschluss (Umspannanlage Eigentum NB) – als MS/NS geführt",
-  "MS/NS": 153.86,
-  "NS": 105.0
+ "Hanau Netz GmbH": {
+  "src": "https://hanau-netz.de/assets/img/04_Marktpartner/01_Strom/20251210-HaNeG-PB-BKZ-Strom-ab-01.01.2026-1.0_s.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ161",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 125.63,
+  "MS": 119.99,
+  "MS/NS": 89.0,
+  "NS": 123.0
+ },
+ "Hertener Stadtwerke GmbH": {
+  "src": "https://www.hertener-stadtwerke.de/fileadmin/hertener-stadtwerke/downloads/03_netze/01_versorgungsnetze/Stromnetz/Netzanschluss/ab_2026_hertenerstadtwerke_preisblatt_ergaenzende_bedingungen_nav.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ251",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 108.94,
+  "MS/NS": 38.0,
+  "NS": 38.0
+ },
+ "LokalWerke GmbH": {
+  "src": "https://lokalwerke.de/wp-content/uploads/2026/01/11.2.9.7-AN01-Preisblatt-Ergaenzende-Bedingungen-NAV.pdf",
+  "stand": "2026",
+  "beleg": "Paul BKZ151",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Speicher: Batteriespeicher: 50 % des normalen BKZ",
+  "MS": 118.27,
+  "NS": 67.21
+ },
+ "Mainzer Netze GmbH": {
+  "src": "https://www.mainzer-netze.de/-/media/project/mainzer-stadtwerke/websites-mainzer-netze/mainzer-netze/dateien/ordnerstruktur-clean/g_s_w_anschluss/strom/s_bkz-ausserhalb-niederspannungsanschlussverordnung-nav.pdf?rev=6c33a437b23341a9bdb3eb6edbe12450&hash=E95C78DCFAEBA98816BF4A2E0CF9FED7",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ074",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Speicher: BKZ gilt auch für Batteriespeicher",
+  "HS": 145.25,
+  "HS/MS": 150.32,
+  "MS": 156.81,
+  "MS/NS": 153.76,
+  "NS": 72.0
  },
  "Mittelhessen Netz (Gießen)": {
   "src": "https://www.mit-n.de/fileadmin/user_upload/Dateien/Netzanschluesse/Strom/Preisblatt_Baukostenzuschuss.pdf",
-  "stand": "01.2026",
+  "stand": "2026",
+  "beleg": "Paul BKZ122",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
   "HS/MS": 105.11,
   "MS": 132.46,
   "MS/NS": 141.65
+ },
+ "NEW Netz GmbH": {
+  "src": "https://www.new-netz.de/mediathek/2026-01-01%20Preisblatt%20Netzanschl%C3%BCsse%20Strom-Wasser-Gas%20inkl.%20BKZ.pdf",
+  "stand": "2026",
+  "beleg": "Paul BKZ087",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Abschlag Faktor 0,4 eingerechnet",
+  "HS/MS": 50.15,
+  "MS": 56.33,
+  "MS/NS": 61.48,
+  "NS": 17.85
+ },
+ "NGN NETZGESELLSCHAFT NIEDERRHEIN MBH": {
+  "src": "https://cdn.swk.de/assets/download/Preisblatt Baukostenzuschuss, gültig ab 01.01.2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ006",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 92.64,
+  "HS/MS": 91.33,
+  "MS": 132.42,
+  "MS/NS": 133.82,
+  "NS": 31.56
+ },
+ "NRM Netzdienste Rhein-Main GmbH": {
+  "src": "https://www.nrm-netzdienste.de/resource/blob/162820/3bc600302876e60ee95115e5cc5ba0a3/bkz-aufstellung-ab-01-01-2026-strom-final-data.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ043",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 83.9,
+  "HS/MS": 89.2,
+  "MS": 116.8,
+  "MS/NS": 123.8,
+  "NS": 132.6
+ },
+ "Netze Duisburg GmbH": {
+  "src": "https://www.netze-duisburg.de/fileadmin/user_upload/Netz_nutzen/Netzzugang/Strom/251212_Netze_Duisburg_-_Preisblatt_Baukostenzuschuss_2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ007",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 126.53,
+  "HS/MS": 122.89,
+  "MS": 141.85,
+  "MS/NS": 152.89,
+  "NS": 68.98
+ },
+ "OsthessenNetz GmbH": {
+  "src": "https://osthessennetz.de/download/5004/",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ073",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 70.48,
+  "HS/MS": 78.91,
+  "MS": 109.16,
+  "MS/NS": 116.08,
+  "NS": 100.0
+ },
+ "Pfalzwerke Netz AG": {
+  "src": "https://www.pfalzwerke-netz.de/pfalzwerke-netz/downloads/netz-anschliessen/preisblatt_pfalzwerke%20netz%20ag_bkz_2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ008",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 102.06,
+  "HS/MS": 109.27,
+  "MS": 111.76,
+  "MS/NS": 109.82,
+  "NS": 58.47
+ },
+ "Regionetz GmbH": {
+  "src": "https://www.regionetz.de/de/Service/Downloads/Downloads/2026-Preisblatt-Baukostenzuschuss-oberhalb-der-Niederspannung.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ014",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Abschlag Faktor 0,5 eingerechnet",
+  "HS": 46.49,
+  "HS/MS": 74.0,
+  "MS": 71.2
+ },
+ "RheinNetz GmbH (RNG)": {
+  "src": "https://web.cdn.rheinnetz.de/cms/dokumente/netzentgelte-strom/netzentgelte-strom-ab-dem-01.01.2026.pdf?forced=true",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ037",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 52.23,
+  "HS/MS": 59.72,
+  "MS": 59.0,
+  "MS/NS": 81.72,
+  "NS": 88.39
+ },
+ "Stadtnetze Münster GmbH": {
+  "src": "https://www.stadtnetze-muenster.de/Stadtnetze/Dokumente/Sparten%C3%BCbergreifend/Stadtnetze%20M%C3%BCnster%20Preisblatt%20Netzanschl%C3%BCsse%20ab%2001.01.2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ095",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 123.13,
+  "NS": 47.06
+ },
+ "Stadtwerke Bochum Netz GmbH": {
+  "src": "https://www.stwbo-netz.de/netzanschluss",
+  "stand": "2026",
+  "beleg": "Paul BKZ093",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 85.07
+ },
+ "Stadtwerke Borken/Westf. GmbH": {
+  "src": "https://www.stadtwerke-borken.de/fileadmin/3_stadtwerke_borken/4_netze/1_stromnetz/netzanschluss-strom/Preisblatt_BKZ_2026_BOR.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ079",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Speicher: netzneutrale/netzdienliche Speicher: ×0,3; Grünstromspeicher frei",
+  "MS": 135.57
+ },
+ "Stadtwerke Coesfeld GmbH": {
+  "src": "https://www.stadtwerke-coesfeld.de/fileadmin/2_stadtwerke_coesfeld/4_netze/1_stromnetz/netzanschluss-strom/Preisblatt_BKZ_2026_COE.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ208",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Speicher: netzorientierte Speicher mit Leistungsbegrenzung × 0,3; marktorientierte voll",
+  "MS": 175.43
+ },
+ "Stadtwerke Detmold GmbH": {
+  "src": "https://www.stadtwerke-detmold.de/Kopfnavigation/Netze/Stromnetz/Netzzugang-Entgelte-Strom/Preisblatt-2026-Baukostenzuschuss-Strom-Stadtwerke-Detmold-GmbH.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ184",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 152.36,
+  "MS/NS": 157.04
+ },
+ "Stadtwerke Emsdetten GmbH": {
+  "src": "https://www.stadtwerke-emsdetten.de/wp-content/uploads/Preisblatt_Strom_BKZ_2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ248",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 166.78
+ },
+ "Stadtwerke Germersheim GmbH": {
+  "src": "https://www.stw-ger.de/de/Netz/Netz1/Stromnetz/Netzanschluss/Preisblatt-fuer-die-Erhebung-von-Baukostenzuschuesse.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ016",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 209.08,
+  "MS/NS": 249.44,
+  "NS": 57.4
+ },
+ "Stadtwerke Herne AG": {
+  "src": "https://www.stadtwerke-herne.de/netze/energie-verbrauchen/netzanschluss",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ125",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 134.84
+ },
+ "Stadtwerke Homburg GmbH": {
+  "src": "https://www.stadtwerke-homburg.de/fileadmin/dokumente/Netze/Stromnetz/Netzentgelte/2026/Baukostenzuschuss_Mittelspannung_2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ164",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 156.92,
+  "MS/NS": 208.41
+ },
+ "Stadtwerke Iserlohn GmbH": {
+  "src": "https://www.stadtwerke-iserlohn.de/582364-stadtwerke-iserlohn-de-wAssets/docs/netz/stromnetz/netzentgelte-strom/preisblatt-bkz-strom-2026-2025_12_16.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ146",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Speicher: Speicher: gleicher BKZ wie Bezug (eigene Tabelle, kein Rabatt)",
+  "HS": 110.22,
+  "HS/MS": 114.37,
+  "MS": 128.57,
+  "MS/NS": 130.06
+ },
+ "Stadtwerke Jülich GmbH": {
+  "src": "https://netz.stadtwerke-juelich.de/fileadmin/SW-Juelich/user_upload/Netze/NA_KOSTEN_S.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ083",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 155.55,
+  "MS/NS": 152.43,
+  "NS": 150.5
+ },
+ "SWK Stadtwerke Kaiserslautern Versorgungs-AG": {
+  "src": "https://www.swk-kl.de/_Resources/Persistent/b/9/3/8/b938ef499f8adb0a61b6a22366ddfb4322d9cb72/SWKVersorgung_Baukostenzuschuss-Strom.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ010",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 127.96
+ },
+ "Stadtwerke Neuwied GmbH": {
+  "src": "https://www.swn-neuwied.de/swn/Netzbetrieb/Fuer-Netzkunden/Netzanschluesse-Strom-Gas-Wasser/Netzanschluesse-Strom-Gas-Wasser/swn-BKZ-20260101.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ198",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 104.55,
+  "MS": 134.07,
+  "MS/NS": 168.41,
+  "NS": 107.42
+ },
+ "Stadtwerke Pirmasens Versorgungs GmbH": {
+  "src": "https://www.stadtwerke-pirmasens-netze.de/de/Veroeffentlichungen/Stromnetz/Netzentgelte/2026-Preisblatt-BKZ-Strom.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ013",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 154.0,
+  "MS/NS": 57.0,
+  "NS": 39.3
+ },
+ "Stadtwerke Ramstein-Miesenbach GmbH": {
+  "src": "https://www.stadtwerke-ramstein.de/wp-content/uploads/2025/12/Preisblatt-BKZ-2026_SwRm.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ035",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 165.6,
+  "MS/NS": 176.15,
+  "NS": 153.57
+ },
+ "Stadtwerke Saarbrücken Netz AG": {
+  "src": "https://www.saarbruecker-stadtwerke.de/media/download-5732d0e4dfbac",
+  "stand": "2015-12-01",
+  "beleg": "Paul BKZ106",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 66.6,
+  "MS/NS": 66.6
+ },
+ "Stadtwerke Unna GmbH": {
+  "src": "https://www.sw-unna.de/fileadmin/SW-Unna-Homepage_Dateien/Downloadcenter/Hausanschluss/Baukostenzuschuesse_Internet_2019.pdf",
+  "stand": "2019-01-01",
+  "beleg": "Paul BKZ196",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 85.0,
+  "NS": 50.0
+ },
+ "Stadtwerke Wiesbaden Netz GmbH": {
+  "src": "https://www.sw-netz.de/wp-content/uploads/2025_11_17_Anlage-2_EB_Preisblatt_BKZ_2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ096",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 18.0,
+  "HS/MS": 14.0,
+  "MS": 54.0,
+  "MS/NS": 65.0,
+  "NS": 52.1
+ },
+ "Städtische Werke Netz+Service (Kassel)": {
+  "src": "https://netzplusservice.de/fileadmin/dokumente/Preisblatt_BKZ_2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ015",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 144.4,
+  "HS/MS": 149.9,
+  "MS": 162.55,
+  "MS/NS": 169.61
+ },
+ "Syna GmbH": {
+  "src": "https://www.syna.de/content/dam/syna-de/dokumente/netzanschluss/mustervertr%C3%A4ge-und-preise/preisblatt_bkz.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ036",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 152.61,
+  "MS": 151.25,
+  "MS/NS": 45.0,
+  "NS": 45.0
+ },
+ "TWL Netze GmbH": {
+  "src": "https://www.twl-netze.de/fileadmin/user_upload/twl_netze/02_Dokumente/04_Netzkunden/4.2_Baukostenzuschuss/4.2.Preisblatt_BKZ_Strom.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ081",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS/MS": 172.26,
+  "MS": 145.64,
+  "MS/NS": 150.37,
+  "NS": 118.69
+ },
+ "WSW Netz GmbH": {
+  "src": "https://www.wsw-netz.de/fileadmin/wsw-netz/Dokumente/durchsuchbar/Stromnetz/Netzzugang/WSW-Netz-S-101_Preisblatt_Strom_2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ025",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 143.84,
+  "HS/MS": 150.17,
+  "MS": 163.8,
+  "MS/NS": 43.0,
+  "NS": 43.0
+ },
+ "Westfalen Weser Netz GmbH": {
+  "src": "https://www.ww-netz.com/wir/unternehmen/netzdaten/strom/netzanschluss",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ033",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 128.29,
+  "HS/MS": 125.04,
+  "MS": 125.32,
+  "MS/NS": 122.0
+ },
+ "Westnetz GmbH": {
+  "src": "https://www.westnetz.de/content/dam/revu-global/westnetz/documents/ueber-westnetz/unser-netz/netzentgelte-strom/preisblatt-baukostenzuschuesse-strom-01-05-2026.pdf",
+  "stand": "2026-05-01",
+  "beleg": "Paul BKZ020",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "HS": 88.0,
+  "HS/MS": 89.0,
+  "MS": 82.0,
+  "MS/NS": 87.0,
+  "NS": 47.0
+ },
+ "e-regio Netz GmbH": {
+  "src": "https://cms.e-regio.de/assets/global/Dokumente/e-regio-netz.de/01012026/Fachunternehmer/Preisblatt-BKZ-e-regio-Netz-GmbH-01.01.2026.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ123",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 95.64,
+  "MS/NS": 132.27,
+  "NS": 24.64
+ },
+ "energis-Netzgesellschaft": {
+  "src": "https://www.energis-netzgesellschaft.de/fileadmin/dokumente/energie_beziehen/Preise/SG_energis_Preisblatt_Verteilnetz_2026-02.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ053",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 153.86,
+  "MS/NS": 163.47,
+  "NS": 105.0
+ },
+ "enwag energie- und wassergesellschaft mbh": {
+  "src": "https://www.enwag.de/de/Netze/Veroeffentlichungen-Auskuenfte/Stromnetzdaten1/Netzanschluss/Preisblatt-Baukostenzuschuesse-2026-akt.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ237",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "MS": 120.0,
+  "MS/NS": 90.0
+ },
+ "ovag Netz GmbH": {
+  "src": "https://www.ovag-netz.de/files/on/downloads/preisblaetter/netznutzung/ovagNetzGmbH_Preisblatt_Netznutzung_20251223.pdf",
+  "stand": "2026-01-01",
+  "beleg": "Paul BKZ072",
+  "quelle_datensatz": "Schneider-Strittmatter (2026), BKZ-Datensatz 2026, CC BY 4.0",
+  "note": "Abschlag Faktor 0,5 eingerechnet",
+  "HS/MS": 49.96,
+  "MS": 78.83,
+  "MS/NS": 81.24
  },
  "Gelsenwasser Energienetze GmbH": {
   "stand": "01.01.2026 (netto aus brutto/1,19)",
   "MS": 107.2,
   "MS/NS": 115.51,
   "NS": 121.05,
-  "src": "https://www.gw-energienetze.de/fileadmin/gw-energienetze/20_netzanschluss/2025-12-12_preisblatt_netzanschl%C3%BCsse_und_bkz_strom_2026.pdf"
- },
- "Stadtwerke Ingolstadt Netze GmbH": {
-  "MS": 121.34,
-  "MS/NS": 88.4,
-  "NS": 65.0,
-  "src": "https://swi-netze.de/fileadmin/media/04_Netze/C_Netze_Downloads/PDFs/01_Strom/Hausanschluss/Infos/Baukostenzuschuss_Preisuebersicht.pdf",
-  "stand": "Preistabelle seit 07/2020, Dokument Stand 01.01.2026"
- },
- "ELE Verteilnetz GmbH": {
-  "HS/MS": 153.22,
-  "MS": 144.27,
-  "MS/NS": 151.51,
-  "NS": 66.66,
-  "src": "https://www.evng.de/content/dam/revu-global/evng/documents/energie_beziehen/strom/bkz_pb.pdf"
- },
- "E.DIS Netz GmbH": {
-  "HS": 73.88,
-  "HS/MS": 110.3,
-  "MS": 80.68,
-  "src": "https://www.e-dis-netz.de/content/dam/revu-global/e-dis-netz/dokumente/BKZ-Strom.pdf"
- },
- "Schleswig-Holstein Netz GmbH": {
-  "HS": 51.79,
-  "HS/MS": 52.36,
-  "MS": 62.58,
-  "NS": 29.0,
-  "src": "https://www.sh-netz.com/content/dam/revu-global/sh-netz/Documents/Energie_anschliessen/Stromnetz/ergaenzendeBedingungen/sh-netz_anschliessen_stromnetz_baukostenzuschuss_008p_0724_0925_web.pdf"
- },
- "Stadtwerke Heidelberg Netze GmbH": {
-  "HS": 112.65,
-  "MS": 118.23,
-  "NS": 68.73,
-  "src": "https://www.netze-heidelberg.de/de/hausanschluss/So-kommen-Sie-zu-Ihrem-Hausanschluss/Baukostenzuschuss-Stromnetz.pdf"
- },
- "Creos Deutschland GmbH": {
-  "MS": 114.36,
-  "src": "https://www.creos-net.de/strom/netzanschluss/baukostenzuschuss"
- },
- "Stadtwerke Landshut": {
-  "MS": 83.11,
-  "MS/NS": 89.05,
-  "NS": 75.0,
-  "src": "https://www.stadtwerke-landshut.de/wp-content/uploads/Preise-Netzanschluss-Strom.pdf?ver=1"
- },
- "enwag energie- und wassergesellschaft mbh": {
-  "MS": 136.04,
-  "MS/NS": 185.38,
-  "NS": 111.92,
-  "src": "https://www.enwag.de/de/Netze/Veroeffentlichungen-Auskuenfte/Stromnetzdaten1/NNE-Strom-enwag-NEU-Z026-final.pdf"
- },
- "ENRW Energieversorgung Rottweil GmbH & Co. KG": {
-  "MS": 177.75,
-  "NS": 108.67,
-  "src": "https://www.enrw.de/ceasy/resource/?id=1473&download=1"
+  "src": "https://www.gw-energienetze.de/fileadmin/gw-energienetze/20_netzanschluss/2025-12-12_preisblatt_netzanschl%C3%BCsse_und_bkz_strom_2026.pdf",
+  "beleg": "eigene Recherche (bei Paul: keine Angabe gefunden)"
  },
  "GRUPPEN-GAS- UND ELEKTRIZITÄTSWERK BERGSTRASSE AKTIENGESELLSCHAFT": {
   "MS": 82.91,
-  "src": "https://www.gipsprojekt.de/featureGips/ggew_bergstrasse/EnwgTool/Stromnetz/Baukostenzuschuss/Baukostenzuschuss_BKZ/Baukostenzuschuss-MS-ab-01.01.2026.pdf"
+  "src": "https://www.gipsprojekt.de/featureGips/ggew_bergstrasse/EnwgTool/Stromnetz/Baukostenzuschuss/Baukostenzuschuss_BKZ/Baukostenzuschuss-MS-ab-01.01.2026.pdf",
+  "beleg": "eigene Recherche (bei Paul: keine Angabe gefunden)"
  }
 }

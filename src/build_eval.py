@@ -137,8 +137,9 @@ wsN.cell(row=r + 1, column=1, value='Hinweise: wesernetz nur Zone ≥2.500 h, vo
 wsB = wb.create_sheet('BKZ')
 wsB['A1'] = 'Baukostenzuschuss (BKZ) 2026 in €/kW netto'; wsB['A1'].font = FT
 wsB['A2'] = ('BNetzA-Positionspapier BK8 (11/2024): BKZ = Ø der Leistungspreise ≥2.500 h der letzten 5 Jahre der Anschlussebene. '
-             'Wo kein BKZ veröffentlicht/gefunden: Proxy = LP ≥2.500 h 2026 der MS (Netzentgelte). Proxy = Einjahreswert, daher nur Näherung.'); wsB['A2'].font = FGREY
-bcols = ['VNB', 'Bundesland', 'HS', 'HS/MS', 'MS', 'MS/NS', 'NS', 'Proxy MS\n(LP≥ 2026)', 'BKZ MS\nverwendet', 'Basis', 'Hinweis', 'Quelle']
+             'Nur veröffentlichte, am Original belegte Werte, überwiegend aus dem BKZ-Datensatz von P. Schneider-Strittmatter (Stichtag 24.11.2026, CC BY 4.0, '
+             'github.com/pstrittmatter13/bkz-karte); keine Ersatzwerte. €/kVA-Angaben wie dort in €/kW umgerechnet. Spalte H nur zur Information (kein BKZ).'); wsB['A2'].font = FGREY
+bcols = ['VNB', 'Bundesland', 'HS', 'HS/MS', 'MS', 'MS/NS', 'NS', 'zum Vergleich:\nLP≥ 2026 MS', 'BKZ MS\nverwendet', 'Beleg', 'Hinweis', 'Quelle']
 header(wsB, 4, bcols, [34, 10, 9, 9, 9, 9, 9, 11, 11, 13, 50, 60])
 bkz_names = {}
 for n in BKZ: bkz_names.setdefault(disp(n), []).append(('B', n))
@@ -154,14 +155,14 @@ for dn in sorted(bkz_names, key=str.lower):
     for j, lv in enumerate(LEVELS):
         put(wsB, r, 3 + j, (b or {}).get(lv), FIN, '0.00')
     put(wsB, r, 8, f'=IFERROR(IF(INDEX(Netzentgelte!${msc}$5:${msc}${NE_LAST},MATCH(A{r},Netzentgelte!$A$5:$A${NE_LAST},0))="","",INDEX(Netzentgelte!${msc}$5:${msc}${NE_LAST},MATCH(A{r},Netzentgelte!$A$5:$A${NE_LAST},0))),"")', FLINK, '0.00')
-    put(wsB, r, 9, f'=IF(ISNUMBER(E{r}),E{r},IF(ISNUMBER(H{r}),H{r},""))', F, '0.00')
-    put(wsB, r, 10, f'=IF(ISNUMBER(E{r}),"veröffentlicht",IF(ISNUMBER(H{r}),"Proxy LP≥",""))')
+    put(wsB, r, 9, f'=IF(ISNUMBER(E{r}),E{r},"")', F, '0.00')
+    put(wsB, r, 10, (b or {}).get('beleg', 'veröffentlicht') if b and 'MS' in b else '')
     put(wsB, r, 11, (b or {}).get('note', ''))
     put(wsB, r, 12, (b or {}).get('src', ''))
     bkz_rows[dn] = r; r += 1
 BKZ_LAST = r - 1
 wsB.freeze_panes = 'C5'
-wsB.cell(row=r + 1, column=1, value='Ohne eindeutige Ebenenzuordnung (nicht ausgewertet): EWE NETZ 71,71 / 71,27 / 31,03 €/kW; Pfalzwerke 58,47 / 109,82 / 111,76 / 109,27 / 102,06 €/kW. ÜNB-Referenz (Turn 1): HöS 96,91, HöS/HS 113,15 €/kW. Energienetze Mittelrhein in €/kVA (≈ €/kW bei cos φ = 1).').font = FGREY
+wsB.cell(row=r + 1, column=1, value='Quelle der Werte mit Beleg „Paul BKZxxx“: Schneider-Strittmatter, P. (2026): Baukostenzuschüsse der Stromverteilnetzbetreiber oberhalb der Niederspannung in Deutschland, Stichtag 24.11.2026, v1.0.0, CC BY 4.0, https://github.com/pstrittmatter13/bkz-karte. Abgleich mit den früheren eigenen Werten: data/bkz_abgleich_paul.csv.').font = FGREY
 
 # ======================= NAP Rohdaten =======================
 wsR = wb.create_sheet('NAP_Rohdaten')
@@ -375,7 +376,7 @@ lines += [
     ('Methodik & Grenzen', FB),
     ('• NAP-Kennwerte = geschätzte Gesamtkosten ÷ Menge je Netzebene (Zeiträume T5+T10 gepoolt, Basis NAP 2026 vom Okt./Nov. 2026 mit netzdimensionierendem Ausbau ohne reinen Ersatz; NAP 2024 nur als Fallback je Netzebene). Die VNB grenzen weiterhin unterschiedlich ab (Trassen- vs. Stromkreis-km, UW- vs. Trafo-Zählung, Rundungen) – Kennwerte sind daher Indikatoren, keine Ausschreibungspreise.', F),
     ('• Städtische Netze haben strukturell höhere €/m (Tiefbau, Oberflächen, Mehrfachkabel), ländliche Flächennetze niedrigere – deshalb Spalte „Netztyp" zum Filtern.', F),
-    ('• BKZ folgt seit 2025 dem BNetzA-Leistungspreismodell (Ø LP ≥2.500 h über 5 Jahre); wo kein BKZ auffindbar war, wird der LP ≥2.500 h 2026 als Proxy genutzt (gekennzeichnet).', F),
+    ('• BKZ: nur veröffentlichte, am Original belegte Werte (überwiegend BKZ-Datensatz P. Schneider-Strittmatter 2026, CC BY 4.0); keine Ersatzwerte aus Leistungspreisen.', F),
     ('• Netzentgelte: Referenzkunde MS 1 MW / 4.000 h, NS-RLM 100 kW / 1.600 h (änderbar). Ohne Umlagen, Konzessionsabgabe, Messstellenbetrieb, USt.', F),
     ('• Abdeckung: NAP-pflichtige VNB (> 100.000 Kunden) mit auswertbarer Tabelle; Preisblätter einiger großer VNB (u. a. E.DIS, SH Netz, MITNETZ, Syna, LEW, Stromnetz Hamburg) waren nicht maschinell abrufbar und fehlen bei den Netzentgelten.', F),
 ]

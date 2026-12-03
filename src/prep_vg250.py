@@ -1,7 +1,8 @@
 """VG250-Gemeinden für build_geo.py vorbereiten.
 
 Quelle: © GeoBasis-DE / BKG, VG250-EW (dl-de/by-2-0), als R-Datensatz aufbereitet in
-https://github.com/dimfalk/vg250 (data/vg250.rda, EPSG:4326).
+https://github.com/dimfalk/vg250 (data/vg250.rda, EPSG:4326), Stand Commit ec48e30 (20.12.2025, 10.978 Gemeinden;
+neuere Fassungen haben eine andere Gemeindezahl und passen nicht zu geo/res_gem.json).
 Aufruf: python prep_vg250.py pfad/zu/vg250.rda   -> geo/gem.pkl
 Benötigt: pip install rdata shapely pandas
 """

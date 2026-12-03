@@ -1,17 +1,17 @@
 Status,Netzbetreiber,Bundesland,Einwohner_im_Netzgebiet,fehlt
-im Atlas,Stromnetz Hamburg / Hamburger Energienetze,Hamburg,1910160,Netzentgelte 2026; BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stromnetz Hamburg / Hamburger Energienetze,Hamburg,1910160,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,LEW Verteilnetz,Bayern,1036216,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,NRM Netzdienste Rhein-Main (Frankfurt),Hessen,775790,Netzentgelte 2026; BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,SachsenNetze HS.HD,Sachsen,592537,Netzentgelte 2026; BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,SachsenNetze (Dresden),Sachsen,566222,Netzentgelte 2026; BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,energis-Netzgesellschaft,Saarland,419428,Netzentgelte 2026; BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,OsthessenNetz,"Bayern, Hessen, Thüringen",267355,Netzentgelte 2026; BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,NRM Netzdienste Rhein-Main (Frankfurt),Hessen,775790,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,SachsenNetze HS.HD,Sachsen,592537,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,SachsenNetze (Dresden),Sachsen,566222,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,energis-Netzgesellschaft,Saarland,419428,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,OsthessenNetz,"Bayern, Hessen, Thüringen",267355,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Celle-Uelzen Netz (SVO),Niedersachsen,246042,Netzentgelte 2026; BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Oberhausener Netzgesellschaft,Nordrhein-Westfalen,211099,Netzentgelte 2026; BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Hamm,Nordrhein-Westfalen,180761,Netzentgelte 2026; BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,SWT Stadtwerke Trier Versorgungs-GmbH,Rheinland-Pfalz,112737,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Thüga Energienetze GmbH,"Baden-Württemberg, Baden-Württemberg (Bodensee), Rheinland-Pfalz",110669,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerk am See,Baden-Württemberg,108385,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerk am See,Baden-Württemberg,108385,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Netzgesellschaft Gütersloh mbH,Nordrhein-Westfalen,102464,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,EVI Energieversorgung Hildesheim GmbH & Co. KG,Niedersachsen,102325,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Aschaffenburger Versorgungs-GmbH,Bayern,101952,Netzentgelte 2026; BKZ MS
@@ -20,7 +20,7 @@ noch nicht im Atlas,Kreiswerke Main-Kinzig GmbH,Hessen,96410,Netzentgelte 2026; 
 noch nicht im Atlas,GeraNetz GmbH,Thüringen,94847,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,SÜC Energie und H2O GmbH,"Bayern, Thüringen",94628,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Leitungspartner GmbH,Nordrhein-Westfalen,93323,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Villingen-Schwenningen GmbH,Baden-Württemberg,92146,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Villingen-Schwenningen,Baden-Württemberg,92146,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Stadtwerke Ratingen GmbH,Nordrhein-Westfalen,87513,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Marburg GmbH,Hessen,87300,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Konstanz GmbH,Baden-Württemberg,85770,Netzentgelte 2026; BKZ MS
@@ -33,29 +33,29 @@ noch nicht im Atlas,Dessauer Stromversorgung GmbH,Sachsen-Anhalt,79686,Netzentge
 noch nicht im Atlas,TWS Netz GmbH,Baden-Württemberg,77309,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Troisdorf GmbH,Nordrhein-Westfalen,76503,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Rosenheim Netze GmbH,Bayern,76064,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,StWB Stadtwerke Brandenburg an der Havel GmbH &,Brandenburg,73921,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Bocholter Energie- und Wasserversorgung GmbH,Nordrhein-Westfalen,72409,Netzentgelte 2026; BKZ MS
+im Atlas,StWB Stadtwerke Brandenburg an der Havel,Brandenburg,73921,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Bocholter Energie- und Wasserversorgung,Nordrhein-Westfalen,72409,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Stadtwerke Südholstein GmbH,Schleswig-Holstein,71001,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,BEW Netze GmbH,Nordrhein-Westfalen,70502,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Aalen GmbH,Baden-Württemberg,69147,Netzentgelte 2026; BKZ MS
+im Atlas,BEW Netze,Nordrhein-Westfalen,70502,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Aalen,Baden-Württemberg,69147,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Stadtwerke Lippstadt GmbH,Nordrhein-Westfalen,69047,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Osterholzer Stadtwerke GmbH & Co. KG,Niedersachsen,65952,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Sindelfingen GmbH,Baden-Württemberg,65504,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Verteilnetz Plauen GmbH,Sachsen,65218,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Neubrandenburger Stadtwerke GmbH,Mecklenburg-Vorpommern,64390,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Elmshorn,Schleswig-Holstein,64341,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Überlandwerk Leinetal GmbH,Niedersachsen,62460,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Hertener Stadtwerke GmbH,Nordrhein-Westfalen,62204,Netzentgelte 2026; BKZ MS
+im Atlas,Neubrandenburger Stadtwerke,Mecklenburg-Vorpommern,64390,Netzentgelte 2026; BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Elmshorn,Schleswig-Holstein,64341,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Überlandwerk Leinetal,Niedersachsen,62460,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Hertener Stadtwerke,Nordrhein-Westfalen,62204,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Stadtwerke Greifswald GmbH,Mecklenburg-Vorpommern,61613,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Regionalwerk Bodensee Netze GmbH & Co. KG,Baden-Württemberg,60732,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Vereinigte Stadtwerke Netz GmbH,Schleswig-Holstein,60367,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Unna GmbH,Nordrhein-Westfalen,60223,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Unna,Nordrhein-Westfalen,60223,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Stadtwerke GmbH Bad Kreuznach,Rheinland-Pfalz,60163,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Mainnetz GmbH,Hessen,59401,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Bietigheim-Bissingen GmbH,Baden-Württemberg,58945,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Albstadtwerke GmbH,Baden-Württemberg,58828,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Bietigheim-Bissingen,Baden-Württemberg,58945,Netzentgelte 2026; BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Albstadtwerke,Baden-Württemberg,58828,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Energie- und Wasserversorgung Bruchsal GmbH,Baden-Württemberg,57585,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Lutherstadt Wittenberg GmbH,Sachsen-Anhalt,57056,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Lutherstadt Wittenberg,Sachsen-Anhalt,57056,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Stadtwerke Görlitz AG,Sachsen,56694,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Waiblingen GmbH,Baden-Württemberg,55917,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Hilden GmbH,Nordrhein-Westfalen,55689,Netzentgelte 2026; BKZ MS
@@ -67,13 +67,13 @@ noch nicht im Atlas,Stadtwerke Kleve GmbH,Nordrhein-Westfalen,53458,Netzentgelte
 noch nicht im Atlas,Stadtwerke Straubing Strom und Gas GmbH,Bayern,53296,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Netzgesellschaft Ahlen mbH,Nordrhein-Westfalen,53278,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Menden GmbH,Nordrhein-Westfalen,52177,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Böblingen GmbH & Co. KG,Baden-Württemberg,52093,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Böblingen,Baden-Württemberg,52093,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Elektrizitätswerk Wörth an der Donau Rupert,Bayern,51927,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Langen GmbH,Hessen,51509,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,NordNetz GmbH,Schleswig-Holstein,51002,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Emden GmbH,Niedersachsen,50659,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Freisinger Stadtwerke Versorgungs-GmbH,Bayern,49939,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Hellenstein-Energie-Logistik GmbH,Baden-Württemberg,49895,Netzentgelte 2026; BKZ MS
+im Atlas,Hellenstein-Energie-Logistik,Baden-Württemberg,49895,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Stadtwerke Suhl/Zella-Mehlis Netz GmbH,Thüringen,49431,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Achim AG,Niedersachsen,49381,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,EnergieSüdwest Netz GmbH,Rheinland-Pfalz,48341,Netzentgelte 2026; BKZ MS
@@ -104,17 +104,17 @@ noch nicht im Atlas,Stromnetz Weiden i.d.OPf. GmbH & Co. KG,Bayern,43188,Netzent
 noch nicht im Atlas,Stadtwerke Emmendingen GmbH,Baden-Württemberg,42934,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,EVB Netze GmbH,Thüringen,42817,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Amberg Versorgungs GmbH,Bayern,42676,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Homburg GmbH,Saarland,42498,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Homburg,Saarland,42498,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Stadtwerke Dreieich GmbH,Hessen,42389,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Ansbach GmbH,Bayern,42311,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Energienetze Bayern GmbH,Bayern,41822,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Ansbach,Bayern,42311,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Energienetze Bayern,Bayern,41822,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Stadtwerke Nürtingen GmbH,Baden-Württemberg,41447,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Buchholz in der Nordheide GmbH,Niedersachsen,41290,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Neumarkt i.d.OPf. Energie GmbH,Bayern,41255,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Nordhausen Netz GmbH,Thüringen,41233,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Freiberger Stromversorgung GmbH,Sachsen,41045,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Rendsburg GmbH,Schleswig-Holstein,41015,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Pirmasens Versorgungs GmbH,Rheinland-Pfalz,40941,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Pirmasens Versorgungs,Rheinland-Pfalz,40941,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Stadtwerke Schneeberg GmbH,Sachsen,40701,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Schorndorf GmbH,Baden-Württemberg,40614,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Lemgo GmbH,Nordrhein-Westfalen,40531,Netzentgelte 2026; BKZ MS
@@ -137,18 +137,18 @@ noch nicht im Atlas,Energie- und Wasserwerke Bautzen GmbH,Sachsen,38039,Netzentg
 noch nicht im Atlas,Stadtwerke Haltern am See GmbH,Nordrhein-Westfalen,38033,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Netzgesellschaft Bitterfeld-Wolfen mbH,Sachsen-Anhalt,37850,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,WEV Warendorfer Energieversorgung GmbH,Nordrhein-Westfalen,37847,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Tuttlingen GmbH,Baden-Württemberg,37784,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Tuttlingen,Baden-Württemberg,37784,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Energieversorgung Beckum GmbH & Co. KG,Nordrhein-Westfalen,37452,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Coesfeld GmbH,Nordrhein-Westfalen,37259,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Coesfeld,Nordrhein-Westfalen,37259,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Überlandwerk Erding GmbH & Co. KG,Bayern,37169,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Mühlhausen Netz GmbH,Thüringen,36641,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Lindau (B) GmbH & Co. KG,"Baden-Württemberg, Bayern",36638,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Emsdetten GmbH,Nordrhein-Westfalen,36556,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,EGT Energie GmbH,Baden-Württemberg,36524,Netzentgelte 2026; BKZ MS
+im Atlas,EGT Energie,Baden-Württemberg,36524,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,EVL Energieversorgung Limburg GmbH,Hessen,36506,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Winsen (Luhe) GmbH,Niedersachsen,36499,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Rheinhessische Energie- und Wasserversorgungs-GmbH,Rheinland-Pfalz,36390,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Crailsheim GmbH,Baden-Württemberg,36239,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Crailsheim,Baden-Württemberg,36239,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Stadtwerke Bad Vilbel GmbH,Hessen,36021,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Deggendorf GmbH,Bayern,35757,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Steinfurt GmbH,Nordrhein-Westfalen,35456,Netzentgelte 2026; BKZ MS
@@ -167,8 +167,8 @@ noch nicht im Atlas,Stadtwerke Uelzen GmbH,Niedersachsen,33991,Netzentgelte 2026
 noch nicht im Atlas,Stadtwerke Bad Nauheim GmbH,Hessen,33809,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Fröndenberg Wickede GmbH,Nordrhein-Westfalen,33663,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Schwedt GmbH,Brandenburg,33635,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Forchheim GmbH,Bayern,33610,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Jülich GmbH,Nordrhein-Westfalen,33359,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Forchheim,Bayern,33610,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Jülich,Nordrhein-Westfalen,33359,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Elektrizitätsnetze Allgäu GmbH,Bayern,33179,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Annaberg-Buchholz Energie AG,Sachsen,32969,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,NHL Netzgesellschaft Heilbronner Land GmbH & Co.,Baden-Württemberg,32968,Netzentgelte 2026; BKZ MS
@@ -190,7 +190,7 @@ noch nicht im Atlas,Energie- und Wasserversorgung Altenburg GmbH,Thüringen,3158
 noch nicht im Atlas,Versorgungsbetriebe Hoyerswerda GmbH,Sachsen,31404,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Burgdorf Netz GmbH,Niedersachsen,31302,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Eschwege GmbH,Hessen,31090,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Wertheim GmbH,"Baden-Württemberg, Bayern",30964,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Wertheim,"Baden-Württemberg, Bayern",30964,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Stadtwerke Werl GmbH,Nordrhein-Westfalen,30938,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Neuburg a. d. Donau,Bayern,30881,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Bad Hersfeld GmbH,Hessen,30770,Netzentgelte 2026; BKZ MS
@@ -214,7 +214,7 @@ noch nicht im Atlas,Stadtwerke Quickborn GmbH,Schleswig-Holstein,28615,Netzentge
 noch nicht im Atlas,Stadtwerke Verden GmbH,Niedersachsen,28453,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,REDINET Burgenland GmbH,Sachsen-Anhalt,28345,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Arnstadt Netz GmbH & Co. KG,Thüringen,28264,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Germersheim GmbH,"Baden-Württemberg, Rheinland-Pfalz",28095,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Germersheim,"Baden-Württemberg, Rheinland-Pfalz",28095,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Stadtwerke Olching Stromnetz GmbH & Co. KG,Bayern,28052,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Strausberg GmbH,Brandenburg,27780,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Ahrtal-Werke GmbH,Rheinland-Pfalz,27647,Netzentgelte 2026; BKZ MS
@@ -254,7 +254,7 @@ noch nicht im Atlas,Stadtwerke Staßfurt GmbH,Sachsen-Anhalt,23963,Netzentgelte 
 noch nicht im Atlas,Stadtwerke Nordfriesland - Netz GmbH,Schleswig-Holstein,23822,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Döbeln GmbH,Sachsen,23728,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Elektrizitätswerk Goldbach-Hösbach GmbH & Co. KG,Bayern,23623,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Versorgungsbetriebe Hann. Münden GmbH,Niedersachsen,23418,Netzentgelte 2026; BKZ MS
+im Atlas,Versorgungsbetriebe Hann. Münden,Niedersachsen,23418,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Stromnetz Weilheim GmbH & Co. KG,Bayern,23378,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,"Licht-, Kraft- und Wasserwerke Kitzingen GmbH",Bayern,23377,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Warburg GmbH,Nordrhein-Westfalen,23336,Netzentgelte 2026; BKZ MS
@@ -325,7 +325,7 @@ noch nicht im Atlas,Stadtwerke Parchim GmbH,Mecklenburg-Vorpommern,18270,Netzent
 noch nicht im Atlas,EGF EnergieGesellschaft Frankenberg mbH,Hessen,18138,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Sigmaringen GmbH,Baden-Württemberg,18127,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Vilshofen GmbH,Bayern,18061,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,SVI - Stromversorgung Ismaning GmbH,Bayern,18043,Netzentgelte 2026; BKZ MS
+im Atlas,SVI - Stromversorgung Ismaning,Bayern,18043,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,Gemeindewerke Halstenbek,Schleswig-Holstein,18042,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Bad Saulgau,Baden-Württemberg,17724,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Netzgesellschaft Forst (Lausitz) mbH & Co. KG,Brandenburg,17721,Netzentgelte 2026; BKZ MS
@@ -467,7 +467,7 @@ noch nicht im Atlas,Licht- und Kraftwerke Helmbrechts GmbH,Bayern,8372,Netzentge
 noch nicht im Atlas,Stadtwerke Bad Sooden-Allendorf,Hessen,8370,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Stadtwerke Bad Herrenalb GmbH,Baden-Württemberg,8284,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Gemeindewerke Neuendettelsau,Bayern,8282,Netzentgelte 2026; BKZ MS
-noch nicht im Atlas,Stadtwerke Ramstein-Miesenbach GmbH,Rheinland-Pfalz,8167,Netzentgelte 2026; BKZ MS
+im Atlas,Stadtwerke Ramstein-Miesenbach,Rheinland-Pfalz,8167,Netzentgelte 2026; Netzentgelte 2025; Netzentgelte 2027 vorläufig
 noch nicht im Atlas,"Stadtwerke Baiersdorf KU, AöR",Bayern,8074,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Elektrizitäts-Genossenschaft Schlachters eG,Bayern,7641,Netzentgelte 2026; BKZ MS
 noch nicht im Atlas,Elektrizitätswerk Wennenmühle Schörger KG,Bayern,7614,Netzentgelte 2026; BKZ MS
@@ -557,110 +557,107 @@ noch nicht im Atlas,EHINGER ENERGIE GmbH & Co. KG,Baden-Württemberg,587,Netzent
 noch nicht im Atlas,Stadtwerke Meiningen GmbH,Thüringen,528,Netzentgelte 2026; BKZ MS
 im Atlas,Syna Hochspannungsnetz,,0,Netzentgelte 2026; BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,VSE Verteilnetz,,0,Netzentgelte 2026; BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Westnetz,"Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Schleswig-Holstein",5886808,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Westnetz,"Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Schleswig-Holstein",5886808,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Bayernwerk Netz,Bayern,4578060,Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stromnetz Berlin,Berlin,3782202,BKZ MS (veröffentlicht); Netzentgelte 2027 vorläufig
+im Atlas,Stromnetz Berlin,Berlin,3782202,Netzentgelte 2027 vorläufig
 im Atlas,Netze BW,"Baden-Württemberg, Bayern",3631633,Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,EWE NETZ,Niedersachsen,2218047,BKZ MS (veröffentlicht); Netzentgelte 2027 vorläufig
-im Atlas,MITNETZ Strom,"Brandenburg, Sachsen, Sachsen-Anhalt, Thüringen",2169687,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,EWE NETZ,Niedersachsen,2218047,Netzentgelte 2027 vorläufig
+im Atlas,MITNETZ Strom,"Brandenburg, Sachsen, Sachsen-Anhalt, Thüringen",2169687,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,E.DIS Netz,"Brandenburg, Mecklenburg-Vorpommern",2120539,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,RheinNetz (Köln),Nordrhein-Westfalen,2023516,Netzentgelte 2027 vorläufig
-im Atlas,Avacon Netz,"Niedersachsen, Sachsen-Anhalt, Schleswig-Holstein",1881421,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Avacon Netz,"Niedersachsen, Sachsen-Anhalt, Schleswig-Holstein",1881421,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,SWM Infrastruktur (München),Bayern,1615963,BKZ MS (veröffentlicht)
-im Atlas,Syna,"Baden-Württemberg, Bayern, Hessen, Rheinland-Pfalz",1509997,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Syna,"Baden-Württemberg, Bayern, Hessen, Rheinland-Pfalz",1509997,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,EAM Netz,"Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz",1261705,Netzentgelte 2027 vorläufig
 im Atlas,Schleswig-Holstein Netz,Schleswig-Holstein,1248296,Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,N-ERGIE Netz,"Baden-Württemberg, Bayern",1247382,BKZ MS (veröffentlicht); Netzentgelte 2027 vorläufig
-im Atlas,Westfalen Weser Netz,"Niedersachsen, Nordrhein-Westfalen",1145893,BKZ MS (veröffentlicht)
-im Atlas,TEN Thüringer Energienetze,"Sachsen, Thüringen",1088789,BKZ MS (veröffentlicht)
-im Atlas,enercity Netz (Hannover),Niedersachsen,708086,BKZ MS (veröffentlicht); Netzentgelte 2027 vorläufig
+im Atlas,N-ERGIE Netz,"Baden-Württemberg, Bayern",1247382,Netzentgelte 2027 vorläufig
+im Atlas,enercity Netz (Hannover),Niedersachsen,708086,Netzentgelte 2027 vorläufig
 im Atlas,e-netz Südhessen,"Baden-Württemberg, Hessen",695525,BKZ MS (veröffentlicht); Netzentgelte 2027 vorläufig
-im Atlas,Regionetz (Aachen),Nordrhein-Westfalen,652347,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Regionetz (Aachen),Nordrhein-Westfalen,652347,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stuttgart Netze,Baden-Württemberg,633484,Netzentgelte 2027 vorläufig
 im Atlas,Netzgesellschaft Düsseldorf,Nordrhein-Westfalen,631217,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Netz Leipzig,Sachsen,619879,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Dortmunder Netz,Nordrhein-Westfalen,595471,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Pfalzwerke Netz,"Rheinland-Pfalz, Saarland",580995,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,wesernetz Bremen,Bremen,577026,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Netz Leipzig,Sachsen,619879,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Dortmunder Netz,Nordrhein-Westfalen,595471,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Pfalzwerke Netz,"Rheinland-Pfalz, Saarland",580995,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,wesernetz Bremen,Bremen,577026,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,naturenergie netze,Baden-Württemberg,510686,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Netze Duisburg,Nordrhein-Westfalen,503707,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Energienetze Mittelrhein,Rheinland-Pfalz,466449,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,ELE Verteilnetz (Gelsenkirchen),Nordrhein-Westfalen,460389,Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,ENERVIE Vernetzt (Hagen),Nordrhein-Westfalen,447792,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,ENERVIE Vernetzt (Hagen),Nordrhein-Westfalen,447792,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Netze ODR,"Baden-Württemberg, Bayern",437362,Netzentgelte 2027 vorläufig
 im Atlas,ovag Netz,Hessen,407606,Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,EWR Netz (Worms),"Hessen, Rheinland-Pfalz",401464,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,E-Werk Netze (Mittelbaden),Baden-Württemberg,400987,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,badenovaNETZE (Freiburg),Baden-Württemberg,373408,BKZ MS (veröffentlicht)
-im Atlas,Stadtwerke Bochum Netz,Nordrhein-Westfalen,366385,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,WSW Netz (Wuppertal),Nordrhein-Westfalen,358938,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Bielefelder Netz,Nordrhein-Westfalen,349603,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Mainzer Netze,"Hessen, Rheinland-Pfalz",342071,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,EWR Netz (Worms),"Hessen, Rheinland-Pfalz",401464,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,E-Werk Netze (Mittelbaden),Baden-Württemberg,400987,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Bochum Netz,Nordrhein-Westfalen,366385,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,WSW Netz (Wuppertal),Nordrhein-Westfalen,358938,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Bielefelder Netz,Nordrhein-Westfalen,349603,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Mainzer Netze,"Hessen, Rheinland-Pfalz",342071,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,LSW Netz (Wolfsburg),Niedersachsen,341566,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,MVV Netze (Mannheim),Baden-Württemberg,339298,BKZ MS (veröffentlicht); Netzentgelte 2027 vorläufig
 im Atlas,TraveNetz (Lübeck),Schleswig-Holstein,339078,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Bonn-Netz,Nordrhein-Westfalen,335789,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stadtnetze Münster,Nordrhein-Westfalen,322904,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stadtwerke Wiesbaden Netz,Hessen,316342,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stadtwerke Karlsruhe Netzservice,Baden-Württemberg,309964,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Bonn-Netz,Nordrhein-Westfalen,335789,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtnetze Münster,Nordrhein-Westfalen,322904,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Wiesbaden Netz,Hessen,316342,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Karlsruhe Netzservice,Baden-Württemberg,309964,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,SWKiel Netz,Schleswig-Holstein,308077,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,swa Netze (Augsburg),Bayern,303150,Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,WEMAG Netz,"Brandenburg, Mecklenburg-Vorpommern, Niedersachsen, Schleswig-Holstein",295149,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,WEMAG Netz,"Brandenburg, Mecklenburg-Vorpommern, Niedersachsen, Schleswig-Holstein",295149,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,SWU Netze (Ulm/Neu-Ulm),"Baden-Württemberg, Bayern",266844,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,inetz (Chemnitz),Sachsen,254281,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,inetz (Chemnitz),Sachsen,254281,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,NGN Niederrhein (Krefeld),Nordrhein-Westfalen,253386,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Braunschweiger Netz,Niedersachsen,252066,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Energienetze Offenbach,Hessen,248941,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,EVH Halle Netz,Sachsen-Anhalt,242172,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Netze Magdeburg,Sachsen-Anhalt,240114,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,EVH Halle Netz,Sachsen-Anhalt,242172,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Netze Magdeburg,Sachsen-Anhalt,240114,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Städtische Werke Netz+Service (Kassel),Hessen,235163,Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,FairNetz (Reutlingen),Baden-Württemberg,226950,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,FairNetz (Reutlingen),Baden-Württemberg,226950,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Regensburg Netz,Bayern,224856,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,SWE Netz (Erfurt),Thüringen,215675,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Mainfranken Netze (Würzburg),Bayern,211565,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Mainfranken Netze (Würzburg),Bayern,211565,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Rostock Netzgesellschaft,Mecklenburg-Vorpommern,210795,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,AVU Netz,Nordrhein-Westfalen,206557,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,AllgäuNetz,Bayern,204291,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,AVU Netz,Nordrhein-Westfalen,206557,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,AllgäuNetz,Bayern,204291,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Heidelberg Netze,Baden-Württemberg,193924,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,SWO Netz (Osnabrück),Niedersachsen,189815,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Harz Energie Netz,Niedersachsen,188916,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Harz Energie Netz,Niedersachsen,188916,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Netzgesellschaft Potsdam,Brandenburg,187119,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stadtwerke Saarbrücken Netz,Saarland,183509,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Saarbrücken Netz,Saarland,183509,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Mittelhessen Netz (Gießen),Hessen,178920,Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,TWL Netze (Ludwigshafen),Rheinland-Pfalz,176110,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,TWL Netze (Ludwigshafen),Rheinland-Pfalz,176110,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Energie Waldeck-Frankenberg,Hessen,164894,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,SWS Netze Solingen,Nordrhein-Westfalen,161545,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stadtwerke Herne,Nordrhein-Westfalen,157896,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Herne,Nordrhein-Westfalen,157896,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,NHF Netzgesellschaft Heilbronn-Franken,Baden-Württemberg,152414,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Pforzheim,Baden-Württemberg,149468,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stadtwerke Jena Netze,Thüringen,147264,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Jena Netze,Thüringen,147264,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Ingolstadt Netze,Bayern,142308,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Gelsenwasser Energienetze,"Niedersachsen, Nordrhein-Westfalen",138924,Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,e-regio Netz (Euskirchen),Nordrhein-Westfalen,136076,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,e-regio Netz (Euskirchen),Nordrhein-Westfalen,136076,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,infra fürth,Bayern,132032,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,SWTE Netz,Nordrhein-Westfalen,130971,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,GGEW Bergstraße,Hessen,130020,Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stadtwerke Ludwigsburg-Kornwestheim,Baden-Württemberg,129036,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stadtwerke Tübingen,Baden-Württemberg,119593,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Ludwigsburg-Kornwestheim,Baden-Württemberg,129036,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Tübingen,Baden-Württemberg,119593,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Erlanger Stadtwerke (ESTW),Bayern,117806,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,ÜZ Mainfranken,Bayern,116094,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,wesernetz Bremerhaven,Bremen,114677,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,ÜZ Mainfranken,Bayern,116094,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,wesernetz Bremerhaven,Bremen,114677,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Albwerk (Geislingen),Baden-Württemberg,114217,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Hameln Weserbergland,Niedersachsen,113270,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,EWR Remscheid,Nordrhein-Westfalen,112970,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Ostmünsterland,Nordrhein-Westfalen,111211,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stadtwerke Flensburg,Schleswig-Holstein,110781,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Flensburg,Schleswig-Holstein,110781,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,GSW Kamen-Bönen-Bergkamen,Nordrhein-Westfalen,110715,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Meerbusch Willich,Nordrhein-Westfalen,107652,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,SWK Kaiserslautern,Rheinland-Pfalz,107543,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Hanau Netz,Hessen,103184,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stadtwerke Iserlohn,Nordrhein-Westfalen,98822,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,SWK Kaiserslautern,Rheinland-Pfalz,107543,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Hanau Netz,Hessen,103184,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Iserlohn,Nordrhein-Westfalen,98822,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Witten (MS),Nordrhein-Westfalen,95724,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,LokalWerke,Nordrhein-Westfalen,94374,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,LokalWerke,Nordrhein-Westfalen,94374,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Bayreuth,Bayern,91454,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Bamberg,Bayern,89468,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Überlandwerk Rhön,"Bayern, Hessen, Thüringen",87957,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Zwickauer Energieversorgung,Sachsen,87593,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Überlandwerk Rhön,"Bayern, Hessen, Thüringen",87957,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Zwickauer Energieversorgung,Sachsen,87593,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Lünen,Nordrhein-Westfalen,87266,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Velbert,Nordrhein-Westfalen,82462,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,nvb Nordhorner Versorgungsbetriebe,Niedersachsen,81710,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
@@ -668,18 +665,18 @@ im Atlas,Stadtwerke Schwäbisch Hall,Baden-Württemberg,80747,BKZ MS (veröffent
 im Atlas,Energie- und Wasserversorgung Rheine,Nordrhein-Westfalen,78220,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,GEW Wilhelmshaven,Niedersachsen,76247,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Landshut,Bayern,75272,Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stadtwerke Detmold,Nordrhein-Westfalen,74835,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Detmold,Nordrhein-Westfalen,74835,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Frankenthal,Rheinland-Pfalz,74263,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stadtwerke Lingen,Niedersachsen,69841,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stadtwerke Neuwied,Rheinland-Pfalz,68237,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Lingen,Niedersachsen,69841,Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Neuwied,Rheinland-Pfalz,68237,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,SWS Netze Stralsund,Mecklenburg-Vorpommern,68131,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,netzplus,"Niedersachsen, Nordrhein-Westfalen",67712,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Energieversorgung Rüsselsheim,Hessen,67656,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,ENWG Energienetze Weimar,Thüringen,65611,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Energieversorgung Filstal,Baden-Württemberg,64652,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Energieversorgung Filstal,Baden-Württemberg,64652,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Baden-Baden,Baden-Württemberg,64512,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Weinheim,Baden-Württemberg,63784,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
-im Atlas,Stadtwerke Schweinfurt,Bayern,63448,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
+im Atlas,Stadtwerke Schweinfurt,Bayern,63448,Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Stadtwerke Schwäbisch Gmünd,Baden-Württemberg,62726,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,KEW Neunkirchen,Saarland,62634,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig
 im Atlas,Netzgesellschaft Frankfurt (Oder),Brandenburg,58818,BKZ MS (veröffentlicht); Netzentgelte 2025; Netzentgelte 2027 vorläufig

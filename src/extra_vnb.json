@@ -388,5 +388,191 @@
   "bl": "NI",
   "typ": "Stadt",
   "id": "608"
+ },
+ "Neubrandenburger Stadtwerke GmbH": {
+  "disp": "Neubrandenburger Stadtwerke",
+  "bl": "MV",
+  "typ": "Stadt",
+  "id": "774"
+ },
+ "Stadtwerke Elmshorn": {
+  "disp": "Stadtwerke Elmshorn",
+  "bl": "SH",
+  "typ": "Stadt",
+  "id": "167"
+ },
+ "Versorgungsbetriebe Hann. Münden GmbH": {
+  "disp": "Versorgungsbetriebe Hann. Münden",
+  "bl": "NI",
+  "typ": "Fläche",
+  "id": "270"
+ },
+ "Überlandwerk Leinetal GmbH": {
+  "disp": "Überlandwerk Leinetal",
+  "bl": "NI",
+  "typ": "Fläche",
+  "id": "243"
+ },
+ "StWB Stadtwerke Brandenburg an der Havel GmbH &": {
+  "disp": "StWB Stadtwerke Brandenburg an der Havel",
+  "bl": "BB",
+  "typ": "Stadt",
+  "id": "948"
+ },
+ "Stadtwerke Lutherstadt Wittenberg GmbH": {
+  "disp": "Stadtwerke Lutherstadt Wittenberg",
+  "bl": "ST",
+  "typ": "Stadt",
+  "id": "771"
+ },
+ "Albstadtwerke GmbH": {
+  "disp": "Albstadtwerke",
+  "bl": "BW",
+  "typ": "Stadt",
+  "id": "10"
+ },
+ "EGT Energie GmbH": {
+  "disp": "EGT Energie",
+  "bl": "BW",
+  "typ": "Fläche",
+  "id": "634"
+ },
+ "Energienetze Bayern GmbH": {
+  "disp": "Energienetze Bayern",
+  "bl": "BY",
+  "typ": "Fläche",
+  "id": "7510"
+ },
+ "Hellenstein-Energie-Logistik GmbH": {
+  "disp": "Hellenstein-Energie-Logistik",
+  "bl": "BW",
+  "typ": "Fläche",
+  "id": "278"
+ },
+ "SVI - Stromversorgung Ismaning GmbH": {
+  "disp": "SVI - Stromversorgung Ismaning",
+  "bl": "BY",
+  "typ": "Fläche",
+  "id": "7251"
+ },
+ "Stadtwerk am See": {
+  "disp": "Stadtwerk am See",
+  "bl": "BW",
+  "typ": "Stadt",
+  "id": "7655"
+ },
+ "Stadtwerke Aalen GmbH": {
+  "disp": "Stadtwerke Aalen",
+  "bl": "BW",
+  "typ": "Stadt",
+  "id": "4"
+ },
+ "Stadtwerke Ansbach GmbH": {
+  "disp": "Stadtwerke Ansbach",
+  "bl": "BY",
+  "typ": "Stadt",
+  "id": "24"
+ },
+ "Stadtwerke Bietigheim-Bissingen GmbH": {
+  "disp": "Stadtwerke Bietigheim-Bissingen",
+  "bl": "BW",
+  "typ": "Stadt",
+  "id": "86"
+ },
+ "Stadtwerke Böblingen GmbH & Co. KG": {
+  "disp": "Stadtwerke Böblingen",
+  "bl": "BW",
+  "typ": "Stadt",
+  "id": "KEwcmceNsYpEnB3iy"
+ },
+ "Stadtwerke Crailsheim GmbH": {
+  "disp": "Stadtwerke Crailsheim",
+  "bl": "BW",
+  "typ": "Stadt",
+  "id": "131"
+ },
+ "Stadtwerke Forchheim GmbH": {
+  "disp": "Stadtwerke Forchheim",
+  "bl": "BY",
+  "typ": "Stadt",
+  "id": "188"
+ },
+ "Stadtwerke Tuttlingen GmbH": {
+  "disp": "Stadtwerke Tuttlingen",
+  "bl": "BW",
+  "typ": "Stadt",
+  "id": "642"
+ },
+ "Stadtwerke Villingen-Schwenningen GmbH": {
+  "disp": "Stadtwerke Villingen-Schwenningen",
+  "bl": "BW",
+  "typ": "Stadt",
+  "id": "656"
+ },
+ "Stadtwerke Wertheim GmbH": {
+  "disp": "Stadtwerke Wertheim",
+  "bl": "BW/BY",
+  "typ": "Stadt",
+  "id": "678"
+ },
+ "BEW Netze GmbH": {
+  "disp": "BEW Netze",
+  "bl": "NW",
+  "typ": "Fläche",
+  "id": "689"
+ },
+ "Bocholter Energie- und Wasserversorgung GmbH": {
+  "disp": "Bocholter Energie- und Wasserversorgung",
+  "bl": "NW",
+  "typ": "Fläche",
+  "id": "91"
+ },
+ "Hertener Stadtwerke GmbH": {
+  "disp": "Hertener Stadtwerke",
+  "bl": "NW",
+  "typ": "Stadt",
+  "id": "293"
+ },
+ "Stadtwerke Coesfeld GmbH": {
+  "disp": "Stadtwerke Coesfeld",
+  "bl": "NW",
+  "typ": "Stadt",
+  "id": "130"
+ },
+ "Stadtwerke Germersheim GmbH": {
+  "disp": "Stadtwerke Germersheim",
+  "bl": "RP/BW",
+  "typ": "Stadt",
+  "id": "225"
+ },
+ "Stadtwerke Homburg GmbH": {
+  "disp": "Stadtwerke Homburg",
+  "bl": "SL",
+  "typ": "Stadt",
+  "id": "309"
+ },
+ "Stadtwerke Jülich GmbH": {
+  "disp": "Stadtwerke Jülich",
+  "bl": "NW",
+  "typ": "Stadt",
+  "id": "319"
+ },
+ "Stadtwerke Pirmasens Versorgungs GmbH": {
+  "disp": "Stadtwerke Pirmasens Versorgungs",
+  "bl": "RP",
+  "typ": "Stadt",
+  "id": "519"
+ },
+ "Stadtwerke Ramstein-Miesenbach GmbH": {
+  "disp": "Stadtwerke Ramstein-Miesenbach",
+  "bl": "RP",
+  "typ": "Stadt",
+  "id": "525"
+ },
+ "Stadtwerke Unna GmbH": {
+  "disp": "Stadtwerke Unna",
+  "bl": "NW",
+  "typ": "Stadt",
+  "id": "646"
  }
 }

@@ -36,7 +36,15 @@ Referenzkunden (netto, ohne Umlagen, Konzessionsabgabe, Stromsteuer, USt.):
 
 ## 3. Baukostenzuschuss (BKZ)
 
-Verwendet wird der veröffentlichte BKZ für die Mittelspannung (Stand 2026). Wo keiner veröffentlicht ist, dient der **Leistungspreis ≥ 2.500 h 2026 der Mittelspannung** als Proxy. Hintergrund: Nach dem BNetzA-Positionspapier (BK8, November 2024) ergibt sich der BKZ oberhalb der Niederspannung aus dem Durchschnitt dieses Leistungspreises der letzten fünf Jahre. Bei Netzbetreibern mit beiden Werten liegt der veröffentlichte BKZ im Median etwa auf Höhe des Leistungspreises 2026, im Einzelfall aber beim 0,5- bis 1,4-Fachen.
+Verwendet werden nur veröffentlichte, am Original belegte BKZ-Werte (netto, €/kW). Seit Dezember 2026 stammen sie überwiegend aus dem Datensatz von Paul Schneider-Strittmatter (*Baukostenzuschüsse der Stromverteilnetzbetreiber oberhalb der Niederspannung in Deutschland, Stichtag 24.11.2026*, v1.0.0, CC BY 4.0, https://github.com/pstrittmatter13/bkz-karte):
+
+- übernommen: alle Werte mit `in_auswertung = ja` (HS, HS/MS, MS, MS/NS) sowie die dort am Original geprüften, am Stichtag gültigen NS-Werte; €/kVA-Angaben in der dortigen Umrechnung auf €/kW
+- Zuordnung der Netzbetreiber (MaStR-Nr.) zu den VNBdigital-IDs dieses Atlas über den Namen, sonst über die gemeinsamen Gemeinden der Mittelspannung (`src/geo/bkz_paul_zuordnung.csv`)
+- frühere eigene Werte wurden für alle Netzbetreiber des Datensatzes ersetzt; behalten wurden nur zwei eigene Funde mit 2026er Originaldokument, die dort als „keine Angabe gefunden“ geführt sind (GGEW Bergstraße, Gelsenwasser Energienetze)
+- **keine Ersatzwerte mehr:** Der frühere Proxy (Leistungspreis ≥ 2.500 h 2026 der MS) entfällt; Netzbetreiber ohne belegten BKZ bleiben in dieser Kennzahl leer
+- Abgleich der früheren eigenen mit den übernommenen Werten: `data/bkz_abgleich_paul.csv`
+
+Hintergrund: Nach dem BNetzA-Positionspapier (BK8, November 2024) ergibt sich der BKZ oberhalb der Niederspannung aus dem Durchschnitt des Leistungspreises ≥ 2.500 h der letzten fünf Jahre; einige Netzbetreiber setzen pauschale Abschläge an (im Datensatz als Faktor vermerkt und eingerechnet).
 
 ## 4. Gesamtindex
 
@@ -58,6 +66,7 @@ Folgen: Gemeinden, die sich mehrere Netzbetreiber teilen, erscheinen nur beim ü
 
 - `nap26_data.py`, `nap_data.py`: aus den NAP-Dokumenten übertragene Werte (2026 bzw. 2024)
 - `ne25.json`, `ne.json`, `ne27.json`, `bkz.json`: Preisblatt-Werte mit Quelle und Stand
+- `import_bkz_paul.py`: übernimmt die BKZ-Werte aus dem Datensatz Schneider-Strittmatter (`python import_bkz_paul.py pfad/zu/bkz-karte`)
 - `build_eval.py`: erzeugt die Excel-Auswertung
 - `add_nne_sheet.py`: Blatt „NNE_Entwicklung“
 - `prep_vg250.py`: bereitet die VG250-Gemeinden vor (aus [dimfalk/vg250](https://github.com/dimfalk/vg250), `data/vg250.rda`)

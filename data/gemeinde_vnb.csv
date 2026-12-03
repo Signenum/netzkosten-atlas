@@ -423,7 +423,7 @@ Schönwalde am Bungsberg,Ostholstein,Schleswig-Holstein,535,Schleswig-Holstein N
 Sierksdorf,Ostholstein,Schleswig-Holstein,535,Schleswig-Holstein Netz GmbH,Schleswig-Holstein Netz,4.0
 Barmstedt,Pinneberg,Schleswig-Holstein,71,Stadtwerke Barmstedt,,8.0
 Bönningstedt,Pinneberg,Schleswig-Holstein,518,Stadtwerke Südholstein GmbH,,10.0
-Elmshorn,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,,8.0
+Elmshorn,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,Stadtwerke Elmshorn,8.0
 Halstenbek,Pinneberg,Schleswig-Holstein,257,Gemeindewerke Halstenbek,,5.0
 Hasloh,Pinneberg,Schleswig-Holstein,535,Schleswig-Holstein Netz GmbH,Schleswig-Holstein Netz,5.0
 Helgoland,Pinneberg,Schleswig-Holstein,535,Schleswig-Holstein Netz GmbH,Schleswig-Holstein Netz,4.0
@@ -434,13 +434,13 @@ Schenefeld,Pinneberg,Schleswig-Holstein,535,Schleswig-Holstein Netz GmbH,Schlesw
 Tornesch,Pinneberg,Schleswig-Holstein,518,Stadtwerke Südholstein GmbH,,5.0
 Uetersen,Pinneberg,Schleswig-Holstein,535,Schleswig-Holstein Netz GmbH,Schleswig-Holstein Netz,4.0
 Wedel,Pinneberg,Schleswig-Holstein,671,Stadtwerke Wedel GmbH,,8.0
-Klein Nordende,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,,4.0
-Klein Offenseth-Sparrieshoop,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,,10.0
-Kölln-Reisiek,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,,5.0
-Seester,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,,4.0
-Raa-Besenbek,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,,4.0
-Seestermühe,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,,5.0
-Seeth-Ekholt,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,,4.0
+Klein Nordende,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,Stadtwerke Elmshorn,4.0
+Klein Offenseth-Sparrieshoop,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,Stadtwerke Elmshorn,10.0
+Kölln-Reisiek,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,Stadtwerke Elmshorn,5.0
+Seester,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,Stadtwerke Elmshorn,4.0
+Raa-Besenbek,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,Stadtwerke Elmshorn,4.0
+Seestermühe,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,Stadtwerke Elmshorn,5.0
+Seeth-Ekholt,Pinneberg,Schleswig-Holstein,167,Stadtwerke Elmshorn,Stadtwerke Elmshorn,4.0
 Bokel,Pinneberg,Schleswig-Holstein,535,Schleswig-Holstein Netz GmbH,Schleswig-Holstein Netz,5.0
 Brande-Hörnerkirchen,Pinneberg,Schleswig-Holstein,535,Schleswig-Holstein Netz GmbH,Schleswig-Holstein Netz,4.0
 Osterhorn,Pinneberg,Schleswig-Holstein,535,Schleswig-Holstein Netz GmbH,Schleswig-Holstein Netz,4.0
@@ -1250,7 +1250,7 @@ Duderstadt,Göttingen,Niedersachsen,147,Eichsfelder Wirtschaftsbetriebe GmbH,,7.
 Friedland,Göttingen,Niedersachsen,330,EAM Netz GmbH,EAM Netz,5.0
 Gleichen,Göttingen,Niedersachsen,330,EAM Netz GmbH,EAM Netz,6.0
 Göttingen,Göttingen,Niedersachsen,330,EAM Netz GmbH,EAM Netz,10.0
-Hann.Münden,Göttingen,Niedersachsen,270,Versorgungsbetriebe Hann. Münden GmbH,,9.0
+Hann.Münden,Göttingen,Niedersachsen,270,Versorgungsbetriebe Hann. Münden GmbH,Versorgungsbetriebe Hann. Münden,9.0
 Herzberg am Harz,Göttingen,Niedersachsen,7273,Harz Energie Netz GmbH,Harz Energie Netz,6.0
 Osterode am Harz,Göttingen,Niedersachsen,7273,Harz Energie Netz GmbH,Harz Energie Netz,9.0
 Rosdorf,Göttingen,Niedersachsen,330,EAM Netz GmbH,EAM Netz,5.0
@@ -1355,12 +1355,12 @@ Emmerthal,Hameln-Pyrmont,Niedersachsen,261,Stadtwerke Hameln Weserbergland GmbH,
 Hameln,Hameln-Pyrmont,Niedersachsen,261,Stadtwerke Hameln Weserbergland GmbH,Stadtwerke Hameln Weserbergland,10.0
 Hessisch Oldendorf,Hameln-Pyrmont,Niedersachsen,261,Stadtwerke Hameln Weserbergland GmbH,Stadtwerke Hameln Weserbergland,6.0
 Salzhemmendorf,Hameln-Pyrmont,Niedersachsen,261,Stadtwerke Hameln Weserbergland GmbH,Stadtwerke Hameln Weserbergland,7.0
-Alfeld (Leine),Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,,6.0
+Alfeld (Leine),Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,Überlandwerk Leinetal,6.0
 Algermissen,Hildesheim,Niedersachsen,7137,Avacon Netz GmbH,Avacon Netz,5.0
 Bad Salzdetfurth,Hildesheim,Niedersachsen,7137,Avacon Netz GmbH,Avacon Netz,5.0
 Bockenem,Hildesheim,Niedersachsen,7137,Avacon Netz GmbH,Avacon Netz,6.0
 Diekholzen,Hildesheim,Niedersachsen,7137,Avacon Netz GmbH,Avacon Netz,4.0
-Elze,Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,,6.0
+Elze,Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,Überlandwerk Leinetal,6.0
 Giesen,Hildesheim,Niedersachsen,7137,Avacon Netz GmbH,Avacon Netz,5.0
 Harsum,Hildesheim,Niedersachsen,7137,Avacon Netz GmbH,Avacon Netz,5.0
 Hildesheim,Hildesheim,Niedersachsen,299,EVI Energieversorgung Hildesheim GmbH & Co. KG,,9.0
@@ -1369,12 +1369,12 @@ Nordstemmen,Hildesheim,Niedersachsen,7137,Avacon Netz GmbH,Avacon Netz,6.0
 Sarstedt,Hildesheim,Niedersachsen,7137,Avacon Netz GmbH,Avacon Netz,6.0
 Schellerten,Hildesheim,Niedersachsen,7137,Avacon Netz GmbH,Avacon Netz,6.0
 Söhlde,Hildesheim,Niedersachsen,7137,Avacon Netz GmbH,Avacon Netz,5.0
-Freden (Leine),Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,,5.0
-Lamspringe,Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,,6.0
-Sibbesse,Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,,6.0
-Eime,Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,,5.0
-Duingen,Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,,5.0
-Gronau (Leine),Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,,6.0
+Freden (Leine),Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,Überlandwerk Leinetal,5.0
+Lamspringe,Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,Überlandwerk Leinetal,6.0
+Sibbesse,Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,Überlandwerk Leinetal,6.0
+Eime,Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,Überlandwerk Leinetal,5.0
+Duingen,Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,Überlandwerk Leinetal,5.0
+Gronau (Leine),Hildesheim,Niedersachsen,243,Überlandwerk Leinetal GmbH,Überlandwerk Leinetal,6.0
 Delligsen,Holzminden,Niedersachsen,7137,Avacon Netz GmbH,Avacon Netz,5.0
 Holzminden,Holzminden,Niedersachsen,1087,Westfalen Weser Netz GmbH,Westfalen Weser Netz,10.0
 Bevern,Holzminden,Niedersachsen,1087,Westfalen Weser Netz GmbH,Westfalen Weser Netz,4.0
@@ -2156,7 +2156,7 @@ Düren,Düren,Nordrhein-Westfalen,7658,Leitungspartner GmbH,,8.0
 Heimbach,Düren,Nordrhein-Westfalen,McJLd6A47sSAzLyoN,e-regio Netz GmbH,e-regio Netz (Euskirchen),12.0
 Hürtgenwald,Düren,Nordrhein-Westfalen,7332,Westnetz GmbH,Westnetz,6.0
 Inden,Düren,Nordrhein-Westfalen,7332,Westnetz GmbH,Westnetz,5.0
-Jülich,Düren,Nordrhein-Westfalen,319,Stadtwerke Jülich GmbH,,9.0
+Jülich,Düren,Nordrhein-Westfalen,319,Stadtwerke Jülich GmbH,Stadtwerke Jülich,9.0
 Kreuzau,Düren,Nordrhein-Westfalen,7332,Westnetz GmbH,Westnetz,5.0
 Langerwehe,Düren,Nordrhein-Westfalen,7332,Westnetz GmbH,Westnetz,5.0
 Linnich,Düren,Nordrhein-Westfalen,3,Regionetz GmbH,Regionetz (Aachen),5.0
@@ -2200,7 +2200,7 @@ Wegberg,Heinsberg,Nordrhein-Westfalen,426,NEW Netz GmbH,NEW Netz (Mönchengladba
 Bergneustadt,Oberbergischer Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),4.0
 Engelskirchen,Oberbergischer Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),6.0
 Gummersbach,Oberbergischer Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),10.0
-Hückeswagen,Oberbergischer Kreis,Nordrhein-Westfalen,689,BEW Netze GmbH,,5.0
+Hückeswagen,Oberbergischer Kreis,Nordrhein-Westfalen,689,BEW Netze GmbH,BEW Netze,5.0
 Lindlar,Oberbergischer Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),9.0
 Marienheide,Oberbergischer Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),5.0
 Morsbach,Oberbergischer Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),5.0
@@ -2209,7 +2209,7 @@ Radevormwald,Oberbergischer Kreis,Nordrhein-Westfalen,1014,Stadtwerke Radevormwa
 Reichshof,Oberbergischer Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),7.0
 Waldbröl,Oberbergischer Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),9.0
 Wiehl,Oberbergischer Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),7.0
-Wipperfürth,Oberbergischer Kreis,Nordrhein-Westfalen,689,BEW Netze GmbH,,10.0
+Wipperfürth,Oberbergischer Kreis,Nordrhein-Westfalen,689,BEW Netze GmbH,BEW Netze,10.0
 Bergisch Gladbach,Rheinisch-Bergischer Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),9.0
 Burscheid,Rheinisch-Bergischer Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),4.0
 Kürten,Rheinisch-Bergischer Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),9.0
@@ -2217,7 +2217,7 @@ Leichlingen (Rhld.),Rheinisch-Bergischer Kreis,Nordrhein-Westfalen,7399,RheinNet
 Odenthal,Rheinisch-Bergischer Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),5.0
 Overath,Rheinisch-Bergischer Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),8.0
 Rösrath,Rheinisch-Bergischer Kreis,Nordrhein-Westfalen,3,Regionetz GmbH,Regionetz (Aachen),8.0
-Wermelskirchen,Rheinisch-Bergischer Kreis,Nordrhein-Westfalen,689,BEW Netze GmbH,,8.0
+Wermelskirchen,Rheinisch-Bergischer Kreis,Nordrhein-Westfalen,689,BEW Netze GmbH,BEW Netze,8.0
 Alfter,Rhein-Sieg-Kreis,Nordrhein-Westfalen,7332,Westnetz GmbH,Westnetz,9.0
 Bad Honnef,Rhein-Sieg-Kreis,Nordrhein-Westfalen,38,Bad Honnef AG,,13.0
 Bornheim,Rhein-Sieg-Kreis,Nordrhein-Westfalen,7399,RheinNetz GmbH (RNG),RheinNetz (Köln),8.0
@@ -2241,7 +2241,7 @@ Bottrop,Bottrop,Nordrhein-Westfalen,221,ELE Verteilnetz GmbH,ELE Verteilnetz (Ge
 Gelsenkirchen,Gelsenkirchen,Nordrhein-Westfalen,221,ELE Verteilnetz GmbH,ELE Verteilnetz (Gelsenkirchen),10.0
 Münster,Münster,Nordrhein-Westfalen,449,Stadtnetze Münster GmbH,Stadtnetze Münster,14.0
 Ahaus,Borken,Nordrhein-Westfalen,8,LokalWerke GmbH,LokalWerke,11.0
-Bocholt,Borken,Nordrhein-Westfalen,91,Bocholter Energie- und Wasserversorgung GmbH,,10.0
+Bocholt,Borken,Nordrhein-Westfalen,91,Bocholter Energie- und Wasserversorgung GmbH,Bocholter Energie- und Wasserversorgung,10.0
 Borken,Borken,Nordrhein-Westfalen,H4n3FSzg7aEKnPqyw,Stadtwerke Borken/Westf. GmbH,,11.0
 Gescher,Borken,Nordrhein-Westfalen,7332,Westnetz GmbH,Westnetz,7.0
 Gronau (Westf.),Borken,Nordrhein-Westfalen,244,Stadtwerke Gronau GmbH,Stadtwerke Gronau,8.0
@@ -2259,7 +2259,7 @@ Velen,Borken,Nordrhein-Westfalen,7332,Westnetz GmbH,Westnetz,5.0
 Vreden,Borken,Nordrhein-Westfalen,8,LokalWerke GmbH,LokalWerke,10.0
 Ascheberg,Coesfeld,Nordrhein-Westfalen,7653,Gelsenwasser Energienetze GmbH,Gelsenwasser Energienetze,7.0
 Billerbeck,Coesfeld,Nordrhein-Westfalen,7653,Gelsenwasser Energienetze GmbH,Gelsenwasser Energienetze,5.0
-Coesfeld,Coesfeld,Nordrhein-Westfalen,130,Stadtwerke Coesfeld GmbH,,11.0
+Coesfeld,Coesfeld,Nordrhein-Westfalen,130,Stadtwerke Coesfeld GmbH,Stadtwerke Coesfeld,11.0
 Dülmen,Coesfeld,Nordrhein-Westfalen,148,Stadtwerke Dülmen GmbH,,11.0
 Havixbeck,Coesfeld,Nordrhein-Westfalen,7653,Gelsenwasser Energienetze GmbH,Gelsenwasser Energienetze,10.0
 Lüdinghausen,Coesfeld,Nordrhein-Westfalen,7653,Gelsenwasser Energienetze GmbH,Gelsenwasser Energienetze,10.0
@@ -2273,7 +2273,7 @@ Datteln,Recklinghausen,Nordrhein-Westfalen,7332,Westnetz GmbH,Westnetz,9.0
 Dorsten,Recklinghausen,Nordrhein-Westfalen,7332,Westnetz GmbH,Westnetz,13.0
 Gladbeck,Recklinghausen,Nordrhein-Westfalen,221,ELE Verteilnetz GmbH,ELE Verteilnetz (Gelsenkirchen),7.0
 Haltern am See,Recklinghausen,Nordrhein-Westfalen,258,Stadtwerke Haltern am See GmbH,,10.0
-Herten,Recklinghausen,Nordrhein-Westfalen,293,Hertener Stadtwerke GmbH,,8.0
+Herten,Recklinghausen,Nordrhein-Westfalen,293,Hertener Stadtwerke GmbH,Hertener Stadtwerke,8.0
 Marl,Recklinghausen,Nordrhein-Westfalen,7332,Westnetz GmbH,Westnetz,9.0
 Oer-Erkenschwick,Recklinghausen,Nordrhein-Westfalen,7332,Westnetz GmbH,Westnetz,8.0
 Recklinghausen,Recklinghausen,Nordrhein-Westfalen,7332,Westnetz GmbH,Westnetz,8.0
@@ -2466,7 +2466,7 @@ Kamen,Unna,Nordrhein-Westfalen,323,GSW Gemeinschaftsstadtwerke GmbH Kamen - Bön
 Lünen,Unna,Nordrhein-Westfalen,402,Stadtwerke Lünen GmbH,Stadtwerke Lünen,10.0
 Schwerte,Unna,Nordrhein-Westfalen,7112,Stadtwerke Schwerte GmbH,,9.0
 Selm,Unna,Nordrhein-Westfalen,7332,Westnetz GmbH,Westnetz,8.0
-Unna,Unna,Nordrhein-Westfalen,646,Stadtwerke Unna GmbH,,9.0
+Unna,Unna,Nordrhein-Westfalen,646,Stadtwerke Unna GmbH,Stadtwerke Unna,9.0
 Werne,Unna,Nordrhein-Westfalen,7332,Westnetz GmbH,Westnetz,9.0
 Darmstadt,Darmstadt,Hessen,134,e-netz Südhessen AG,e-netz Südhessen,10.0
 Frankfurt am Main,Frankfurt am Main,Hessen,7376,NRM Netzdienste Rhein-Main GmbH,NRM Netzdienste Rhein-Main (Frankfurt),12.0
@@ -4565,7 +4565,7 @@ Landau in der Pfalz,Südliche Weinstraße,Rheinland-Pfalz,369,EnergieSüdwest Ne
 Ludwigshafen am Rhein,Ludwigshafen am Rhein,Rheinland-Pfalz,7473,TWL Netze GmbH,TWL Netze (Ludwigshafen),8.0
 Mainz,Mainz,Rheinland-Pfalz,405,Mainzer Netze GmbH,Mainzer Netze,10.0
 Neustadt an der Weinstraße,Neustadt an der Weinstraße,Rheinland-Pfalz,467,Stadtwerke Neustadt an der Weinstraße GmbH,Stadtwerke Neustadt an der Weinstraße,10.0
-Pirmasens,Pirmasens,Rheinland-Pfalz,519,Stadtwerke Pirmasens Versorgungs GmbH,,8.0
+Pirmasens,Pirmasens,Rheinland-Pfalz,519,Stadtwerke Pirmasens Versorgungs GmbH,Stadtwerke Pirmasens Versorgungs,8.0
 Speyer,Speyer,Rheinland-Pfalz,607,Stadtwerke Speyer GmbH,,7.0
 Worms,Worms,Rheinland-Pfalz,701,EWR Netz GmbH,EWR Netz (Worms),11.0
 Zweibrücken,Zweibrücken,Rheinland-Pfalz,709,Stadtwerke Zweibrücken GmbH,,8.0
@@ -4767,7 +4767,7 @@ Rathskirchen,Donnersbergkreis,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke 
 Reichsthal,Donnersbergkreis,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Netz,4.0
 Seelen,Donnersbergkreis,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Netz,4.0
 Rockenhausen,Donnersbergkreis,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Netz,5.0
-Germersheim,Germersheim,Rheinland-Pfalz,225,Stadtwerke Germersheim GmbH,,8.0
+Germersheim,Germersheim,Rheinland-Pfalz,225,Stadtwerke Germersheim GmbH,Stadtwerke Germersheim,8.0
 Wörth am Rhein,Germersheim,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Netz,8.0
 Bellheim,Germersheim,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Netz,5.0
 Knittelsheim,Germersheim,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Netz,4.0
@@ -4814,7 +4814,7 @@ Sembach,Kaiserslautern,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Netz,4.
 Hütschenhausen,Kaiserslautern,Rheinland-Pfalz,ZBDLZJTgyXt5wP2o9,Gemeindewerke Hütschenhausen c/o SW Ramstein-Miesenbach GmbH,,11.0
 Kottweiler-Schwanden,Kaiserslautern,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Netz,4.0
 Niedermohr,Kaiserslautern,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Netz,4.0
-Ramstein-Miesenbach,Kaiserslautern,Rheinland-Pfalz,525,Stadtwerke Ramstein-Miesenbach GmbH,,4.0
+Ramstein-Miesenbach,Kaiserslautern,Rheinland-Pfalz,525,Stadtwerke Ramstein-Miesenbach GmbH,Stadtwerke Ramstein-Miesenbach,4.0
 Steinwenden,Kaiserslautern,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Netz,4.0
 Erzenhausen,Kaiserslautern,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Netz,4.0
 Eulenbis,Kaiserslautern,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Netz,4.0
@@ -5195,7 +5195,7 @@ Schmitshausen,Südwestpfalz,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Ne
 Wallhalben,Südwestpfalz,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Netz,4.0
 Winterbach (Pfalz),Südwestpfalz,Rheinland-Pfalz,396,Pfalzwerke Netz AG,Pfalzwerke Netz,5.0
 Stuttgart,Stuttgart,Baden-Württemberg,7750,Stuttgart Netze GmbH,Stuttgart Netze,12.0
-Böblingen,Böblingen,Baden-Württemberg,KEwcmceNsYpEnB3iy,Stadtwerke Böblingen GmbH & Co. KG,,7.0
+Böblingen,Böblingen,Baden-Württemberg,KEwcmceNsYpEnB3iy,Stadtwerke Böblingen GmbH & Co. KG,Stadtwerke Böblingen,7.0
 Leonberg,Böblingen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,7.0
 Magstadt,Böblingen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Renningen,Böblingen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,5.0
@@ -5319,12 +5319,12 @@ Besigheim,Ludwigsburg,Baden-Württemberg,1064,Syna GmbH,Syna,0
 Freudental,Ludwigsburg,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,0
 Gemmrigheim,Ludwigsburg,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Hessigheim,Ludwigsburg,Baden-Württemberg,1064,Syna GmbH,Syna,5.0
-Löchgau,Ludwigsburg,Baden-Württemberg,86,Stadtwerke Bietigheim-Bissingen GmbH,,0
+Löchgau,Ludwigsburg,Baden-Württemberg,86,Stadtwerke Bietigheim-Bissingen GmbH,Stadtwerke Bietigheim-Bissingen,0
 Mundelsheim,Ludwigsburg,Baden-Württemberg,1064,Syna GmbH,Syna,4.0
 Walheim,Ludwigsburg,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,2.0
 Tamm,Ludwigsburg,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,8.0
 Ingersheim,Ludwigsburg,Baden-Württemberg,1064,Syna GmbH,Syna,4.0
-Bietigheim-Bissingen,Ludwigsburg,Baden-Württemberg,86,Stadtwerke Bietigheim-Bissingen GmbH,,8.0
+Bietigheim-Bissingen,Ludwigsburg,Baden-Württemberg,86,Stadtwerke Bietigheim-Bissingen GmbH,Stadtwerke Bietigheim-Bissingen,8.0
 Bönnigheim,Ludwigsburg,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Erligheim,Ludwigsburg,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,0
 Kirchheim am Neckar,Ludwigsburg,Baden-Württemberg,280,NHF Netzgesellschaft Heilbronn-Franken mbH,NHF Netzgesellschaft Heilbronn-Franken,10.0
@@ -5339,8 +5339,8 @@ Schwieberdingen,Ludwigsburg,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Murr,Ludwigsburg,Baden-Württemberg,1064,Syna GmbH,Syna,4.0
 Steinheim an der Murr,Ludwigsburg,Baden-Württemberg,1064,Syna GmbH,Syna,10.0
 Eberdingen,Ludwigsburg,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,5.0
-Oberriexingen,Ludwigsburg,Baden-Württemberg,86,Stadtwerke Bietigheim-Bissingen GmbH,,4.0
-Sersheim,Ludwigsburg,Baden-Württemberg,86,Stadtwerke Bietigheim-Bissingen GmbH,,5.0
+Oberriexingen,Ludwigsburg,Baden-Württemberg,86,Stadtwerke Bietigheim-Bissingen GmbH,Stadtwerke Bietigheim-Bissingen,4.0
+Sersheim,Ludwigsburg,Baden-Württemberg,86,Stadtwerke Bietigheim-Bissingen GmbH,Stadtwerke Bietigheim-Bissingen,5.0
 Vaihingen an der Enz,Ludwigsburg,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,7.0
 Alfdorf,Rems-Murr-Kreis,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,6.0
 Fellbach,Rems-Murr-Kreis,Baden-Württemberg,988,Stadtwerke Fellbach GmbH,,8.0
@@ -5441,7 +5441,7 @@ Mainhardt,Schwäbisch Hall,Baden-Württemberg,7067,Stadtwerke Schwäbisch Hall G
 Schrozberg,Schwäbisch Hall,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,7.0
 Braunsbach,Schwäbisch Hall,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Untermünkheim,Schwäbisch Hall,Baden-Württemberg,7067,Stadtwerke Schwäbisch Hall GmbH,Stadtwerke Schwäbisch Hall,5.0
-Crailsheim,Schwäbisch Hall,Baden-Württemberg,131,Stadtwerke Crailsheim GmbH,,9.0
+Crailsheim,Schwäbisch Hall,Baden-Württemberg,131,Stadtwerke Crailsheim GmbH,Stadtwerke Crailsheim,9.0
 Satteldorf,Schwäbisch Hall,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,5.0
 Frankenhardt,Schwäbisch Hall,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,5.0
 Stimpfach,Schwäbisch Hall,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,5.0
@@ -5467,11 +5467,11 @@ Michelfeld,Schwäbisch Hall,Baden-Württemberg,7067,Stadtwerke Schwäbisch Hall 
 Schwäbisch Hall,Schwäbisch Hall,Baden-Württemberg,7067,Stadtwerke Schwäbisch Hall GmbH,Stadtwerke Schwäbisch Hall,10.0
 Rosengarten,Schwäbisch Hall,Baden-Württemberg,7067,Stadtwerke Schwäbisch Hall GmbH,Stadtwerke Schwäbisch Hall,5.0
 Creglingen,Main-Tauber-Kreis,Baden-Württemberg,479,N-ERGIE Netz GmbH,N-ERGIE Netz,6.0
-Freudenberg,Main-Tauber-Kreis,Baden-Württemberg,678,Stadtwerke Wertheim GmbH,,11.0
+Freudenberg,Main-Tauber-Kreis,Baden-Württemberg,678,Stadtwerke Wertheim GmbH,Stadtwerke Wertheim,11.0
 Külsheim,Main-Tauber-Kreis,Baden-Württemberg,43,Stadtwerk Tauberfranken GmbH,,4.0
 Niederstetten,Main-Tauber-Kreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,6.0
 Weikersheim,Main-Tauber-Kreis,Baden-Württemberg,479,N-ERGIE Netz GmbH,N-ERGIE Netz,6.0
-Wertheim,Main-Tauber-Kreis,Baden-Württemberg,678,Stadtwerke Wertheim GmbH,,9.0
+Wertheim,Main-Tauber-Kreis,Baden-Württemberg,678,Stadtwerke Wertheim GmbH,Stadtwerke Wertheim,9.0
 Lauda-Königshofen,Main-Tauber-Kreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,2.0
 Assamstadt,Main-Tauber-Kreis,Baden-Württemberg,43,Stadtwerk Tauberfranken GmbH,,0
 Bad Mergentheim,Main-Tauber-Kreis,Baden-Württemberg,43,Stadtwerk Tauberfranken GmbH,,10.0
@@ -5491,7 +5491,7 @@ Königsbronn,Heidenheim,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,5.0
 Steinheim am Albuch,Heidenheim,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,6.0
 Giengen an der Brenz,Heidenheim,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,8.0
 Hermaringen,Heidenheim,Baden-Württemberg,645,Stadtwerke Ulm/Neu-Ulm Netze GmbH,SWU Netze (Ulm/Neu-Ulm),5.0
-Heidenheim an der Brenz,Heidenheim,Baden-Württemberg,278,Hellenstein-Energie-Logistik GmbH,,10.0
+Heidenheim an der Brenz,Heidenheim,Baden-Württemberg,278,Hellenstein-Energie-Logistik GmbH,Hellenstein-Energie-Logistik,10.0
 Nattheim,Heidenheim,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,5.0
 Niederstotzingen,Heidenheim,Baden-Württemberg,645,Stadtwerke Ulm/Neu-Ulm Netze GmbH,SWU Netze (Ulm/Neu-Ulm),10.0
 Sontheim an der Brenz,Heidenheim,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,5.0
@@ -5502,7 +5502,7 @@ Neresheim,Ostalbkreis,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,6.0
 Oberkochen,Ostalbkreis,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,5.0
 Essingen,Ostalbkreis,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,6.0
 Hüttlingen,Ostalbkreis,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,5.0
-Aalen,Ostalbkreis,Baden-Württemberg,4,Stadtwerke Aalen GmbH,,9.0
+Aalen,Ostalbkreis,Baden-Württemberg,4,Stadtwerke Aalen GmbH,Stadtwerke Aalen,9.0
 Bopfingen,Ostalbkreis,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,7.0
 Kirchheim am Ries,Ostalbkreis,Baden-Württemberg,1010,Netze ODR GmbH,Netze ODR,4.0
 Riesbürg,Donau-Ries,Bayern,1010,Netze ODR GmbH,Netze ODR,4.0
@@ -5564,7 +5564,7 @@ Forst,Karlsruhe,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Hambrücken,Karlsruhe,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,5.0
 Karlsdorf-Neuthard,Karlsruhe,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,8.0
 Graben-Neudorf,Karlsruhe,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,0
-Dettenheim,Karlsruhe,Baden-Württemberg,225,Stadtwerke Germersheim GmbH,,0
+Dettenheim,Karlsruhe,Baden-Württemberg,225,Stadtwerke Germersheim GmbH,Stadtwerke Germersheim,0
 Kürnbach,Karlsruhe,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,5.0
 Oberderdingen,Karlsruhe,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Philippsburg,Karlsruhe,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,5.0
@@ -5898,22 +5898,22 @@ Villingendorf,Rottweil,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Bad Dürrheim,Schwarzwald-Baar-Kreis,Baden-Württemberg,636,Energieversorgung Trossingen GmbH,,0
 Blumberg,Schwarzwald-Baar-Kreis,Baden-Württemberg,7011,Energieversorgung Südbaar GmbH & Co. KG,,6.0
 Königsfeld im Schwarzwald,Schwarzwald-Baar-Kreis,Baden-Württemberg,7323,naturenergie netze GmbH,naturenergie netze,6.0
-St. Georgen im Schwarzwald,Schwarzwald-Baar-Kreis,Baden-Württemberg,634,EGT Energie GmbH,,6.0
+St. Georgen im Schwarzwald,Schwarzwald-Baar-Kreis,Baden-Württemberg,634,EGT Energie GmbH,EGT Energie,6.0
 Vöhrenbach,Schwarzwald-Baar-Kreis,Baden-Württemberg,7323,naturenergie netze GmbH,naturenergie netze,7.0
 Bräunlingen,Schwarzwald-Baar-Kreis,Baden-Württemberg,7011,Energieversorgung Südbaar GmbH & Co. KG,,6.0
 Donaueschingen,Schwarzwald-Baar-Kreis,Baden-Württemberg,7323,naturenergie netze GmbH,naturenergie netze,10.0
 Hüfingen,Schwarzwald-Baar-Kreis,Baden-Württemberg,7011,Energieversorgung Südbaar GmbH & Co. KG,,5.0
-Furtwangen im Schwarzwald,Schwarzwald-Baar-Kreis,Baden-Württemberg,634,EGT Energie GmbH,,5.0
+Furtwangen im Schwarzwald,Schwarzwald-Baar-Kreis,Baden-Württemberg,634,EGT Energie GmbH,EGT Energie,5.0
 Gütenbach,Schwarzwald-Baar-Kreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,0
-Schönwald im Schwarzwald,Schwarzwald-Baar-Kreis,Baden-Württemberg,634,EGT Energie GmbH,,5.0
-Schonach im Schwarzwald,Schwarzwald-Baar-Kreis,Baden-Württemberg,634,EGT Energie GmbH,,5.0
-Triberg im Schwarzwald,Schwarzwald-Baar-Kreis,Baden-Württemberg,634,EGT Energie GmbH,,4.0
+Schönwald im Schwarzwald,Schwarzwald-Baar-Kreis,Baden-Württemberg,634,EGT Energie GmbH,EGT Energie,5.0
+Schonach im Schwarzwald,Schwarzwald-Baar-Kreis,Baden-Württemberg,634,EGT Energie GmbH,EGT Energie,5.0
+Triberg im Schwarzwald,Schwarzwald-Baar-Kreis,Baden-Württemberg,634,EGT Energie GmbH,EGT Energie,4.0
 Dauchingen,Schwarzwald-Baar-Kreis,Baden-Württemberg,7323,naturenergie netze GmbH,naturenergie netze,10.0
-Mönchweiler,Schwarzwald-Baar-Kreis,Baden-Württemberg,656,Stadtwerke Villingen-Schwenningen GmbH,,10.0
+Mönchweiler,Schwarzwald-Baar-Kreis,Baden-Württemberg,656,Stadtwerke Villingen-Schwenningen GmbH,Stadtwerke Villingen-Schwenningen,10.0
 Niedereschach,Schwarzwald-Baar-Kreis,Baden-Württemberg,7323,naturenergie netze GmbH,naturenergie netze,10.0
 Tuningen,Schwarzwald-Baar-Kreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
-Unterkirnach,Schwarzwald-Baar-Kreis,Baden-Württemberg,634,EGT Energie GmbH,,10.0
-Villingen-Schwenningen,Schwarzwald-Baar-Kreis,Baden-Württemberg,656,Stadtwerke Villingen-Schwenningen GmbH,,11.0
+Unterkirnach,Schwarzwald-Baar-Kreis,Baden-Württemberg,634,EGT Energie GmbH,EGT Energie,10.0
+Villingen-Schwenningen,Schwarzwald-Baar-Kreis,Baden-Württemberg,656,Stadtwerke Villingen-Schwenningen GmbH,Stadtwerke Villingen-Schwenningen,11.0
 Brigachtal,Schwarzwald-Baar-Kreis,Baden-Württemberg,7323,naturenergie netze GmbH,naturenergie netze,4.0
 Bärenthal,Tuttlingen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,0
 Buchheim,Tuttlingen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
@@ -5945,7 +5945,7 @@ Gunningen,Tuttlingen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Talheim,Tuttlingen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,6.0
 Trossingen,Tuttlingen,Baden-Württemberg,636,Energieversorgung Trossingen GmbH,,5.0
 Neuhausen ob Eck,Tuttlingen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,0
-Tuttlingen,Tuttlingen,Baden-Württemberg,642,Stadtwerke Tuttlingen GmbH,,9.0
+Tuttlingen,Tuttlingen,Baden-Württemberg,642,Stadtwerke Tuttlingen GmbH,Stadtwerke Tuttlingen,9.0
 Wurmlingen,Tuttlingen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Seitingen-Oberflacht,Tuttlingen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Rietheim-Weilheim,Tuttlingen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,0
@@ -6087,8 +6087,8 @@ Starzach,Tübingen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,5.0
 Burladingen,Zollernalbkreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,1.0
 Haigerloch,Zollernalbkreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,5.0
 Rosenfeld,Zollernalbkreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,5.0
-Bitz,Zollernalbkreis,Baden-Württemberg,10,Albstadtwerke GmbH,,5.0
-Albstadt,Zollernalbkreis,Baden-Württemberg,10,Albstadtwerke GmbH,,11.0
+Bitz,Zollernalbkreis,Baden-Württemberg,10,Albstadtwerke GmbH,Albstadtwerke,5.0
+Albstadt,Zollernalbkreis,Baden-Württemberg,10,Albstadtwerke GmbH,Albstadtwerke,11.0
 Balingen,Zollernalbkreis,Baden-Württemberg,66,Stadtwerke Balingen,,9.0
 Geislingen,Zollernalbkreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Bisingen,Zollernalbkreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,6.0
@@ -6108,7 +6108,7 @@ Schömberg,Zollernalbkreis,Baden-Württemberg,65,Überlandwerk Eppler GmbH,,5.0
 Weilen unter den Rinnen,Zollernalbkreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,8.0
 Zimmern unter der Burg,Zollernalbkreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Straßberg,Zollernalbkreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,5.0
-Winterlingen,Zollernalbkreis,Baden-Württemberg,10,Albstadtwerke GmbH,,6.0
+Winterlingen,Zollernalbkreis,Baden-Württemberg,10,Albstadtwerke GmbH,Albstadtwerke,6.0
 Ulm,Ulm,Baden-Württemberg,645,Stadtwerke Ulm/Neu-Ulm Netze GmbH,SWU Netze (Ulm/Neu-Ulm),8.0
 Erbach,Alb-Donau-Kreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,5.0
 Schelklingen,Alb-Donau-Kreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,5.0
@@ -6214,25 +6214,25 @@ Meckenbeuren,Bodenseekreis,Baden-Württemberg,7559,Regionalwerk Bodensee Netze G
 Eriskirch,Bodenseekreis,Baden-Württemberg,7559,Regionalwerk Bodensee Netze GmbH & Co. KG,,5.0
 Kressbronn am Bodensee,Bodenseekreis,Baden-Württemberg,7559,Regionalwerk Bodensee Netze GmbH & Co. KG,,4.0
 Langenargen,Bodenseekreis,Baden-Württemberg,7559,Regionalwerk Bodensee Netze GmbH & Co. KG,,4.0
-Friedrichshafen,Bodenseekreis,Baden-Württemberg,7655,Stadtwerk am See,,8.0
+Friedrichshafen,Bodenseekreis,Baden-Württemberg,7655,Stadtwerk am See,Stadtwerk am See,8.0
 Immenstaad am Bodensee,Bodenseekreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Bermatingen,Bodenseekreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Markdorf,Bodenseekreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,6.0
 Oberteuringen,Bodenseekreis,Baden-Württemberg,7559,Regionalwerk Bodensee Netze GmbH & Co. KG,,5.0
 Deggenhausertal,Bodenseekreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,5.0
-Daisendorf,Bodenseekreis,Baden-Württemberg,7655,Stadtwerk am See,,4.0
+Daisendorf,Bodenseekreis,Baden-Württemberg,7655,Stadtwerk am See,Stadtwerk am See,4.0
 Hagnau am Bodensee,Bodenseekreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Meersburg,Bodenseekreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,1.0
 Stetten,Bodenseekreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,0
 Uhldingen-Mühlhofen,Bodenseekreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
-Frickingen,Bodenseekreis,Baden-Württemberg,7655,Stadtwerk am See,,11.0
+Frickingen,Bodenseekreis,Baden-Württemberg,7655,Stadtwerk am See,Stadtwerk am See,11.0
 Heiligenberg,Bodenseekreis,Baden-Württemberg,7643,Regionalnetze Linzgau GmbH,,0
-Salem,Bodenseekreis,Baden-Württemberg,7655,Stadtwerk am See,,0
+Salem,Bodenseekreis,Baden-Württemberg,7655,Stadtwerk am See,Stadtwerk am See,0
 Neukirch,Bodenseekreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Tettnang,Bodenseekreis,Baden-Württemberg,7559,Regionalwerk Bodensee Netze GmbH & Co. KG,,8.0
-Owingen,Bodenseekreis,Baden-Württemberg,7655,Stadtwerk am See,,4.0
+Owingen,Bodenseekreis,Baden-Württemberg,7655,Stadtwerk am See,Stadtwerk am See,4.0
 Sipplingen,Bodenseekreis,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,6.0
-Überlingen,Bodenseekreis,Baden-Württemberg,7655,Stadtwerk am See,,8.0
+Überlingen,Bodenseekreis,Baden-Württemberg,7655,Stadtwerk am See,Stadtwerk am See,8.0
 Aulendorf,Ravensburg,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,1.0
 Bad Wurzach,Ravensburg,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,5.0
 Isny im Allgäu,Ravensburg,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,2.0
@@ -6275,7 +6275,7 @@ Fronreute,Ravensburg,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,1.0
 Ostrach,Sigmaringen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,0
 Gammertingen,Sigmaringen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,0
 Hettingen,Sigmaringen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
-Neufra,Sigmaringen,Baden-Württemberg,10,Albstadtwerke GmbH,,0
+Neufra,Sigmaringen,Baden-Württemberg,10,Albstadtwerke GmbH,Albstadtwerke,0
 Veringenstadt,Sigmaringen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,4.0
 Hohentengen,Sigmaringen,Baden-Württemberg,7214,Netze BW GmbH,Netze BW,1.0
 Mengen,Sigmaringen,Baden-Württemberg,420,Stadtwerke Mengen,,7.0
@@ -6491,7 +6491,7 @@ Egenhofen,Fürstenfeldbruck,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,5.0
 Eichenau,Fürstenfeldbruck,Bayern,7529,KommEnergie GmbH,KommEnergie,4.0
 Emmering,Fürstenfeldbruck,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,10.0
 Fürstenfeldbruck,Fürstenfeldbruck,Bayern,206,Stadtwerke Fürstenfeldbruck GmbH,,8.0
-Germering,Fürstenfeldbruck,Bayern,7510,Energienetze Bayern GmbH,,8.0
+Germering,Fürstenfeldbruck,Bayern,7510,Energienetze Bayern GmbH,Energienetze Bayern,8.0
 Gröbenzell,Fürstenfeldbruck,Bayern,7529,KommEnergie GmbH,KommEnergie,4.0
 Maisach,Fürstenfeldbruck,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,5.0
 Moorenweis,Fürstenfeldbruck,Bayern,206,Stadtwerke Fürstenfeldbruck GmbH,,5.0
@@ -6624,7 +6624,7 @@ Grünwald,München,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,5.0
 Haar,München,Bayern,1023,SVH Stromversorgung Haar GmbH,,7.0
 Höhenkirchen-Siegertsbrunn,München,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,4.0
 Hohenbrunn,München,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,5.0
-Ismaning,München,Bayern,7251,SVI - Stromversorgung Ismaning GmbH,,5.0
+Ismaning,München,Bayern,7251,SVI - Stromversorgung Ismaning GmbH,SVI - Stromversorgung Ismaning,5.0
 Kirchheim b.München,München,Bayern,7248,SWM Infrastruktur GmbH & Co. KG,SWM Infrastruktur (München),4.0
 Neuried,München,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,4.0
 Oberhaching,München,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,4.0
@@ -7435,7 +7435,7 @@ Gellnhausen,Coburg,Bayern,547,Stadtwerke Bad Rodach,,10.0
 Köllnholz,Coburg,Bayern,547,Stadtwerke Bad Rodach,,4.0
 Eggolsheim,Forchheim,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,5.0
 Egloffstein,Forchheim,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,5.0
-Forchheim,Forchheim,Bayern,188,Stadtwerke Forchheim GmbH,,8.0
+Forchheim,Forchheim,Bayern,188,Stadtwerke Forchheim GmbH,Stadtwerke Forchheim,8.0
 Gößweinstein,Forchheim,Bayern,156,Stadtwerke Ebermannstadt Versorgungsbetriebe GmbH,,6.0
 Hallerndorf,Forchheim,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,5.0
 Hausen,Forchheim,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,4.0
@@ -7574,7 +7574,7 @@ Tröstauer Forst-West,Wunsiedel i.Fichtelgebirge,Bayern,704,SWW Wunsiedel GmbH,,
 Vordorfer Forst,Wunsiedel i.Fichtelgebirge,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,4.0
 Weißenstadter Forst-Nord,Wunsiedel i.Fichtelgebirge,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,4.0
 Weißenstadter Forst-Süd,Wunsiedel i.Fichtelgebirge,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,4.0
-Ansbach,Ansbach,Bayern,24,Stadtwerke Ansbach GmbH,,10.0
+Ansbach,Ansbach,Bayern,24,Stadtwerke Ansbach GmbH,Stadtwerke Ansbach,10.0
 Erlangen,Erlangen,Bayern,179,ESTW - Erlanger Stadtwerke AG,Erlanger Stadtwerke (ESTW),9.0
 Fürth,Fürth,Bayern,207,infra fürth gmbh,infra fürth,9.0
 Nürnberg,Nürnberg,Bayern,479,N-ERGIE Netz GmbH,N-ERGIE Netz,11.0
@@ -8043,7 +8043,7 @@ Lohr a.Main,Main-Spessart,Bayern,328,Energieversorgung Lohr-Karlstadt und Umgebu
 Marktheidenfeld,Main-Spessart,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,5.0
 Rieneck,Main-Spessart,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,5.0
 Hasloch,Main-Spessart,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,4.0
-Kreuzwertheim,Main-Spessart,Bayern,678,Stadtwerke Wertheim GmbH,,5.0
+Kreuzwertheim,Main-Spessart,Bayern,678,Stadtwerke Wertheim GmbH,Stadtwerke Wertheim,5.0
 Schollbrunn,Main-Spessart,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,4.0
 Birkenfeld,Main-Spessart,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,5.0
 Bischbrunn,Main-Spessart,Bayern,1068,Bayernwerk Netz GmbH,Bayernwerk Netz,6.0
@@ -8565,7 +8565,7 @@ Ensdorf,Saarlouis,Saarland,7211,energis-Netzgesellschaft mbH,energis-Netzgesells
 Bexbach,Saarpfalz-Kreis,Saarland,83,Stadtwerke Bexbach GmbH,,10.0
 Blieskastel,Saarpfalz-Kreis,Saarland,89,Stadtwerke Bliestal GmbH,,10.0
 Gersheim,Saarpfalz-Kreis,Saarland,396,Pfalzwerke Netz AG,Pfalzwerke Netz,7.0
-Homburg,Saarpfalz-Kreis,Saarland,309,Stadtwerke Homburg GmbH,,10.0
+Homburg,Saarpfalz-Kreis,Saarland,309,Stadtwerke Homburg GmbH,Stadtwerke Homburg,10.0
 Kirkel,Saarpfalz-Kreis,Saarland,344,Gemeindewerke Kirkel GmbH,,10.0
 Mandelbachtal,Saarpfalz-Kreis,Saarland,7211,energis-Netzgesellschaft mbH,energis-Netzgesellschaft,5.0
 St. Ingbert,Saarpfalz-Kreis,Saarland,566,Stadtwerke St. Ingbert GmbH,,8.0
@@ -8578,7 +8578,7 @@ Oberthal,St. Wendel,Saarland,7211,energis-Netzgesellschaft mbH,energis-Netzgesel
 St. Wendel,St. Wendel,Saarland,939,SSW Netz GmbH,,10.0
 Tholey,St. Wendel,Saarland,7211,energis-Netzgesellschaft mbH,energis-Netzgesellschaft,6.0
 Berlin,Berlin,Berlin,80,Stromnetz Berlin GmbH,Stromnetz Berlin,29.0
-Brandenburg an der Havel,Brandenburg an der Havel,Brandenburg,948,StWB Stadtwerke Brandenburg an der Havel GmbH &,,13.0
+Brandenburg an der Havel,Brandenburg an der Havel,Brandenburg,948,StWB Stadtwerke Brandenburg an der Havel GmbH &,StWB Stadtwerke Brandenburg an der Havel,13.0
 Cottbus,Cottbus,Brandenburg,1081,Mitteldeutsche Netzgesellschaft Strom mbH,MITNETZ Strom,12.0
 Frankfurt (Oder),Frankfurt (Oder),Brandenburg,959,Netzgesellschaft Frankfurt (Oder) mbH,Netzgesellschaft Frankfurt (Oder),10.0
 Potsdam,Potsdam,Brandenburg,792,Netzgesellschaft Potsdam GmbH,Netzgesellschaft Potsdam,11.0
@@ -8996,7 +8996,7 @@ Schwerin,Schwerin,Mecklenburg-Vorpommern,798,Netzgesellschaft Schwerin mbH (NGS)
 Dargun,Mecklenburgische Seenplatte,Mecklenburg-Vorpommern,1000,E.DIS Netz GmbH,E.DIS Netz,7.0
 Demmin,Mecklenburgische Seenplatte,Mecklenburg-Vorpommern,1000,E.DIS Netz GmbH,E.DIS Netz,6.0
 Feldberger Seenlandschaft,Mecklenburgische Seenplatte,Mecklenburg-Vorpommern,1000,E.DIS Netz GmbH,E.DIS Netz,10.0
-Neubrandenburg,Mecklenburgische Seenplatte,Mecklenburg-Vorpommern,774,Neubrandenburger Stadtwerke GmbH,,9.0
+Neubrandenburg,Mecklenburgische Seenplatte,Mecklenburg-Vorpommern,774,Neubrandenburger Stadtwerke GmbH,Neubrandenburger Stadtwerke,9.0
 Neustrelitz,Mecklenburgische Seenplatte,Mecklenburg-Vorpommern,961,Stadtwerke Neustrelitz GmbH,,11.0
 Waren (Müritz),Mecklenburgische Seenplatte,Mecklenburg-Vorpommern,936,Stadtwerke Waren GmbH,,10.0
 Beggerow,Mecklenburgische Seenplatte,Mecklenburg-Vorpommern,1000,E.DIS Netz GmbH,E.DIS Netz,6.0
@@ -10346,12 +10346,12 @@ Seehausen (Altmark),Stendal,Sachsen-Anhalt,7137,Avacon Netz GmbH,Avacon Netz,6.0
 Zehrental,Stendal,Sachsen-Anhalt,7137,Avacon Netz GmbH,Avacon Netz,6.0
 Annaburg,Wittenberg,Sachsen-Anhalt,1081,Mitteldeutsche Netzgesellschaft Strom mbH,MITNETZ Strom,8.0
 Bad Schmiedeberg,Wittenberg,Sachsen-Anhalt,1081,Mitteldeutsche Netzgesellschaft Strom mbH,MITNETZ Strom,7.0
-Coswig (Anhalt),Wittenberg,Sachsen-Anhalt,771,Stadtwerke Lutherstadt Wittenberg GmbH,,11.0
+Coswig (Anhalt),Wittenberg,Sachsen-Anhalt,771,Stadtwerke Lutherstadt Wittenberg GmbH,Stadtwerke Lutherstadt Wittenberg,11.0
 Gräfenhainichen,Wittenberg,Sachsen-Anhalt,1081,Mitteldeutsche Netzgesellschaft Strom mbH,MITNETZ Strom,7.0
 Jessen (Elster),Wittenberg,Sachsen-Anhalt,1081,Mitteldeutsche Netzgesellschaft Strom mbH,MITNETZ Strom,11.0
 Kemberg,Wittenberg,Sachsen-Anhalt,1081,Mitteldeutsche Netzgesellschaft Strom mbH,MITNETZ Strom,12.0
 Oranienbaum-Wörlitz,Wittenberg,Sachsen-Anhalt,1081,Mitteldeutsche Netzgesellschaft Strom mbH,MITNETZ Strom,7.0
-Wittenberg,Wittenberg,Sachsen-Anhalt,771,Stadtwerke Lutherstadt Wittenberg GmbH,,12.0
+Wittenberg,Wittenberg,Sachsen-Anhalt,771,Stadtwerke Lutherstadt Wittenberg GmbH,Stadtwerke Lutherstadt Wittenberg,12.0
 Zahna-Elster,Wittenberg,Sachsen-Anhalt,1081,Mitteldeutsche Netzgesellschaft Strom mbH,MITNETZ Strom,8.0
 Erfurt,Erfurt,Thüringen,744,SWE Netz GmbH (Erfurt),SWE Netz (Erfurt),15.0
 Gera,Gera,Thüringen,745,GeraNetz GmbH,,9.0

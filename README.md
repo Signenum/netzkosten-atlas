@@ -4,7 +4,7 @@ Wo sind Netzanschluss, Netzausbau und Netznutzung in Deutschland günstig, und w
 Der Atlas vergleicht die Verteilnetzbetreiber (VNB) mit öffentlich verfügbaren Daten:
 
 - **Netzausbau-Kennwerte** aus den Netzausbauplänen 2026 (§ 14d EnWG, VNBdigital): €/m Leitung (HS, MS, NS), T€ je Ortsnetzstation, Mio. € je Umspannwerk
-- **Baukostenzuschuss (BKZ)** Mittelspannung 2026: veröffentlicht oder, wo nicht veröffentlicht, Proxy über den Leistungspreis ≥ 2.500 h
+- **Baukostenzuschuss (BKZ)** 2026: nur veröffentlichte, am Original belegte Werte – überwiegend aus dem [BKZ-Datensatz von Paul Schneider-Strittmatter](https://github.com/pstrittmatter13/bkz-karte) (CC BY 4.0), keine Ersatzwerte
 - **Netzentgelte** 2026 (Jahresleistungspreissystem), dazu 2025 und 2027 (vorläufig), wo verfügbar
 - **Entwicklungen**: Kostenansätze NAP 2024 → NAP 2026, geplanter Ausbaubedarf je Zeitraum, Netzentgelte 2025 → 2027
 
@@ -35,6 +35,7 @@ Die Excel-Datei `Netzkosten_Auswertung_Deutschland.xlsx` enthält alle Rohdaten,
 | `data/nap_rohdaten.csv` | Mengen und Kosten aus den Netzausbauplänen 2026/2024 |
 | `data/netzentgelte.csv` | LP/AP je Netzebene 2025, 2026, 2027 (vorläufig) mit Quelle |
 | `data/bkz.csv` | Veröffentlichte Baukostenzuschüsse mit Quelle |
+| `data/bkz_abgleich_paul.csv` | Abgleich der früheren eigenen BKZ-Werte mit dem Datensatz Schneider-Strittmatter (Dezember 2026) |
 | `data/netzgebiete.geojson` | Netzgebiete (Mittelspannung), genähert auf Gemeindeebene |
 | `data/gemeinde_vnb.csv` | Zuordnung Gemeinde → Netzbetreiber (Mittelspannung) |
 | `data/fehlende_preisblaetter.csv` | Welche Preisblätter noch fehlen, sortiert nach Einwohnern – Mithilfe willkommen |
@@ -46,7 +47,7 @@ Die Excel-Datei `Netzkosten_Auswertung_Deutschland.xlsx` enthält alle Rohdaten,
 - Nicht alle rund 860 VNB sind erfasst, sondern die großen Flächen- und Stadtnetze (siehe `data/vnb_kennwerte.csv`). Gebiete anderer Netzbetreiber sind in der Kosten-Ansicht hellgrau.
 - Die NAP-Kennwerte sind Planwerte der Netzbetreiber, nicht abgerechnete Kosten, und je nach Netzbetreiber unterschiedlich abgegrenzt.
 - Netzgebiete sind aus Stichproben abgeleitet. Gemeinden mit mehreren Netzbetreibern werden dem überwiegenden zugeordnet.
-- BKZ-Proxy: Der veröffentlichte BKZ weicht im Einzelfall um den Faktor 0,5–1,4 vom Leistungspreis 2026 ab.
+- BKZ: Gemeinden ohne belegten Wert bleiben grau; es wird nicht geschätzt.
 
 Details in [METHODIK.md](METHODIK.md). Korrekturen und fehlende Preisblätter gern als Issue oder Pull Request.
 
@@ -54,6 +55,7 @@ Details in [METHODIK.md](METHODIK.md). Korrekturen und fehlende Preisblätter ge
 
 - Netzausbaupläne: VNBdigital (www.vnbdigital.de), Dokumente der jeweiligen Netzbetreiber
 - Netzentgelte und BKZ: Preisblätter der Netzbetreiber, je Wert verlinkt in Excel und Karte
+- BKZ-Werte: Schneider-Strittmatter, P. (2026): *Baukostenzuschüsse der Stromverteilnetzbetreiber oberhalb der Niederspannung in Deutschland, Stichtag 24.11.2026*, Version 1.0.0, https://github.com/pstrittmatter13/bkz-karte, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de); übernommen und den Netzgebieten dieses Atlas zugeordnet
 - Netzgebiete: Zuordnung über Stichproben-Abfragen bei VNBdigital (Stand November 2026)
 - Gemeinde- und Ländergrenzen: © GeoBasis-DE / BKG 2026, VG250-EW, Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0), aufbereitet über [dimfalk/vg250](https://github.com/dimfalk/vg250)
 
