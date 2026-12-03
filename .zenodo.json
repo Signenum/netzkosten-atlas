@@ -1,15 +1,34 @@
 {
-  "title": "Netzkosten-Atlas: Grid Connection Costs, Construction Cost Contributions (BKZ) and Network Charges of German Distribution System Operators, 2025–2027",
+  "title": "Netzkosten-Atlas: Grid Costs of German Distribution System Operators by Municipality: Connection Costs, Construction Cost Contributions and Network Charges",
   "upload_type": "dataset",
   "creators": [
-    {"name": "Maier, Daniel"}
+    {
+      "name": "Maier, Daniel"
+    }
   ],
   "description": "Municipality-level atlas of grid connection costs (NAP cost parameters), construction cost contributions (Baukostenzuschuss, BKZ) and network charges (Netzentgelte 2025–2027) of German distribution system operators, with interactive map, Excel evaluation and CSV data. BKZ values are largely taken from Schneider-Strittmatter (2026), CC BY 4.0. Method: see METHODIK.md.",
   "license": "cc-by-nc-4.0",
   "language": "deu",
-  "keywords": ["distribution grid", "grid connection", "construction cost contribution", "Baukostenzuschuss", "network charges", "Netzentgelte", "DSO", "Germany"],
+  "keywords": [
+    "distribution grid",
+    "grid connection",
+    "construction cost contribution",
+    "Baukostenzuschuss",
+    "network charges",
+    "Netzentgelte",
+    "DSO",
+    "Germany"
+  ],
   "related_identifiers": [
-    {"identifier": "https://github.com/pstrittmatter13/bkz-karte", "relation": "isDerivedFrom", "resource_type": "dataset"},
-    {"identifier": "https://signenum.github.io/netzkosten-atlas/", "relation": "isSupplementedBy", "resource_type": "other"}
+    {
+      "identifier": "https://github.com/pstrittmatter13/bkz-karte",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://signenum.github.io/netzkosten-atlas/",
+      "relation": "isSupplementedBy",
+      "resource_type": "other"
+    }
   ]
 }

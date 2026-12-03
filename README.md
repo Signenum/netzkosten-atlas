@@ -1,5 +1,7 @@
 # Netzkosten-Atlas Deutschland
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24782402.svg)](https://doi.org/10.5281/zenodo.24782402)
+
 Wo sind Netzanschluss, Netzausbau und Netznutzung in Deutschland günstig, und wo teuer?
 Der Atlas vergleicht die Verteilnetzbetreiber (VNB) mit öffentlich verfügbaren Daten:
 
@@ -50,6 +52,10 @@ Die Excel-Datei `Netzkosten_Auswertung_Deutschland.xlsx` enthält alle Rohdaten,
 - BKZ: Gemeinden ohne belegten Wert bleiben grau; es wird nicht geschätzt.
 
 Details in [METHODIK.md](METHODIK.md). Korrekturen und fehlende Preisblätter gern als Issue oder Pull Request.
+
+## Zitieren
+
+Maier, D. (2026). *Netzkosten-Atlas: Grid Costs of German Distribution System Operators by Municipality: Connection Costs, Construction Cost Contributions and Network Charges* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24782402
 
 ## Quellen und Lizenzen
 

@@ -1,10 +1,11 @@
 cff-version: 1.2.0
 message: "Wenn Sie diesen Datensatz verwenden, zitieren Sie ihn bitte wie folgt."
 type: dataset
-title: "Netzkosten-Atlas: Grid Connection Costs, Construction Cost Contributions (BKZ) and Network Charges of German Distribution System Operators, 2025–2027"
+title: "Netzkosten-Atlas: Grid Costs of German Distribution System Operators by Municipality: Connection Costs, Construction Cost Contributions and Network Charges"
 authors:
   - family-names: Maier
     given-names: Daniel
+doi: 10.5281/zenodo.24782402
 version: 1.0.0
 date-released: 2026-12-03
 license: CC-BY-NC-4.0
