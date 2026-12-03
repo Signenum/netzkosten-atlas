@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Wenn Sie diesen Datensatz verwenden, zitieren Sie ihn bitte wie folgt."
+type: dataset
+title: "Netzkosten-Atlas: Grid Connection Costs, Construction Cost Contributions (BKZ) and Network Charges of German Distribution System Operators, 2025–2027"
+authors:
+  - family-names: Maier
+    given-names: Daniel
+version: 1.0.0
+date-released: 2026-12-03
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/Signenum/netzkosten-atlas"
+url: "https://signenum.github.io/netzkosten-atlas/"
+keywords: [distribution grid, grid connection, Baukostenzuschuss, Netzentgelte, Germany]
+references:
+  - type: dataset
+    title: "Baukostenzuschüsse der Stromverteilnetzbetreiber oberhalb der Niederspannung in Deutschland, Stichtag 24.11.2026"
+    authors:
+      - family-names: Schneider-Strittmatter
+        given-names: Paul
+    version: 1.0.0
+    year: 2026
+    url: "https://github.com/pstrittmatter13/bkz-karte"
