@@ -199,7 +199,7 @@ footer.note{grid-column:1/-1;color:var(--muted);font-size:.76rem;margin:0}
     </div>
   </aside>
 
-  <footer class="note">Flächen = Netzgebiete der Mittelspannung, genähert auf Gemeindeebene: Abfrage bei VNBdigital für jede Gemeinde (rund 24.000 Punkte), Zuordnung zum häufigsten Netzbetreiber; Geometrie © GeoBasis-DE / BKG 2026 (VG250-EW, dl-de/by-2-0). Gemeinden mit mehreren Netzbetreibern erscheinen nur beim überwiegenden. Mausrad/Pinch zum Zoomen. NAP-Kennwerte: geschätzte Kosten ÷ Menge laut Netzausbauplan 2026 (2025–2035, netzdimensionierender Ausbau; vereinzelt NAP 2024 als Fallback). BKZ: nur veröffentlichte, am Original belegte Werte, überwiegend aus dem BKZ-Datensatz von P. Schneider-Strittmatter (CC BY 4.0). Netzentgelte ohne Umlagen, Konzessionsabgabe und USt. Daten: Preisblätter der VNB, VNBdigital (Stand 9. Nov. 2026) – <a href="#quellen">alle Quellen unten</a>.</footer>
+  <footer class="note">Flächen = Netzgebiete der Mittelspannung, genähert auf Gemeindeebene: Abfrage bei VNBdigital für jede Gemeinde (rund 24.000 Punkte), Zuordnung zum häufigsten Netzbetreiber; Geometrie © GeoBasis-DE / BKG 2026 (VG250-EW, dl-de/by-2-0). Gemeinden mit mehreren Netzbetreibern erscheinen nur beim überwiegenden. Mausrad/Pinch zum Zoomen. NAP-Kennwerte: geschätzte Kosten ÷ Menge laut Netzausbauplan 2026 (2025–2035, netzdimensionierender Ausbau; vereinzelt NAP 2024 als Fallback). BKZ: nur veröffentlichte, am Original belegte Werte, überwiegend aus dem BKZ-Datensatz von P. Schneider-Strittmatter (CC BY 4.0). Netzentgelte ohne Umlagen, Konzessionsabgabe und USt. Daten: Preisblätter der VNB, VNBdigital (Stand 9. Nov. 2026) – <a href="#methodik">Methodik</a> und <a href="#quellen">alle Quellen unten</a>.</footer>
 </div>
 
 <section class="dev" aria-labelledby="devh">
@@ -253,6 +253,20 @@ footer.note{grid-column:1/-1;color:var(--muted);font-size:.76rem;margin:0}
   </div>
 </section>
 
+<section class="dev" aria-labelledby="mh" id="methodik">
+  <h2 id="mh">Methodik</h2>
+  <p class="lead">Kurzfassung. Die ausführliche Beschreibung mit allen Formeln und Skripten steht in der <a href="https://github.com/Signenum/netzkosten-atlas/blob/main/METHODIK.md" target="_blank" rel="noopener">METHODIK.md</a>; zitierfähige Fassung: <a href="https://doi.org/10.5281/zenodo.24782402" target="_blank" rel="noopener">doi.org/10.5281/zenodo.24782402</a>.</p>
+  <div class="panel">
+    <ul class="qgen">
+      <li><b>Netzausbau-Kennwerte:</b> aus den Netzausbauplänen 2026 nach § 14d EnWG (VNBdigital), Zeiträume 2025–2035, nur netzdimensionierender Ausbau. Leitungen in €/m = Σ Kosten ÷ Σ Länge, Ortsnetzstationen in T€ je Station, Umspannwerke in Mio. € je Standortmaßnahme. Fehlt eine Netzebene im NAP 2026, gilt der NAP 2024. Die Netzbetreiber grenzen unterschiedlich ab, die Werte sind Indikatoren, keine Ausschreibungspreise.</li>
+      <li><b>Baukostenzuschuss (BKZ):</b> nur veröffentlichte, am Original belegte Werte 2026 (netto, €/kW; €/kVA umgerechnet) je Anschlussebene HS, HS/MS, MS, MS/NS und NS, überwiegend aus dem Datensatz von P. Schneider-Strittmatter (Stichtag 24.11.2026). Keine Schätz- oder Ersatzwerte. Grundlage der Höhe ist nach BNetzA-Positionspapier (BK8, 11/2024) der Durchschnitt des Leistungspreises ≥ 2.500 h der letzten fünf Jahre.</li>
+      <li><b>Netzentgelte:</b> Leistungs- und Arbeitspreis aus den Preisblättern 2025–2027, geprüft auf Stetigkeit an der 2.500-h-Grenze (StromNEV Anlage 4). Referenzkunden: MS 1 MW / 4.000 h, NS mit Leistungsmessung 100 kW / 1.600 h; ohne Umlagen, Konzessionsabgabe, Steuern.</li>
+      <li><b>Gesamtindex:</b> Mittel der Perzentilränge (0 = günstigster, 1 = teuerster Netzbetreiber) über MS- und NS-Leitung, Ortsnetzstation, Umspannwerk, BKZ MS und Netzentgelt MS; nur bei mindestens drei Kennzahlen.</li>
+      <li><b>Netzgebiete:</b> kein offener Datensatz verfügbar, daher genähert: rund 24.000 Abfragepunkte bei VNBdigital (Raster plus Punkte in jeder Gemeinde), jede Gemeinde (VG250-EW) dem Mittelspannungsbetreiber mit den meisten Treffern zugeordnet. Gemeinden mit mehreren Netzbetreibern erscheinen nur beim überwiegenden.</li>
+    </ul>
+  </div>
+</section>
+
 <section class="dev" aria-labelledby="qh" id="quellen">
   <h2 id="qh">Quellen</h2>
   <p class="lead">Alle Werte sind mit ihrer Quelle verlinkt: Netzausbaupläne von VNBdigital, Preisblätter für Netzentgelte und Baukostenzuschuss direkt bei den Netzbetreibern. Ein Klick auf einen Netzbetreiber springt zu seinem Steckbrief auf der Karte.</p>
@@ -294,7 +308,11 @@ const M = [
   {k:"hs",   l:"HS-Leitung (Netzausbauplan)", u:"€/m", f:0, d:"Geschätzte Kosten je Meter 110-kV-Leitung (Kabel/Freileitung, Trassen- oder Stromkreis-km je nach NAP)."},
   {k:"ons",  l:"Ortsnetzstation (Netzausbauplan)", u:"T€", f:0, d:"Geschätzte Kosten je Ortsnetzstation MS/NS (Neubau, Verstärkung, Ersatz)."},
   {k:"uw",   l:"Umspannwerk (Netzausbauplan)", u:"Mio. €", f:1, d:"Geschätzte Kosten je Umspannwerks-Standortmaßnahme (HS/MS bzw. HöS/HS)."},
-  {k:"bkz",  l:"Baukostenzuschuss MS 2026", u:"€/kW", f:0, d:"BKZ für Anschluss in der Mittelspannung, wie im Preisblatt veröffentlicht (netto, €/kW; €/kVA umgerechnet). Grau = kein belegter Wert. Werte überwiegend aus dem BKZ-Datensatz von P. Schneider-Strittmatter, Stichtag 24.11.2026, CC BY 4.0."},
+  {k:"bkzhs",  l:"BKZ HS 2026", u:"€/kW", f:0, d:"Baukostenzuschuss für Anschluss in der Hochspannung (110 kV), netto. Werte überwiegend aus dem BKZ-Datensatz von P. Schneider-Strittmatter, Stichtag 24.11.2026, CC BY 4.0. Grau = kein belegter Wert."},
+  {k:"bkzhsms",l:"BKZ Umspannung HS/MS 2026", u:"€/kW", f:0, d:"Baukostenzuschuss für Anschluss an der Umspannung HS/MS (Umspannwerk), netto. Werte überwiegend aus dem BKZ-Datensatz von P. Schneider-Strittmatter, Stichtag 24.11.2026, CC BY 4.0. Grau = kein belegter Wert."},
+  {k:"bkz",    l:"BKZ MS 2026", u:"€/kW", f:0, d:"Baukostenzuschuss für Anschluss in der Mittelspannung, wie im Preisblatt veröffentlicht (netto, €/kW; €/kVA umgerechnet). Geht als einzige BKZ-Ebene in den Gesamtindex ein. Werte überwiegend aus dem BKZ-Datensatz von P. Schneider-Strittmatter, Stichtag 24.11.2026, CC BY 4.0. Grau = kein belegter Wert."},
+  {k:"bkzmsns",l:"BKZ Umspannung MS/NS 2026", u:"€/kW", f:0, d:"Baukostenzuschuss für Anschluss an der Umspannung MS/NS (Ortsnetzstation), netto. Werte überwiegend aus dem BKZ-Datensatz von P. Schneider-Strittmatter, Stichtag 24.11.2026, CC BY 4.0. Grau = kein belegter Wert."},
+  {k:"bkzns",  l:"BKZ NS 2026", u:"€/kW", f:0, d:"Baukostenzuschuss für Anschluss in der Niederspannung (meist für Leistungen über 30 kW), netto; nur Werte, die im Datensatz am Original geprüft und am Stichtag gültig sind. Nicht direkt mit den höheren Ebenen vergleichbar, da viele Netzbetreiber in der NS pauschal abrechnen. Werte überwiegend aus dem BKZ-Datensatz von P. Schneider-Strittmatter, Stichtag 24.11.2026, CC BY 4.0. Grau = kein belegter Wert."},
   {k:"nne",  l:"Netzentgelt MS-Kunde 1 MW / 4.000 h", u:"ct/kWh", f:2, d:"Leistungs- plus Arbeitspreis 2026 für einen Referenzkunden in der Mittelspannung."},
   {k:"nnens",l:"Netzentgelt NS-RLM 100 kW / 1.600 h", u:"ct/kWh", f:2, d:"Leistungs- plus Arbeitspreis 2026 für einen Referenzkunden mit Leistungsmessung in der Niederspannung."}
 ];

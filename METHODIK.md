@@ -43,6 +43,7 @@ Verwendet werden nur veröffentlichte, am Original belegte BKZ-Werte (netto, €
 - frühere eigene Werte wurden für alle Netzbetreiber des Datensatzes ersetzt; behalten wurden nur zwei eigene Funde mit 2026er Originaldokument, die dort als „keine Angabe gefunden“ geführt sind (GGEW Bergstraße, Gelsenwasser Energienetze)
 - **keine Ersatzwerte mehr:** Der frühere Proxy (Leistungspreis ≥ 2.500 h 2026 der MS) entfällt; Netzbetreiber ohne belegten BKZ bleiben in dieser Kennzahl leer
 - Abgleich der früheren eigenen mit den übernommenen Werten: `data/bkz_abgleich_paul.csv`
+- Karte und Excel zeigen den BKZ getrennt je Anschlussebene (HS, HS/MS, MS, MS/NS, NS); in den Gesamtindex geht nur der BKZ MS ein. NS-Werte sind nur bedingt vergleichbar, weil viele Netzbetreiber dort pauschal oder erst ab einer Leistungsgrenze (meist 30 kW) abrechnen.
 
 Hintergrund: Nach dem BNetzA-Positionspapier (BK8, November 2024) ergibt sich der BKZ oberhalb der Niederspannung aus dem Durchschnitt des Leistungspreises ≥ 2.500 h der letzten fünf Jahre; einige Netzbetreiber setzen pauschale Abschläge an (im Datensatz als Faktor vermerkt und eingerechnet).
 

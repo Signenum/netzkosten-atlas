@@ -14,6 +14,8 @@ ne=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/ne.json')); bkz=j
 from meta import META
 srcne={META[key(n)][0]:(v.get('src'),v.get('stand')) for n,v in ne.items()}
 srcb={META[key(n)][0]:v.get('src') for n,v in bkz.items()}
+BL_={META[key(n)][0]:v for n,v in bkz.items()}
+bl_=lambda n,lv: (lambda x: None if x is None else round(float(x),2))(BL_.get(n,{}).get(lv))
 C=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/coords.json'))
 out=[]
 num=lambda x: None if pd.isna(x) else round(float(x),4)
@@ -28,7 +30,7 @@ for r in g.itertuples(index=False):
         fid=(napsrc26 if is26 else napsrc).get(key(row.Bez))
         if fid: napurl='https://www.vnbdigital.de/gateway/files?serviceName=vnb&fileId='+fid
     out.append(dict(n=r.VNB,bl=r.BL1,bla=r.BL,t=r.Typ,lat=C.get(r.VNB,[51,10])[0],lon=C.get(r.VNB,[51,10])[1],ms=num(r.MS),ns=num(r.NS),hs=num(r.HS),ons=num(r.ONS),uw=num(r.UW),
-        bkz=num(r.BKZ),bb=None if pd.isna(r.Bb) else r.Bb,nne=num(r.NNE),nnens=num(r.NNENS),idx=num(getattr(r,'_20') if False else g.loc[g.VNB==r.VNB,idx].iloc[0]),
+        bkz=num(r.BKZ),bkzhs=bl_(r.VNB,'HS'),bkzhsms=bl_(r.VNB,'HS/MS'),bkzmsns=bl_(r.VNB,'MS/NS'),bkzns=bl_(r.VNB,'NS'),bb=None if pd.isna(r.Bb) else r.Bb,nne=num(r.NNE),nnens=num(r.NNENS),idx=num(getattr(r,'_20') if False else g.loc[g.VNB==r.VNB,idx].iloc[0]),
         kat=None if pd.isna(g.loc[g.VNB==r.VNB,kat].iloc[0]) else g.loc[g.VNB==r.VNB,kat].iloc[0],
         nap=nap,naped=naped,napurl=napurl,srcne=srcne.get(r.VNB,(None,None))[0],stne=srcne.get(r.VNB,(None,None))[1],srcb=srcb.get(r.VNB)))
 geo=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/geo/laender.geojson'))

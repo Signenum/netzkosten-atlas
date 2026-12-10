@@ -30,5 +30,6 @@
       "relation": "isSupplementedBy",
       "resource_type": "other"
     }
-  ]
+  ],
+  "method": "Grid expansion cost indicators: derived from the 2026 distribution grid expansion plans (Netzausbaupläne, § 14d EnWG, published on VNBdigital), periods 2025–2035, grid-dimensioning measures only; lines in EUR/m = sum of costs / sum of length, secondary substations in kEUR per station, primary substations in MEUR per site measure; NAP 2024 as fallback per voltage level. Construction cost contributions (BKZ): only published values verified against the original price sheet, 2026, net EUR/kW, per connection level (HV, HV/MV, MV, MV/LV, LV), mainly from Schneider-Strittmatter (2026); no estimates or proxies. Network charges: capacity and energy prices from DSO price sheets 2025–2027, checked for continuity at 2,500 h (StromNEV Annex 4); reference customers MV 1 MW / 4,000 h and LV with load metering 100 kW / 1,600 h, excluding levies, concession fee and taxes. Overall index: mean percentile rank across MV and LV line, secondary substation, primary substation, BKZ MV and MV network charge (min. three indicators). Grid areas: approximated at municipality level from about 24,000 point queries to VNBdigital; each municipality (BKG VG250-EW) is assigned to the MV operator with the most hits. Full method: METHODIK.md in the repository."
 }
