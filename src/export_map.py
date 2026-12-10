@@ -35,11 +35,12 @@ for r in g.itertuples(index=False):
         nap=nap,naped=naped,napurl=napurl,srcne=srcne.get(r.VNB,(None,None))[0],stne=srcne.get(r.VNB,(None,None))[1],srcb=srcb.get(r.VNB)))
 geo=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/geo/laender.geojson'))
 ng=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/geo/netzgebiete.geojson'))
+nghs=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/geo/netzgebiete_hs.geojson'))
 def area(r): return sum(r[i][0]*r[i+1][1]-r[i+1][0]*r[i][1] for i in range(len(r)-1))/2
 def fixpoly(p): return [(r[::-1] if ((i==0 and area(r)>0) or (i>0 and area(r)<0)) else r) for i,r in enumerate(p)]
-for ft in geo['features']+ng['features']:
+for ft in geo['features']+ng['features']+nghs['features']:
     gg=ft['geometry']; gg['coordinates']=[fixpoly(p) for p in gg['coordinates']] if gg['type']=='MultiPolygon' else fixpoly(gg['coordinates'])
-t=open(os.path.dirname(os.path.abspath(__file__))+'/map_template.html').read().replace('__N__',str(len(out))).replace('__DATA__',json.dumps(out,ensure_ascii=False,separators=(',',':'))).replace('__GEO__',json.dumps(geo,separators=(',',':'))).replace('__NG__',json.dumps(ng,ensure_ascii=False,separators=(',',':')))
+t=open(os.path.dirname(os.path.abspath(__file__))+'/map_template.html').read().replace('__N__',str(len(out))).replace('__DATA__',json.dumps(out,ensure_ascii=False,separators=(',',':'))).replace('__GEO__',json.dumps(geo,separators=(',',':'))).replace('__NG__',json.dumps(ng,ensure_ascii=False,separators=(',',':'))).replace('__NGHS__',json.dumps(nghs,ensure_ascii=False,separators=(',',':')))
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'index.html'),'w').write(t); print(len(out))
 
 # ---- Entwicklung: NAP 2024 vs 2026 + Investitionen je Zeitraum ----

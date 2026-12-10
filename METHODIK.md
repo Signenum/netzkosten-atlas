@@ -59,6 +59,8 @@ Es gibt keinen offenen, bundesweiten Datensatz der Netzgebietsgrenzen. Die Karte
 2. Jede Gemeinde (VG250-EW, BKG) wird dem Netzbetreiber mit den meisten gewichteten Treffern zugeordnet (innerer Gemeindepunkt ×4, Zusatzpunkte ×2, Rasterpunkte ×1). Nur wo VNBdigital für keinen Punkt der Gemeinde einen Mittelspannungsbetreiber liefert (rund 165 Gemeinden), gilt der nächstgelegene Punkt.
 3. Die Gemeinden werden je Netzbetreiber zu einer Fläche zusammengefasst und vereinfacht.
 
+**Hochspannungs-Netzgebiete** (nur für BKZ HS und HS/MS): Der Anschluss an Hochspannung und Umspannung HS/MS liegt oft bei einem anderen Netzbetreiber als die Mittelspannung (z. B. Stadtwerke in der MS, regionaler Netzbetreiber in der HS). Für diese beiden Kennzahlen zeigt die Karte daher eigene Flächen. Die Zuordnung je Gemeinde stammt aus dem Datensatz Schneider-Strittmatter (2026, `data/karte.json`, Feld `hs`): Netzbetreiber mit den meisten an HS und HS/MS angeschlossenen Anlagen im Marktstammdatenregister, ohne solche Anlagen der Kreis (mind. 10 Anlagen, ein Netzbetreiber ≥ 60 %), sonst VNBdigital. Die Gemeinden dieses Atlas werden über einen inneren Punkt räumlich den dortigen Gemeinden zugeordnet; die eine Gemeinde ohne Treffer übernimmt den häufigsten HS-Netzbetreiber der Nachbarn (`src/build_geo_hs.py`, Ergebnis `data/gemeinde_vnb_hs.csv`). Ergebnis: 131 HS-Netzgebiete, davon 86 mit Netzbetreiber im Atlas (96 % der Einwohner). Netzbetreiber mit veröffentlichtem HS-BKZ, die nach dieser Regel in keiner Gemeinde überwiegen (z. B. Netz Leipzig, Dortmunder Netz), stehen in der Rangliste, erscheinen aber nicht als Fläche.
+
 Folgen: Gemeinden, die sich mehrere Netzbetreiber teilen, erscheinen nur beim überwiegenden; Netzgebiete, die nur Teile einer Gemeinde umfassen, können fehlen. Als Plausibilitätsprüfung diente die gemeindescharfe MaStR-Auswertung im Energiewende-Dashboard von Mathias Bock (energiewende-dashboard.org); deren Daten sind nicht übernommen, sie dienten nur dazu, Gemeinden für zusätzliche Abfragen auszuwählen. Die Zuordnung je Gemeinde steht in `data/gemeinde_vnb.csv`.
 
 ## 6. Aktualisierung
@@ -75,6 +77,7 @@ Folgen: Gemeinden, die sich mehrere Netzbetreiber teilen, erscheinen nur beim ü
 - `geo/res_gem.json`: Ergebnisse der Gemeindeabfrage (Nov. 2026): `r<i>` innerer Punkt der Gemeinde i (Reihenfolge wie `gem.pkl`), `e<i>_<k>` Zusatzpunkte; Werte = VNBdigital-IDs, mehrere mit `|`
 - `geo/vnbmap.json`: geprüfte Zuordnung VNBdigital-ID → Netzbetreiber im Atlas
 - `build_geo.py`: Netzgebiete aus Stichproben und Gemeindegrenzen
+- `build_geo_hs.py`: Hochspannungs-Netzgebiete aus dem Datensatz Schneider-Strittmatter (`python build_geo_hs.py pfad/zu/bkz-karte`, benötigt `pyproj`)
 - `export_csv.py`: CSV-Dateien in `data/`
 - `fehlliste.py`: Liste fehlender Preisblätter
 - `export_map.py` + `map_template.html`: erzeugt `index.html`

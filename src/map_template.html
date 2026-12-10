@@ -199,7 +199,7 @@ footer.note{grid-column:1/-1;color:var(--muted);font-size:.76rem;margin:0}
     </div>
   </aside>
 
-  <footer class="note">Flächen = Netzgebiete der Mittelspannung, genähert auf Gemeindeebene: Abfrage bei VNBdigital für jede Gemeinde (rund 24.000 Punkte), Zuordnung zum häufigsten Netzbetreiber; Geometrie © GeoBasis-DE / BKG 2026 (VG250-EW, dl-de/by-2-0). Gemeinden mit mehreren Netzbetreibern erscheinen nur beim überwiegenden. Mausrad/Pinch zum Zoomen. NAP-Kennwerte: geschätzte Kosten ÷ Menge laut Netzausbauplan 2026 (2025–2035, netzdimensionierender Ausbau; vereinzelt NAP 2024 als Fallback). BKZ: nur veröffentlichte, am Original belegte Werte, überwiegend aus dem BKZ-Datensatz von P. Schneider-Strittmatter (CC BY 4.0). Netzentgelte ohne Umlagen, Konzessionsabgabe und USt. Daten: Preisblätter der VNB, VNBdigital (Stand 9. Nov. 2026) – <a href="#methodik">Methodik</a> und <a href="#quellen">alle Quellen unten</a>.</footer>
+  <footer class="note">Flächen = Netzgebiete der Mittelspannung (bei BKZ HS und HS/MS: der Hochspannung, Zuordnung nach P. Schneider-Strittmatter), genähert auf Gemeindeebene: Abfrage bei VNBdigital für jede Gemeinde (rund 24.000 Punkte), Zuordnung zum häufigsten Netzbetreiber; Geometrie © GeoBasis-DE / BKG 2026 (VG250-EW, dl-de/by-2-0). Gemeinden mit mehreren Netzbetreibern erscheinen nur beim überwiegenden. Mausrad/Pinch zum Zoomen. NAP-Kennwerte: geschätzte Kosten ÷ Menge laut Netzausbauplan 2026 (2025–2035, netzdimensionierender Ausbau; vereinzelt NAP 2024 als Fallback). BKZ: nur veröffentlichte, am Original belegte Werte, überwiegend aus dem BKZ-Datensatz von P. Schneider-Strittmatter (CC BY 4.0). Netzentgelte ohne Umlagen, Konzessionsabgabe und USt. Daten: Preisblätter der VNB, VNBdigital (Stand 9. Nov. 2026) – <a href="#methodik">Methodik</a> und <a href="#quellen">alle Quellen unten</a>.</footer>
 </div>
 
 <section class="dev" aria-labelledby="devh">
@@ -262,7 +262,7 @@ footer.note{grid-column:1/-1;color:var(--muted);font-size:.76rem;margin:0}
       <li><b>Baukostenzuschuss (BKZ):</b> nur veröffentlichte, am Original belegte Werte 2026 (netto, €/kW; €/kVA umgerechnet) je Anschlussebene HS, HS/MS, MS, MS/NS und NS, überwiegend aus dem Datensatz von P. Schneider-Strittmatter (Stichtag 24.11.2026). Keine Schätz- oder Ersatzwerte. Grundlage der Höhe ist nach BNetzA-Positionspapier (BK8, 11/2024) der Durchschnitt des Leistungspreises ≥ 2.500 h der letzten fünf Jahre.</li>
       <li><b>Netzentgelte:</b> Leistungs- und Arbeitspreis aus den Preisblättern 2025–2027, geprüft auf Stetigkeit an der 2.500-h-Grenze (StromNEV Anlage 4). Referenzkunden: MS 1 MW / 4.000 h, NS mit Leistungsmessung 100 kW / 1.600 h; ohne Umlagen, Konzessionsabgabe, Steuern.</li>
       <li><b>Gesamtindex:</b> Mittel der Perzentilränge (0 = günstigster, 1 = teuerster Netzbetreiber) über MS- und NS-Leitung, Ortsnetzstation, Umspannwerk, BKZ MS und Netzentgelt MS; nur bei mindestens drei Kennzahlen.</li>
-      <li><b>Netzgebiete:</b> kein offener Datensatz verfügbar, daher genähert: rund 24.000 Abfragepunkte bei VNBdigital (Raster plus Punkte in jeder Gemeinde), jede Gemeinde (VG250-EW) dem Mittelspannungsbetreiber mit den meisten Treffern zugeordnet. Gemeinden mit mehreren Netzbetreibern erscheinen nur beim überwiegenden.</li>
+      <li><b>Netzgebiete:</b> kein offener Datensatz verfügbar, daher genähert. Mittelspannung (alle Kennzahlen außer BKZ HS und HS/MS): rund 24.000 Abfragepunkte bei VNBdigital (Raster plus Punkte in jeder Gemeinde), jede Gemeinde (VG250-EW) dem Mittelspannungsbetreiber mit den meisten Treffern zugeordnet. Hochspannung (BKZ HS und HS/MS): Zuordnung je Gemeinde aus dem Datensatz von P. Schneider-Strittmatter (Netzbetreiber mit den meisten an HS und HS/MS angeschlossenen Anlagen im Marktstammdatenregister, sonst Kreis bzw. VNBdigital). Gemeinden mit mehreren Netzbetreibern erscheinen nur beim überwiegenden.</li>
     </ul>
   </div>
 </section>
@@ -293,7 +293,12 @@ const DATA = __DATA__;
 const GEO = __GEO__;
 const NG = __NG__;
 const BYN = new Map(DATA.map(d => [d.n, d]));
-const NGID = new Map(NG.features.map(f => [f.properties.id, f.properties]));
+const NGHS = __NGHS__;
+const NGID = new Map(NG.features.concat(NGHS.features).map(f => [f.properties.id, f.properties]));
+const HSK = new Set(["bkzhs", "bkzhsms"]);
+const ngFor = k => HSK.has(k) ? NGHS : NG;
+const NGBYNHS = new Map();
+NGHS.features.forEach(f => { const p = f.properties; if (!p.n) return; const a = NGBYNHS.get(p.n) || {g: 0, e: 0}; a.g += p.g || 0; a.e += p.e || 0; NGBYNHS.set(p.n, a); });
 const NGBYN = new Map();
 NG.features.forEach(f => { const p = f.properties; if (!p.n) return; const a = NGBYN.get(p.n) || {g: 0, e: 0}; a.g += p.g || 0; a.e += p.e || 0; NGBYN.set(p.n, a); });
 const REPO = "https://github.com/Signenum/netzkosten-atlas";
@@ -370,7 +375,7 @@ function layout(){
     .attr("transform", d => { const c = path.centroid(d); return `translate(${c[0]},${c[1]})`; })
     .attr("text-anchor", "middle").text(d => d.properties.c)
     .attr("dy", d => ({BE:-10, HB:-9, HH:-10})[d.properties.c] || 0);
-  gAreas.selectAll("path").data(NG.features, f => f.properties.id).join("path").attr("d", path);
+  gAreas.selectAll("path").data(ngFor(cur).features, f => f.properties.id).join("path").attr("d", path);
 }
 const visible = d => typ === "all" || d.t === typ;
 
@@ -380,7 +385,8 @@ function render(){
   const shown = DATA.filter(visible);
   const areaOf = f => f.properties.n ? BYN.get(f.properties.n) : null;
   if (cur === "vnb") { renderVNB(m); return; }
-  gAreas.selectAll("path").data(NG.features, f => f.properties.id).join("path")
+  if (HSK.has(cur)) document.getElementById("mdesc").textContent = m.d + " Flächen: Hochspannungs-Netzgebiete (Zuordnung je Gemeinde nach Schneider-Strittmatter 2026, aus Marktstammdatenregister und VNBdigital).";
+  gAreas.selectAll("path").data(ngFor(cur).features, f => f.properties.id).join("path")
     .attr("d", path)
     .attr("class", f => { const d = areaOf(f); if (!d) return "area other" + (selected === "id:" + f.properties.id ? " sel" : ""); return "area atlas" + (d[cur] == null ? " nodata" : "") + (visible(d) ? "" : " dim") + (d.n === selected ? " sel" : ""); })
     .style("fill", f => { const d = areaOf(f); if (!d) return css("--line") || "#d3dbd8"; return d[cur] != null ? colorFor(pct[cur](d[cur])) : (css("--nodata") || "#a8b3b0"); })
@@ -468,7 +474,7 @@ function renderCard(){
     if (p) {
       const t = encodeURIComponent("Preisblatt: " + p.v), b = encodeURIComponent(`Netzbetreiber: ${p.v}\nVNBdigital-ID: ${p.id}\n\nLink zum Preisblatt Netzentgelte (und ggf. Baukostenzuschuss):\n\nJahr / Stand:\n`);
       card.innerHTML = `<h2>${p.v}</h2>
-        <div class="meta">${(p.l || []).join(", ")} · Netzgebiet Mittelspannung, genähert</div>
+        <div class="meta">${(p.l || []).join(", ")} · Netzgebiet ${p.hs ? "Hochspannung" : "Mittelspannung"}, genähert</div>
         <div class="kv"><span class="k">Gemeinden (überwiegend)</span><span class="v">${fmt(p.g, 0)}</span><span class="pr"></span>
           <span class="k">Einwohner darin</span><span class="v">ca. ${fmtE(p.e)}</span><span class="pr"></span></div>
         <p class="empty" style="margin-top:10px">Für diesen Netzbetreiber sind noch keine Kennzahlen erfasst. Er ist nicht im Datensatz, weil bisher nur die größeren Netzbetreiber und Netzbetreiber mit Netzausbauplan ausgewertet sind.</p>
@@ -489,7 +495,8 @@ function renderCard(){
   card.innerHTML = `<h2>${d.n}</h2>
     <div class="meta">${BLN[d.bl] || d.bla}${d.bla !== d.bl ? " (" + d.bla + ")" : ""} · ${d.t}netz ·
       Gesamtindex ${d.idx == null ? "– (zu wenige Kennzahlen)" : fmt(d.idx, 2)} ${d.kat ? `<span class="pill" style="background:${katCol};color:var(--panel)">${d.kat}</span>` : ""}
-      ${NGBYN.get(d.n) ? `<br>Netzgebiet (MS, genähert): ${fmt(NGBYN.get(d.n).g, 0)} Gemeinden, ca. ${fmtE(NGBYN.get(d.n).e)} Einwohner` : ""}</div>
+      ${NGBYN.get(d.n) ? `<br>Netzgebiet (MS, genähert): ${fmt(NGBYN.get(d.n).g, 0)} Gemeinden, ca. ${fmtE(NGBYN.get(d.n).e)} Einwohner` : ""}
+      ${NGBYNHS.get(d.n) ? `<br>Netzgebiet (HS, genähert): ${fmt(NGBYNHS.get(d.n).g, 0)} Gemeinden, ca. ${fmtE(NGBYNHS.get(d.n).e)} Einwohner` : ""}</div>
     <div class="kv">${rows}</div>
     <div class="src">
       ${d.nap ? `<span>${d.napurl ? `<a href="${d.napurl}" target="_blank" rel="noopener">${d.naped}</a>` : d.naped} vom ${new Date(d.nap).toLocaleDateString("de-DE")} (VNBdigital)</span>` : ""}

@@ -37,6 +37,7 @@ Die Excel-Datei `Netzkosten_Auswertung_Deutschland.xlsx` enthält alle Rohdaten,
 | `data/nap_rohdaten.csv` | Mengen und Kosten aus den Netzausbauplänen 2026/2024 |
 | `data/netzentgelte.csv` | LP/AP je Netzebene 2025, 2026, 2027 (vorläufig) mit Quelle |
 | `data/bkz.csv` | Veröffentlichte Baukostenzuschüsse mit Quelle |
+| `data/gemeinde_vnb_hs.csv` | Hochspannungs-Netzbetreiber je Gemeinde (Grundlage der Karte für BKZ HS und HS/MS; Zuordnung nach Schneider-Strittmatter 2026) |
 | `data/bkz_abgleich_paul.csv` | Abgleich der früheren eigenen BKZ-Werte mit dem Datensatz Schneider-Strittmatter (Dezember 2026) |
 | `data/netzgebiete.geojson` | Netzgebiete (Mittelspannung), genähert auf Gemeindeebene |
 | `data/gemeinde_vnb.csv` | Zuordnung Gemeinde → Netzbetreiber (Mittelspannung) |
