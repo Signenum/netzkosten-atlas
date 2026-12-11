@@ -66,6 +66,6 @@ Maier, D., & Schneider-Strittmatter, P. (2026). *Netzkosten-Atlas: Grid Costs of
 - Netzgebiete: Zuordnung über Stichproben-Abfragen bei VNBdigital (Stand November 2026)
 - Gemeinde- und Ländergrenzen: © GeoBasis-DE / BKG 2026, VG250-EW, Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0), aufbereitet über [dimfalk/vg250](https://github.com/dimfalk/vg250)
 
-Dieses Werk (Auswertung, Daten-Aufbereitung, Karte und Code) steht unter **CC BY-NC 4.0** ([LICENSE](LICENSE)): Nutzung, Weitergabe und Bearbeitung mit Namensnennung, nicht kommerziell. Die Geobasisdaten des BKG bleiben unter dl-de/by-2-0.
+Dieses Werk (Auswertung, Daten-Aufbereitung, Karte und Code) steht unter **CC BY 4.0** ([LICENSE](LICENSE)): Nutzung, Weitergabe und Bearbeitung, auch kommerziell, mit Namensnennung. Die Geobasisdaten des BKG bleiben unter dl-de/by-2-0.
 
 Autoren: Daniel Maier, Paul Schneider-Strittmatter · Keine Gewähr für Richtigkeit und Vollständigkeit. Maßgeblich sind die Preisblätter der Netzbetreiber.

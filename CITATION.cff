@@ -10,7 +10,7 @@ authors:
 doi: 10.5281/zenodo.24782402
 version: 1.0.0
 date-released: 2026-12-03
-license: CC-BY-NC-4.0
+license: CC-BY-4.0
 repository-code: "https://github.com/Signenum/netzkosten-atlas"
 url: "https://signenum.github.io/netzkosten-atlas/"
 keywords: [distribution grid, grid connection, Baukostenzuschuss, Netzentgelte, Germany]
