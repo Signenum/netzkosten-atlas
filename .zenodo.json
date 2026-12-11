@@ -4,6 +4,9 @@
   "creators": [
     {
       "name": "Maier, Daniel"
+    },
+    {
+      "name": "Schneider-Strittmatter, Paul"
     }
   ],
   "description": "Municipality-level atlas of grid connection costs (NAP cost parameters), construction cost contributions (Baukostenzuschuss, BKZ) and network charges (Netzentgelte 2025–2027) of German distribution system operators, with interactive map, Excel evaluation and CSV data. BKZ values are largely taken from Schneider-Strittmatter (2026), CC BY 4.0. Method: see METHODIK.md.",

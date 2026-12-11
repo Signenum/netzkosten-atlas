@@ -56,7 +56,7 @@ Details in [METHODIK.md](METHODIK.md). Korrekturen und fehlende Preisblätter ge
 
 ## Zitieren
 
-Maier, D. (2026). *Netzkosten-Atlas: Grid Costs of German Distribution System Operators by Municipality: Connection Costs, Construction Cost Contributions and Network Charges* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24782402
+Maier, D., & Schneider-Strittmatter, P. (2026). *Netzkosten-Atlas: Grid Costs of German Distribution System Operators by Municipality: Connection Costs, Construction Cost Contributions and Network Charges* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24782402
 
 ## Quellen und Lizenzen
 
@@ -68,4 +68,4 @@ Maier, D. (2026). *Netzkosten-Atlas: Grid Costs of German Distribution System Op
 
 Dieses Werk (Auswertung, Daten-Aufbereitung, Karte und Code) steht unter **CC BY-NC 4.0** ([LICENSE](LICENSE)): Nutzung, Weitergabe und Bearbeitung mit Namensnennung, nicht kommerziell. Die Geobasisdaten des BKG bleiben unter dl-de/by-2-0.
 
-Autor: Daniel Maier · Keine Gewähr für Richtigkeit und Vollständigkeit. Maßgeblich sind die Preisblätter der Netzbetreiber.
+Autoren: Daniel Maier, Paul Schneider-Strittmatter · Keine Gewähr für Richtigkeit und Vollständigkeit. Maßgeblich sind die Preisblätter der Netzbetreiber.
