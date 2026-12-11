@@ -84,8 +84,8 @@ open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'index.html'
 print('nne',len(NNE),{y:sum(1 for d in NNE.values() if y in d) for y in ('2025','2026','2027')})
 
 _FOOT = ('\n<footer style="max-width:1400px;margin:0 auto;padding:12px max(16px,env(safe-area-inset-left,0px)) 28px;font-size:12px;color:#5b6660;line-height:1.5">'
-         'Netzkosten-Atlas Deutschland · Daniel Maier · privates, nicht kommerzielles Projekt · '
-         '<a href="https://github.com/Signenum/netzkosten-atlas">Daten, Methodik und Quellcode auf GitHub</a> · Lizenz CC BY-NC 4.0 · '
+         'Netzkosten-Atlas Deutschland · Daniel Maier, Paul Schneider-Strittmatter · privates, nicht kommerzielles Projekt · '
+         '<a href="https://github.com/Signenum/netzkosten-atlas">Daten, Methodik und Quellcode auf GitHub</a> · Lizenz CC BY 4.0 · '
          'Keine Gewähr, maßgeblich sind die Preisblätter der Netzbetreiber.<br>'
          'Datenschutz: Diese Seite setzt keine Cookies, nutzt kein Tracking und lädt keine Inhalte von Drittanbietern. '
          'Die gewählte Ansicht wird nur lokal im Browser gespeichert. Hosting über GitHub Pages (GitHub Inc.); '
